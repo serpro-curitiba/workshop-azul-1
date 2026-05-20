@@ -13,7 +13,7 @@ Implementação, Qualidade, Evolução
 
 | Arquivo | Tipo | Propósito |
 |------|------|---------|
-| `PERSONA.md` | Persona | Responsabilidades, passagems, prompts e rubrica do QA Engineer |
+| `PERSONA.md` | Persona | Responsabilidades, passagens, prompts e rubrica do QA Engineer |
 | `.github/agents/qa-engineer.agent.md` | Agent | Geração de testes, cobertura e qualidade |
 | `.github/prompts/create-tests.prompt.md` | Prompt | `/create-tests` |
 | `.github/prompts/coverage-gaps.prompt.md` | Prompt | `/coverage-gaps` |

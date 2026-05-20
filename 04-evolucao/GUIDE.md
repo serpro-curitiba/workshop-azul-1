@@ -13,7 +13,9 @@
 > 4. CI verde em `develop`
 > 5. Relatório honesto da experiência com o Agent
 
-![ESTÁGIO 04 de 04](https://img.shields.io/badge/EST%C3%81GIO-04%20de%2004-FFB900?style=for-the-badge) ![Horário 16:10 – 16:50](https://img.shields.io/badge/HOR%C3%81RIO-17%3A45%20%E2%80%93%2018%3A15-1A1A1A?style=for-the-badge) ![Duração 30 min](https://img.shields.io/badge/DURA%C3%87%C3%83O-30%20min-737373?style=for-the-badge)
+![ESTÁGIO 04 de 04](https://img.shields.io/badge/EST%C3%81GIO-04%20de%2004-FFB900?style=for-the-badge) ![Duração 40 min](https://img.shields.io/badge/DURA%C3%87%C3%83O-40%20min-737373?style=for-the-badge) ![Líder Par 5](https://img.shields.io/badge/L%C3%8DDER-Par%205%20(DevOps%2BTW)-1A1A1A?style=for-the-badge)
+
+> ⏰ **Cronograma exato** vive em [`TEAM-FLOW.md`](../TEAM-FLOW.md) §2. Os badges aqui mostram apenas a **duração** do estágio.
 
 > **Categoria:** Evolução · **Quem trabalha agora:** Par 5 lidera · Par 3 co-lidera
 

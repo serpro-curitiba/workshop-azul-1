@@ -37,7 +37,7 @@ Os 5 pares trabalham **em paralelo dentro de cada fase**, alternando liderança 
 
 ## 1. Os 5 Pares e Suas Fases no SDLC
 
-Cada pessoa escolhe **um par** (duas personas). As duas personas de um par são corresponsáveis — não há passagem interno entre elas, elas colaboram continuamente.
+Cada pessoa escolhe **um par** (duas personas). As duas personas de um par são corresponsáveis — não há passagem interna entre elas, elas colaboram continuamente.
 
 | #   | Par                                | Personas                                  | Fase do SDLC liderada           | Cor      |
 | --- | ---------------------------------- | ----------------------------------------- | ------------------------------- | -------- |
@@ -217,7 +217,7 @@ Bom: _"Objetivo: validar CPF em `BeneficiaryService`. Tentei: regex + sugestão 
 | --------------------- | ---------------------------------- | --------------------------------------------------------------------------------------- |
 | **Stand-up**          | A cada transição de estágio (4×)   | Rodada de 2 min, uma frase por par: "Terminamos X, estamos fazendo Y, bloqueados por Z" |
 | **Check-in do par**   | A cada 30 min dentro de um estágio | "Nós dois ainda estamos alinhados?"                                                     |
-| **Sync par-a-par**    | Nos passagems                       | Conversa guiada de 5 minutos, sem slide                                                     |
+| **Sync par-a-par**    | Nos passagens                       | Conversa guiada de 5 minutos, sem slide                                                     |
 | **Comentários em PR** | Assíncrono entre pares             | Marque o par receptor explicitamente (`@par-3`)                                         |
 | **Hora silenciosa**   | Últimos 30 min do Estágio 3        | Sem reuniões; todo mundo codifica/testa                                                 |
 

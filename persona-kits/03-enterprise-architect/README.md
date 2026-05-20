@@ -13,7 +13,7 @@ Arquitetura, Desenho, Segurança
 
 | Arquivo | Tipo | Propósito |
 |------|------|---------|
-| `PERSONA.md` | Persona | Responsabilidades, passagems, prompts e rubrica do Enterprise Architect |
+| `PERSONA.md` | Persona | Responsabilidades, passagens, prompts e rubrica do Enterprise Architect |
 | `.github/agents/enterprise-architect.agent.md` | Agent | Arquitetura e segurança |
 | `.github/prompts/create-constitution.prompt.md` | Prompt | `/create-constitution` |
 | `.github/prompts/create-adr.prompt.md` | Prompt | `/create-adr` |

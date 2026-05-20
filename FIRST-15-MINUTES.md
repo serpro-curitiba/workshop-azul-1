@@ -10,7 +10,7 @@
 > 2. Saberá qual é o ritmo do dia (4 estágios + demo)
 > 3. Terá o glossário aberto em uma aba (para consultar jargão)
 > 4. Terá o seu `PERSONA.md` lido (sabe o que você faz e quando)
-> 5. Saberá o que fazer no Estágio 1 (que começa às 13:00)
+> 5. Saberá o que fazer no Estágio 1 (que começa após o almoço)
 
 ---
 
@@ -80,16 +80,16 @@ Cada termo tem 3 linhas: **o que é**, uma **analogia do dia-a-dia**, e **onde a
 Você tem **duas personas**. Leia o `PERSONA.md` de cada uma:
 
 ```
-pt-br/persona-kits/01-product-owner/PERSONA.md
-pt-br/persona-kits/02-requirements-engineer/PERSONA.md
-pt-br/persona-kits/03-enterprise-architect/PERSONA.md
-pt-br/persona-kits/04-software-architect/PERSONA.md
-pt-br/persona-kits/05-technical-lead/PERSONA.md
-pt-br/persona-kits/06-developer/PERSONA.md
-pt-br/persona-kits/07-dba/PERSONA.md
-pt-br/persona-kits/08-qa-engineer/PERSONA.md
-pt-br/persona-kits/09-devops-engineer/PERSONA.md
-pt-br/persona-kits/10-tech-writer/PERSONA.md
+persona-kits/01-product-owner/PERSONA.md
+persona-kits/02-requirements-engineer/PERSONA.md
+persona-kits/03-enterprise-architect/PERSONA.md
+persona-kits/04-software-architect/PERSONA.md
+persona-kits/05-technical-lead/PERSONA.md
+persona-kits/06-developer/PERSONA.md
+persona-kits/07-dba/PERSONA.md
+persona-kits/08-qa-engineer/PERSONA.md
+persona-kits/09-devops-engineer/PERSONA.md
+persona-kits/10-tech-writer/PERSONA.md
 ```
 
 **Foque em 3 seções de cada PERSONA.md:**
@@ -114,7 +114,7 @@ Leia apenas:
 - A tabela **"Quem lê o quê"** (quais 3 programas Natural seu par lê)
 - A seção **"Hora 1 — Reconhecimento"** (o que vocês fazem entre 13:00 e 14:00)
 
-Pronto. Você sabe o que vai fazer às 13:00.
+Pronto. Você sabe o que vai fazer no Estágio 1.
 
 ### 5b. Abra a cheat-sheet dos 3 modos do Copilot
 
@@ -143,10 +143,10 @@ Antes de avançar, marque:
 - [ ] Tenho o `TEAM-FLOW.md` aberto em uma aba (cronograma do dia)
 - [ ] Tenho o `glossario-visual.md` aberto em outra aba (para consultar jargão)
 - [ ] Li o `PERSONA.md` das minhas 2 personas (foquei nas 3 seções recomendadas)
-- [ ] Sei o que vai acontecer no Estágio 1 às 13:00
+- [ ] Sei o que vai acontecer no Estágio 1
 - [ ] Sei o que são os 3 modos do Copilot (Ask, Plan, Agent)
 
-Se tudo está marcado, **você está pronto**. Vá para o setup técnico (`SETUP.md`) ou direto para o Estágio 1 às 13:00, conforme o cronograma do dia.
+Se tudo está marcado, **você está pronto**. Vá para o setup técnico (`SETUP.md`) ou direto para o Estágio 1, conforme o cronograma do dia.
 
 ---
 
@@ -158,7 +158,7 @@ Se tudo está marcado, **você está pronto**. Vá para o setup técnico (`SETUP
 | Situação | O que fazer |
 |---|---|
 | Não sei em que par estou | Pergunte ao facilitador da sala |
-| Não acho meu `PERSONA.md` | A pasta é `pt-br/persona-kits/0X-nome/PERSONA.md` — confira o X no Passo 1 |
+| Não acho meu `PERSONA.md` | A pasta é `persona-kits/0X-nome/PERSONA.md` — confira o X no Passo 1 |
 | Termo do glossário não está claro | Abra `docs/glossario-visual.md` e use <kbd>Ctrl</kbd>+<kbd>F</kbd> |
 | VS Code/Copilot não abre | Vá para `SETUP.md` § "Passo 1 — Pré-requisitos" |
 | O cronograma parece muito apertado | É apertado mesmo. Confie na divisão por par — você não vai fazer tudo sozinho(a) |

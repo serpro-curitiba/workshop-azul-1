@@ -13,7 +13,7 @@ Transversal, documentação, evolução
 
 | Arquivo | Tipo | Propósito |
 |------|------|---------|
-| `PERSONA.md` | Persona | Responsabilidades, passagems, prompts e rubrica do Tech Writer |
+| `PERSONA.md` | Persona | Responsabilidades, passagens, prompts e rubrica do Tech Writer |
 | `.github/agents/tech-writer.agent.md` | Agent | Documentação de API, README, `CODEMAP.md`, changelog e drift |
 | `.github/prompts/generate-docs.prompt.md` | Prompt | `/generate-docs` |
 | `.github/prompts/update-codemap.prompt.md` | Prompt | `/update-codemap` |

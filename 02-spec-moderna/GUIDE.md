@@ -12,7 +12,9 @@
 > 3. Desenhará C4 L1 e L2 do sistema moderno
 > 4. Receberá sign-off do PO antes do Passagem #2 às 15:00
 
-![ESTÁGIO 02 de 04](https://img.shields.io/badge/EST%C3%81GIO-02%20de%2004-00A4EF?style=for-the-badge) ![Horário 14:00 – 16:00](https://img.shields.io/badge/HOR%C3%81RIO-14%3A45%20%E2%80%93%2016%3A00-1A1A1A?style=for-the-badge) ![Duração 75 min](https://img.shields.io/badge/DURA%C3%87%C3%83O-75%20min-737373?style=for-the-badge)
+![ESTÁGIO 02 de 04](https://img.shields.io/badge/EST%C3%81GIO-02%20de%2004-00A4EF?style=for-the-badge) ![Duração 60 min](https://img.shields.io/badge/DURA%C3%87%C3%83O-60%20min-737373?style=for-the-badge) ![Líder Par 2](https://img.shields.io/badge/L%C3%8DDER-Par%202%20(EA%2BSA)-1A1A1A?style=for-the-badge)
+
+> ⏰ **Cronograma exato** vive em [`TEAM-FLOW.md`](../TEAM-FLOW.md) §2. Os badges aqui mostram apenas a **duração** do estágio.
 
 > **Categoria:** Especificação · **Quem trabalha agora:** Par 2 lidera · Par 1 assina escopo
 

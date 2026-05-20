@@ -13,7 +13,7 @@ Implementação, Evolução
 
 | Arquivo | Tipo | Propósito |
 |------|------|---------|
-| `PERSONA.md` | Persona | Responsabilidades, passagems, prompts e rubrica do Developer |
+| `PERSONA.md` | Persona | Responsabilidades, passagens, prompts e rubrica do Developer |
 | `.github/agents/implementer.agent.md` | Agent | Implementação, TDD e correção de bugs |
 | `.github/prompts/implement.prompt.md` | Prompt | `/implement` |
 | `.github/prompts/fix-bug.prompt.md` | Prompt | `/fix-bug` |

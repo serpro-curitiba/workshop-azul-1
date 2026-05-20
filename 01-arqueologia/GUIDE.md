@@ -12,7 +12,9 @@
 > 3. Entregará 5 artefatos: glossário, catálogo BR, mapa de dependências, mistérios, discovery report
 > 4. Saberá o que fazer no Passagem #1 às 14:00
 
-![ESTÁGIO 01 de 04](https://img.shields.io/badge/EST%C3%81GIO-01%20de%2004-F25022?style=for-the-badge) ![Horário 13:00 – 14:30](https://img.shields.io/badge/HOR%C3%81RIO-13%3A00%20%E2%80%93%2014%3A30-1A1A1A?style=for-the-badge) ![Duração 90 min](https://img.shields.io/badge/DURA%C3%87%C3%83O-90%20min-737373?style=for-the-badge)
+![ESTÁGIO 01 de 04](https://img.shields.io/badge/EST%C3%81GIO-01%20de%2004-F25022?style=for-the-badge) ![Duração 90 min](https://img.shields.io/badge/DURA%C3%87%C3%83O-90%20min-737373?style=for-the-badge) ![Líder Todos os pares](https://img.shields.io/badge/L%C3%8DDER-Todos%20os%205%20pares-1A1A1A?style=for-the-badge)
+
+> ⏰ **Cronograma exato** vive em [`TEAM-FLOW.md`](../TEAM-FLOW.md) §2. Os badges aqui mostram apenas a **duração** do estágio.
 
 > **Categoria:** Descoberta · **Quem trabalha agora:** Todos os 5 pares em paralelo
 
@@ -108,7 +110,7 @@ Cada par lidera 3 programas. **Nenhum programa pode ficar sem leitor.**
 
 ## Passo a passo (2 horas (1h + 30min) cronometradas)
 
-### Hora 1 — Reconhecimento (09:15 → 10:15)
+### Bloco 1 — Reconhecimento (~30 min)
 
 **O objetivo da primeira hora é apenas entender o terreno.** Você ainda não vai extrair regras, só vai criar o mapa.
 
@@ -120,9 +122,9 @@ Cada par lidera 3 programas. **Nenhum programa pode ficar sem leitor.**
 
 4. **Par 4 com Par 3 como revisor:** abra os 4 DDMs em [`../legado-natural/adabas-ddms/`](../legado-natural/adabas-ddms/). Para cada DDM, liste todos os campos com tipo e tamanho, marcando `MU` (multi-valor) e `PE` (grupo periódico). **Por que isso importa:** esses dois construtos não existem em PostgreSQL relacional puro. Onde você ver `MU TELEFONES`, sabe que vai virar uma tabela `beneficiary_phone` no Estágio 3.
 
-> **Ao fim da Hora 1**, faça um stand-up de 2 minutos: cada par diz em uma frase o que descobriu. Se um par está perdido, esse é o momento de pedir ajuda — não às —11h30 (removido).
+> **Ao fim da Hora 1**, faça um stand-up de 2 minutos: cada par diz em uma frase o que descobriu. Se um par está perdido, esse é o momento de pedir ajuda.
 
-### Hora 2 — Extração (10:15 → 11:15)
+### Bloco 2 — Extração (~30 min)
 
 **Agora vocês entram em modo extração.** Cada par lê profundamente seus 3 programas e documenta regras de negócio.
 
@@ -154,7 +156,7 @@ Cada par lidera 3 programas. **Nenhum programa pode ficar sem leitor.**
 > [!WARNING]
 > **Linhas com `Programa Fonte` vazio são inválidas e derrubam o time na rubrica.** Sem exceção.
 
-### Hora 3 — Síntese (11:15 → 12:00)
+### Bloco 3 — Síntese (~30 min)
 
 **Agora vocês transformam descobertas em artefatos consolidados.** O par que liderou cada artefato finaliza; os outros revisam.
 

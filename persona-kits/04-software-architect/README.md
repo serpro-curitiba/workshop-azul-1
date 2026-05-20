@@ -13,7 +13,7 @@ Desenho, Supervisão da Implementação
 
 | Arquivo | Tipo | Propósito |
 |------|------|---------|
-| `PERSONA.md` | Persona | Responsabilidades, passagems, prompts e rubrica do Software Architect |
+| `PERSONA.md` | Persona | Responsabilidades, passagens, prompts e rubrica do Software Architect |
 | `.github/agents/software-architect.agent.md` | Agent | Arquitetura |
 | `.github/prompts/codemap.prompt.md` | Prompt | `/codemap` |
 | `.github/prompts/impl-plan.prompt.md` | Prompt | `/impl-plan` |

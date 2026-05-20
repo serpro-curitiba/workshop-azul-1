@@ -220,7 +220,7 @@ O agente `@builder` escreve código. O Spec-Kit mantém spec, plan e tasks como 
 
 | O que você precisa                        | Onde fica                                                                           |
 | ----------------------------------------- | ----------------------------------------------------------------------------------- |
-| Seu papel e passagems                      | [`persona-kits/<your-role>/PERSONA.md`](../persona-kits/)                           |
+| Seu papel e passagens                      | [`persona-kits/<your-role>/PERSONA.md`](../persona-kits/)                           |
 | Seu agente Copilot + prompts + skills     | [`persona-kits/<your-role>/`](../persona-kits/)                                     |
 | O agente de etapa para a etapa atual      | [`agent-kits/<NN>-<stage>/README.md`](../agent-kits/)                               |
 | O arquivo de agente que o Copilot carrega | [`.github/agents/<agent>.agent.md`](../.github/agents/)                             |

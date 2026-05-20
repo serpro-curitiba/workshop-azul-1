@@ -13,7 +13,7 @@ Implementação, Qualidade
 
 | Arquivo | Tipo | Propósito |
 |------|------|---------|
-| `PERSONA.md` | Persona | Responsabilidades, passagems, prompts e rubrica do DBA |
+| `PERSONA.md` | Persona | Responsabilidades, passagens, prompts e rubrica do DBA |
 | `.github/agents/dba.agent.md` | Agent | Migrações, otimização de consultas e auditoria SQL |
 | `.github/prompts/migration.prompt.md` | Prompt | `/migration` |
 | `.github/prompts/query-audit.prompt.md` | Prompt | `/query-audit` |

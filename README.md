@@ -58,7 +58,7 @@ Você e quatro colegas têm um dia para modernizar um sistema de pagamentos de 2
 
 ## Onde isso encaixa no SDLC
 
-Este kit cobre tudo do momento em que você clona o repositório até o momento em que seu time faz a demonstração de um SIFAP 2.0 rodando. A manhã é para configuração, instalação dos kits e orientação; a arqueologia começa na parte da tarde, às 13:00.
+Este kit cobre tudo do momento em que você clona o repositório até o momento em que seu time faz a demonstração de um SIFAP 2.0 rodando. A manhã é para configuração, instalação dos kits e orientação; a arqueologia começa na parte da tarde (consulte TEAM-FLOW.md §2 para o horário exato).
 
 ![Fluxo dos quatro estágios do Dia 2: arqueologia, spec moderna, reconstrução e evolução com Agent](assets/stage-flow.svg)
 
@@ -66,7 +66,7 @@ Este kit cobre tudo do momento em que você clona o repositório até o momento 
 
 ![Distribuição de personas por par: visão, arquitetura, implementação, qualidade e operações](assets/personas-team.svg)
 
-Cada pessoa do time escolhe **um par (duas personas)** e fica nele o dia inteiro. As duas personas em um par são corresponsáveis — sem passagem interno, colaboração contínua. Os passagens horizontais (**H1**, **H2**, **H3**) entre pares são onde o dia flui ou quebra — diagrama detalhado em [`assets/handoffs.svg`](assets/handoffs.svg) e narrativa em [`TEAM-FLOW.md`](TEAM-FLOW.md) §3.
+Cada pessoa do time escolhe **um par (duas personas)** e fica nele o dia inteiro. As duas personas em um par são corresponsáveis — sem passagem interna, colaboração contínua. As passagens horizontais (**H1**, **H2**, **H3**) entre pares são onde o dia flui ou quebra — diagrama detalhado em [`assets/handoffs.svg`](assets/handoffs.svg) e narrativa em [`TEAM-FLOW.md`](TEAM-FLOW.md) §3.
 
 ## Por que isso importa
 
@@ -74,7 +74,7 @@ A maioria dos projetos de modernização falha não porque o time não sabe escr
 
 ![Quatro dores do SIFAP legado: dívida técnica, perda de conhecimento, baixa cobertura de testes e baixa velocidade](assets/sifap-pain-points.svg)
 
-Este kit existe para impedir que isso aconteça com você. O código legado vai junto com vocês. A rastreabilidade é exigida pelo CI. Os passagems estão agendados. Os papéis são explícitos. Você não precisa inventar o processo; precisa executá-lo.
+Este kit existe para impedir que isso aconteça com você. O código legado vai junto com vocês. A rastreabilidade é exigida pelo CI. As passagens estão agendados. Os papéis são explícitos. Você não precisa inventar o processo; precisa executá-lo.
 
 ## Como pensar neste kit
 
@@ -85,14 +85,14 @@ Pense nele como uma **caixa de ferramentas mais um mapa**. A caixa são os perso
 Você não lê este kit de capa a capa. Lê as partes que seu par precisa, quando precisa. Três regras:
 
 1. **Leia o `PERSONA.md` dos seus dois kits primeiro.** Sem isso, você vai pegar a ferramenta errada no estágio errado.
-2. **Confie nos passagems.** O trabalho do Par 1 não é "terminar" a spec — é entregar para o Par 2 uma spec limpa. O Par 3 não faz deploy — quem faz é o Par 5. Cada par tem um receptor downstream.
-3. **O legado é obrigatório.** Todo requisito no Estágio 2 traça de volta para um arquivo `.NSN` ou `.ddm`. O CI verifica. Pular o Estágio 1 = falhar no gate às 14:30.
+2. **Confie nas passagens.** O trabalho do Par 1 não é "terminar" a spec — é entregar para o Par 2 uma spec limpa. O Par 3 não faz deploy — quem faz é o Par 5. Cada par tem um receptor downstream.
+3. **O legado é obrigatório.** Todo requisito no Estágio 2 traça de volta para um arquivo `.NSN` ou `.ddm`. O CI verifica. Pular o Estágio 1 = falhar no gate antes do Estágio 2.
 
 ## Estrutura de pastas
 
 | Caminho                                  | Propósito                                                                                             |
 | ---------------------------------------- | ----------------------------------------------------------------------------------------------------- |
-| [`TEAM-FLOW.md`](TEAM-FLOW.md)           | **Leia primeiro.** Linha do tempo do dia, passagems, regras de escalação                               |
+| [`TEAM-FLOW.md`](TEAM-FLOW.md)           | **Leia primeiro.** Linha do tempo do dia, passagens, regras de escalação                               |
 | [`01-arqueologia/`](01-arqueologia/)     | Estágio 1 — guia de arqueologia do código legado, templates e o gate forte                            |
 | [`02-spec-moderna/`](02-spec-moderna/)   | Estágio 2 — especificação EARS (todo REQ precisa de `source_legacy:`), ADRs, escopo                   |
 | [`03-implementacao/`](03-implementacao/) | Estágio 3 — guia de implementação Java + Next.js                                                      |
@@ -106,11 +106,11 @@ Você não lê este kit de capa a capa. Lê as partes que seu par precisa, quand
 | [`scripts/`](scripts/)                   | Scripts locais `setup.sh` e `check.sh`, com README em português                                       |
 | [`exemplos-preenchidos/`](exemplos-preenchidos/) | **🆕 Artefatos completos prontos** (spec EARS, ADR, Flyway, service Java, Issue para Agent) — referência de profundidade ao escrever os seus |
 
-Este folder foi preparado para ser **navegável por conta própria**: a documentação, o legado usado na arqueologia, os templates, os scripts auxiliares, `.github/`, `persona-kits/`, `agent-kits/`, `plugins/` e `assets/` estão dentro de `pt-br/`.
+Este folder foi preparado para ser **navegável por conta própria**: a documentação, o legado usado na arqueologia, os templates, os scripts auxiliares, `.github/`, `persona-kits/`, `agent-kits/`, `plugins/` e `assets/` estão dentro de ``.
 
 ## O que tem neste espelho PT-BR
 
-Este folder é a versão **didática** em português. Os arquivos originais em `06-kit-repositorio-times/<caminho-original>` são referências enxutas; os arquivos aqui são as versões expandidas, em tom de parceiro, que um dev pode ler e agir em cima.
+Este folder é a versão **didática** em português. Os arquivos originais em `<caminho-original>` são referências enxutas; os arquivos aqui são as versões expandidas, em tom de parceiro, que um dev pode ler e agir em cima.
 
 Todo conteúdo PT-BR segue o mesmo contrato didático:
 
@@ -136,7 +136,7 @@ Todo conteúdo PT-BR segue o mesmo contrato didático:
 
 ```bash
 # 1. Copie o kit para o repositório vazio do seu time
-cp -r 06-kit-repositorio-times/. ~/team-XX-repo/
+cp -r . ~/team-XX-repo/
 
 # 2. Bootstrap (clona materiais de referência, configura symlinks, verifica ferramentas)
 cd ~/team-XX-repo
@@ -151,18 +151,18 @@ Dentro do devcontainer:
 
 ```bash
 # 1. Leia o fluxo do time primeiro (10 minutos)
-cat pt-br/TEAM-FLOW.md
+cat TEAM-FLOW.md
 
 # 2. Leia AS DUAS cartas de persona (15 minutos) — uma por persona do seu par
-cat pt-br/persona-kits/XX-persona-A/PERSONA.md
-cat pt-br/persona-kits/YY-persona-B/PERSONA.md
+cat persona-kits/XX-persona-A/PERSONA.md
+cat persona-kits/YY-persona-B/PERSONA.md
 
 # 3. Copie OS DOIS kits de agente Copilot para o .github/ do seu repo
 cp -r persona-kits/XX-persona-A/.github/* .github/
 cp -r persona-kits/YY-persona-B/.github/* .github/
 
 # 4. Abra o guia do Estágio 1 e comece
-cat pt-br/01-arqueologia/GUIDE.md
+cat 01-arqueologia/GUIDE.md
 ```
 
 ---

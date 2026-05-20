@@ -29,7 +29,7 @@ Esta pasta pertence à persona **Tech Writer**, mas recebe contribuições de to
 | [`glossary.md`](glossary.md) | Glossário de domínio — preenchido durante o Estágio 1 (Arqueologia)                    |
 | [`4-agents-explained.md`](4-agents-explained.md) | Explicação didática dos 4 agentes de etapa e sua relação com persona-kits |
 | [`persona-agent-matrix.md`](persona-agent-matrix.md) | Matriz de quem protagoniza, apoia ou observa em cada etapa |
-| [`sdlc-flow-guide.md`](sdlc-flow-guide.md) | Fluxo completo do dia, passagems, prompts e entregáveis |
+| [`sdlc-flow-guide.md`](sdlc-flow-guide.md) | Fluxo completo do dia, passagens, prompts e entregáveis |
 | `api.md` _(criado pelo time)_ | Visão geral da OpenAPI e resumo dos endpoints (gerado automaticamente quando possível) |
 | [`runbook.md`](runbook.md)   | Como executar o sistema localmente, em CI e no Azure                                   |
 

@@ -13,7 +13,7 @@ Transversal, Evolução, Operações
 
 | Arquivo | Tipo | Propósito |
 |------|------|---------|
-| `PERSONA.md` | Persona | Responsabilidades, passagems, prompts e rubrica do DevOps Engineer |
+| `PERSONA.md` | Persona | Responsabilidades, passagens, prompts e rubrica do DevOps Engineer |
 | `.github/agents/devops-engineer.agent.md` | Agente | CI/CD, IaC, monitoramento e incidentes |
 | `.github/prompts/pipeline.prompt.md` | Prompt | `/pipeline` |
 | `.github/prompts/iac-module.prompt.md` | Prompt | `/iac-module` |

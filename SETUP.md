@@ -373,7 +373,7 @@ Abra `persona-kits/` no VS Code. Você verá 10 pastas, numeradas de 01 a 10. De
 
 Cada persona fica inteiramente consolidada em `persona-kits/<role>/`. A mesma pasta contém a carta da persona e o kit Copilot:
 
-- `PERSONA.md` — responsabilidades, passagems, prompts de exemplo e rubrica do papel
+- `PERSONA.md` — responsabilidades, passagens, prompts de exemplo e rubrica do papel
 - `.github/agents/<role>.agent.md` — agente Copilot pré-configurado
 - `.github/prompts/<command>.prompt.md` — slash commands para tarefas recorrentes
 - `.github/skills/<skill>/SKILL.md` — modelos mentais reutilizáveis

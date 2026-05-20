@@ -34,7 +34,7 @@ Cada pasta de persona segue uma estrutura consistente:
 
 | Artefato | Propósito |
 | --- | --- |
-| `PERSONA.md` | Carta completa da persona: responsabilidades, passagems, prompts e critérios de avaliação |
+| `PERSONA.md` | Carta completa da persona: responsabilidades, passagens, prompts e critérios de avaliação |
 | `README.md` | Inventário do kit Copilot e guia de instalação |
 | `mcp.json` | Recomendações de servidores MCP para o papel |
 | `.github/agents/*.agent.md` | Agente Copilot ajustado ao papel |
@@ -87,7 +87,7 @@ Cada pasta de persona segue uma estrutura consistente:
 
 ## Como estudar um kit em 10 minutos
 
-1. **Leia `PERSONA.md` primeiro.** Ele explica missão, responsabilidades, passagems e como a persona é avaliada.
+1. **Leia `PERSONA.md` primeiro.** Ele explica missão, responsabilidades, passagens e como a persona é avaliada.
 2. **Abra o `README.md` do kit.** Ele mostra quais agents, prompts, skills e MCPs existem.
 3. **Veja os prompts disponíveis.** Eles são atalhos para tarefas recorrentes, não substitutos para julgamento.
 4. **Confira skills e instructions.** Skills guardam workflows; instructions aplicam regras por tipo de arquivo.

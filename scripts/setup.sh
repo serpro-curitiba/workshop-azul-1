@@ -115,6 +115,6 @@ fi
 
 echo
 echo "Done. Next steps:"
-echo "  1. Read pt-br/TEAM-FLOW.md"
-echo "  2. Read your two persona cards in pt-br/persona-kits/"
-echo "  3. Open Stage 1 guide: pt-br/01-arqueologia/GUIDE.md"
+echo "  1. Read TEAM-FLOW.md"
+echo "  2. Read your two persona cards in persona-kits/"
+echo "  3. Open Stage 1 guide: 01-arqueologia/GUIDE.md"

@@ -25,7 +25,7 @@ Este workshop roda com uma **toolchain fixa**. Usar qualquer outra coisa fragmen
 - ❌ Sem IntelliJ, Eclipse, Sublime ou plugins do Neovim como editor principal
 - ❌ Sem frameworks alternativos de SDD (Kiro, pipelines YAML customizados etc.). O GitHub Spec-Kit oficial é permitido e obrigatório.
 
-Por que isso é rígido: o workshop mede **engenharia agentic com a stack oficial Microsoft + GitHub**. Misturar ferramentas quebra os passagems da equipe, fragmenta a rubrica e torna impossível validar o rastreamento de spec → code → test.
+Por que isso é rígido: o workshop mede **engenharia agentic com a stack oficial Microsoft + GitHub**. Misturar ferramentas quebra os passagens da equipe, fragmenta a rubrica e torna impossível validar o rastreamento de spec → code → test.
 
 ## Contexto do Projeto
 
@@ -141,7 +141,7 @@ Antes de escrever qualquer EARS no Estágio 2, seu par DEVE ter lido os programa
 
 ## Os 5 Pares e 10 Personas
 
-> **Cada equipe tem 5 pessoas. Cada pessoa veste 2 personas (1 par).** Não há passagem interno entre personas de um par — colaboração contínua. Atualize os nomes abaixo com as atribuições da sua equipe.
+> **Cada equipe tem 5 pessoas. Cada pessoa veste 2 personas (1 par).** Não há passagem interna entre personas de um par — colaboração contínua. Atualize os nomes abaixo com as atribuições da sua equipe.
 
 | Par | Persona A | Persona B | Fase do SDLC |
 |------|-----------|-----------|------------|
@@ -176,7 +176,7 @@ Veja [`TEAM-FLOW.md`](../TEAM-FLOW.md) para diagramas de passagem e a linha do t
 
 ## Referências
 
-- [Team Flow](../TEAM-FLOW.md) — linha do tempo diária, passagems, escalonamento
+- [Team Flow](../TEAM-FLOW.md) — linha do tempo diária, passagens, escalonamento
 - [Persona Kits](../persona-kits/) — seus 2 cartões de papel em `PERSONA.md`, além de agentes, prompts e skills do Copilot (copie seus 2 kits para esta `.github/`)
 - [Cheat Sheets](../cheat-sheets/) — Copilot, Spec-Kit, roteamento de modelo
 - [Legado Incluído](../legado-natural/) — o que você está modernizando (15 programas .NSN + 4 DDMs)

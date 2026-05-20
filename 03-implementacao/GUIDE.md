@@ -13,7 +13,9 @@
 > 4. Cobertura de testes ≥70%
 > 5. Cada commit cita `Implements REQ-XXX`
 
-![ESTÁGIO 03 de 04](https://img.shields.io/badge/EST%C3%81GIO-03%20de%2004-7FBA00?style=for-the-badge) ![Horário 15:00 – 16:10](https://img.shields.io/badge/HOR%C3%81RIO-16%3A15%20%E2%80%93%2017%3A30-1A1A1A?style=for-the-badge) ![Duração 75 min](https://img.shields.io/badge/DURA%C3%87%C3%83O-75%20min-737373?style=for-the-badge)
+![ESTÁGIO 03 de 04](https://img.shields.io/badge/EST%C3%81GIO-03%20de%2004-7FBA00?style=for-the-badge) ![Duração 70 min](https://img.shields.io/badge/DURA%C3%87%C3%83O-70%20min-737373?style=for-the-badge) ![Líderes Pares 3 e 4](https://img.shields.io/badge/L%C3%8DDERES-Pares%203%20e%204-1A1A1A?style=for-the-badge)
+
+> ⏰ **Cronograma exato** vive em [`TEAM-FLOW.md`](../TEAM-FLOW.md) §2. Os badges aqui mostram apenas a **duração** do estágio.
 
 > **Categoria:** Implementação · **Quem trabalha agora:** Pares 3 + 4 lideram
 
