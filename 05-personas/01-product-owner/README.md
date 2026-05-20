@@ -2,6 +2,10 @@
 
 # Product Owner — Kit Copilot
 
+![PERSONA Product Owner](https://img.shields.io/badge/PERSONA-Product%20Owner-F25022?style=for-the-badge) ![MARIO 👸 Peach](https://img.shields.io/badge/MARIO-👸%20Peach-1A1A1A?style=for-the-badge) ![PAR Par 1 · Visão](https://img.shields.io/badge/PAR-Par%201%20·%20Visão-737373?style=for-the-badge)
+
+> 🗺 **Você está aqui:** [Kit PT-BR](../../README.md) → [Personas](../OVERVIEW.md) → **Product Owner**
+
 > **Para quem é isto?** Para a pessoa que vai vestir esta persona durante o workshop.
 >
 > **O que você terá ao final desta leitura:**

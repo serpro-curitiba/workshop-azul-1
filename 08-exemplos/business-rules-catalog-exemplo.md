@@ -2,6 +2,10 @@
 
 # Catálogo de Regras de Negócio — Exemplo Preenchido
 
+![EXEMPLO Pronto](https://img.shields.io/badge/EXEMPLO-Pronto-7FBA00?style=for-the-badge) ![USE Como referência](https://img.shields.io/badge/USE-Como%20referência-1A1A1A?style=for-the-badge)
+
+> 🗺 **Você está aqui:** [Kit PT-BR](../README.md) → [Exemplos](README.md) → **business-rules-catalog-exemplo**
+
 
 > **Para quem é isto?** Para o time durante o Estágio 1 — referência de como o catálogo de regras de negócio fica quando bem feito.
 >

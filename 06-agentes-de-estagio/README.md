@@ -2,6 +2,10 @@
 
 # Agent Kits — 4 Agentes de Etapa do SDLC
 
+![CAMADA 06 Agentes](https://img.shields.io/badge/CAMADA-06%20Agentes-7FBA00?style=for-the-badge) ![TOTAL 4 mundos](https://img.shields.io/badge/TOTAL-4%20mundos-1A1A1A?style=for-the-badge) ![USE 1 por estágio](https://img.shields.io/badge/USE-1%20por%20estágio-737373?style=for-the-badge)
+
+> 🗺 **Você está aqui:** [Kit PT-BR](../README.md) → **Agentes de Estágio**
+
 
 > **Para quem é isto?** Para o time inteiro entender como os 4 agentes de estágio funcionam.
 >

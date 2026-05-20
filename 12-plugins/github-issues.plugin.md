@@ -2,6 +2,10 @@
 
 # Plugin do GitHub Issues
 
+![PLUGIN github-issues](https://img.shields.io/badge/PLUGIN-github-issues-1A1A1A?style=for-the-badge) ![OPCIONAL Estágio 4](https://img.shields.io/badge/OPCIONAL-Estágio%204-737373?style=for-the-badge)
+
+> 🗺 **Você está aqui:** [Kit PT-BR](../README.md) → [Plugins](README.md) → **github-issues**
+
 > **Para quem é isto?** Para o time que quer usar este plugin específico.
 >
 > **O que você terá ao final desta leitura:**

@@ -2,6 +2,10 @@
 
 # Relatório de Coerência do Kit de Agentes — v1.0.0
 
+![DOC Relatório interno](https://img.shields.io/badge/DOC-Relatório%20interno-737373?style=for-the-badge) ![TIPO Auditoria](https://img.shields.io/badge/TIPO-Auditoria-1A1A1A?style=for-the-badge)
+
+> 🗺 **Você está aqui:** [Kit PT-BR](../README.md) → [Docs](README.md) → **Coherence Report**
+
 > **Para quem é isto?** Documentação transversal usada durante o workshop.
 >
 > **O que você terá ao final desta leitura:** contexto adicional sobre o tópico do título.

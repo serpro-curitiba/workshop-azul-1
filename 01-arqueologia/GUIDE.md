@@ -3,6 +3,9 @@
 # Estágio 1 — Arqueologia Digital
 
 
+
+> 🗺 **Você está aqui:** [Kit PT-BR](../README.md) → [Estágio 1](README.md) → **GUIDE**
+
 > **Para quem é isto?** Para o par 1 (PO+RE) que lidera + todos os outros 4 pares trabalhando em paralelo. Este estágio é obrigatório.
 >
 > **O que você terá ao final desta leitura:**

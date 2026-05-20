@@ -2,6 +2,9 @@
 
 # ⚔️ Os 3 modos do Copilot (resumo)
 
+
+> 🗺 **Você está aqui:** [Kit PT-BR](../README.md) → [Conceitos](00-README.md) → **3 modos do Copilot**
+
 > **Para quem é isto?** Para quem precisa lembrar **rapidamente** quando usar Ask, Plan ou Agent.
 >
 > **Em uma frase:** **Ask** = conversar. **Plan** = abrir o mapa. **Agent** = delegar pro Yoshi.

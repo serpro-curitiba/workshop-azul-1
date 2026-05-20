@@ -2,6 +2,10 @@
 
 # Os 4 Agentes do SDLC — Explicados
 
+![DOC 4 Agentes](https://img.shields.io/badge/DOC-4%20Agentes-00A4EF?style=for-the-badge) ![USE Entender agent-kits](https://img.shields.io/badge/USE-Entender%20agent-kits-1A1A1A?style=for-the-badge)
+
+> 🗺 **Você está aqui:** [Kit PT-BR](../README.md) → [Docs](README.md) → **4 Agents Explained**
+
 > **Para quem é isto?** Documentação transversal usada durante o workshop.
 >
 > **O que você terá ao final desta leitura:** contexto adicional sobre o tópico do título.

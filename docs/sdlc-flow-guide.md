@@ -2,6 +2,10 @@
 
 # Fluxo SDLC — Personas × Agentes × Etapas
 
+![DOC SDLC Flow](https://img.shields.io/badge/DOC-SDLC%20Flow-00A4EF?style=for-the-badge) ![CONTEXTO Visão do ciclo](https://img.shields.io/badge/CONTEXTO-Visão%20do%20ciclo-1A1A1A?style=for-the-badge)
+
+> 🗺 **Você está aqui:** [Kit PT-BR](../README.md) → [Docs](README.md) → **SDLC Flow**
+
 > **Para quem é isto?** Documentação transversal usada durante o workshop.
 >
 > **O que você terá ao final desta leitura:** contexto adicional sobre o tópico do título.

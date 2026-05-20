@@ -3,6 +3,9 @@
 # specs/
 
 
+
+> 🗺 **Você está aqui:** [Kit PT-BR](../README.md) → **Specs**
+
 > **Para quem é isto?** Quem está no Estágio 2 e vai criar uma estrutura de spec usando Spec-Kit.
 >
 > **O que você terá ao final desta leitura:**

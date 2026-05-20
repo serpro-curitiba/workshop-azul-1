@@ -13,6 +13,10 @@ version: "1.0.0"
 
 # Exemplo: agente Archaeologist em ação
 
+![EXEMPLO Sessão real](https://img.shields.io/badge/EXEMPLO-Sessão%20real-7FBA00?style=for-the-badge) ![TIPO Transcript](https://img.shields.io/badge/TIPO-Transcript-1A1A1A?style=for-the-badge)
+
+> 🗺 **Você está aqui:** [Kit PT-BR](../../../README.md) → [Agentes](../../README.md) → **Exemplo**
+
 > **Para quem é isto?** Exemplo de sessão real com o agente de estágio. Use como referência de como conduzir a conversa.
 >
 > **Como ler:** veja o prompt do usuário → veja a resposta do agente → use o mesmo padrão na sua sessão.

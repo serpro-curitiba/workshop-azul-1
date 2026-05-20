@@ -2,6 +2,9 @@
 
 # 🧠 07 — Conceitos Explicados (com Analogias)
 
+
+> 🗺 **Você está aqui:** [Kit PT-BR](../README.md) → **Conceitos**
+
 > **Para quem é isto?** Para qualquer pessoa do time — especialmente quem **não programa** — que vai cruzar com siglas como EARS, ADR, Spec-Kit, Agent, bounded context.
 >
 > **O que você terá ao final de cada arquivo desta pasta:**

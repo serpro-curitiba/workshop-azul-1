@@ -2,6 +2,10 @@
 
 # OVERVIEW das 10 Personas — Em Uma Página
 
+![VISÃO 10 Personas](https://img.shields.io/badge/VISÃO-10%20Personas-00A4EF?style=for-the-badge) ![FORMATO 1 página](https://img.shields.io/badge/FORMATO-1%20página-1A1A1A?style=for-the-badge)
+
+> 🗺 **Você está aqui:** [Kit PT-BR](../README.md) → [Personas](README.md) → **OVERVIEW**
+
 
 > **Para quem é isto?** Para escolher seu par sem precisar abrir 10 PERSONA.md, ou comparar papéis rapidamente.
 >

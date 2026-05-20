@@ -3,6 +3,9 @@
 # Estágio 1 — Arqueologia
 
 
+
+> 🗺 **Você está aqui:** [Kit PT-BR](../README.md) → **Estágio 1**
+
 > **Para quem é isto?** Quem está chegando no estágio de arqueologia e precisa de visão de 1 página antes de abrir o GUIDE.
 >
 > **O que você terá ao final desta leitura:**

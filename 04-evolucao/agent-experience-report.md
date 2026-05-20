@@ -2,6 +2,10 @@
 
 # Relatório de Experiência com GitHub Copilot Agent
 
+![ESTÁGIO 04 Evolução](https://img.shields.io/badge/ESTÁGIO-04%20Evolução-FFB900?style=for-the-badge) ![TIPO Worksheet](https://img.shields.io/badge/TIPO-Worksheet-1A1A1A?style=for-the-badge) ![PREENCHA Durante S4](https://img.shields.io/badge/PREENCHA-Durante%20S4-737373?style=for-the-badge)
+
+> 🗺 **Você está aqui:** [Kit PT-BR](../README.md) → [Estágio 4](README.md) → **Agent Experience Report**
+
 > **Para quem é isto?** Este é um **artefato preenchido pelo time** durante o Estágio 4 (Evolução).
 >
 > **O que você terá ao final do estágio:**

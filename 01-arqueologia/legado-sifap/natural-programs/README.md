@@ -2,6 +2,10 @@
 
 # Programas Natural
 
+![LEGADO Programas .NSN](https://img.shields.io/badge/LEGADO-Programas%20.NSN-F25022?style=for-the-badge) ![ARQUIVOS 15 programas](https://img.shields.io/badge/ARQUIVOS-15%20programas-1A1A1A?style=for-the-badge)
+
+> 🗺 **Você está aqui:** [Kit PT-BR](../../../README.md) → [Estágio 1](../../README.md) → [Legado](../README.md) → **Natural Programs**
+
 > **Para quem é isto?** Para o time durante o Estágio 1, lendo os 15 programas Natural.
 >
 > **O que você terá ao final desta leitura:** lista de programas, divisão por par (3 cada), e ponto de partida para leitura.

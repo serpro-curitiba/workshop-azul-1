@@ -2,6 +2,9 @@
 
 # 🍄 Agentes Copilot como Super Mario Bros
 
+
+> 🗺 **Você está aqui:** [Kit PT-BR](../README.md) → [Conceitos](00-README.md) → **Agentes como Super Mario**
+
 > **Para quem é isto?** Para quem nunca selecionou um agente no Copilot Chat e está perdido entre "persona-kit", "agent-kit", Ask, Plan e Agent.
 >
 > **Em uma frase:** o workshop é um **co-op de Super Mario** com 5 jogadores. Sua **persona** é o seu **personagem**. O **agente do estágio** é o **mundo atual**. Os **3 modos do Copilot** são suas **ações de turno**.

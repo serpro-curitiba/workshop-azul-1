@@ -2,6 +2,10 @@
 
 # ADR-NNNN: <Título curto e decisivo>
 
+![ADR Template](https://img.shields.io/badge/ADR-Template-00A4EF?style=for-the-badge) ![COPIE Para ADR-NNNN.md](https://img.shields.io/badge/COPIE-Para%20ADR-NNNN.md-1A1A1A?style=for-the-badge)
+
+> 🗺 **Você está aqui:** [Kit PT-BR](../../README.md) → [Docs](../README.md) → [ADRs](README.md) → **Template**
+
 > **Para quem é isto?** Documentação transversal usada durante o workshop.
 >
 > **O que você terá ao final desta leitura:** contexto adicional sobre o tópico do título.

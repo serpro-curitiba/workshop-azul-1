@@ -2,6 +2,10 @@
 
 # 🆘 Troubleshooting Consolidado
 
+![DOC Troubleshooting](https://img.shields.io/badge/DOC-Troubleshooting-00A4EF?style=for-the-badge) ![USE Algo deu errado](https://img.shields.io/badge/USE-Algo%20deu%20errado-1A1A1A?style=for-the-badge)
+
+> 🗺 **Você está aqui:** [Kit PT-BR](../README.md) → [Docs](README.md) → **Troubleshooting**
+
 > **Para quem é isto?** Para quando algo deu errado e você quer ver se o erro já foi resolvido por alguém. Pesquise com `Ctrl+F`.
 >
 > **Como funciona:** problemas agrupados por **categoria**. Cada item tem **sintoma**, **causa provável**, **solução**.

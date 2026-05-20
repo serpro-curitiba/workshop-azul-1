@@ -2,6 +2,9 @@
 
 # 🎨 Spec-Kit como Super Mario Maker
 
+
+> 🗺 **Você está aqui:** [Kit PT-BR](../README.md) → [Conceitos](00-README.md) → **Spec-Kit como Mario Maker**
+
 > **Para quem é isto?** Para quem ouviu falar de "Spec-Driven Development" ou "Spec-Kit" e ficou com aquela cara de quem foi pego de surpresa.
 >
 > **Em uma frase:** Spec-Kit é o **Super Mario Maker** do nosso workshop — você **desenha a fase** antes de jogar. Sem ele, cinco pessoas pulando juntas viram cinco fases diferentes que não encaixam.

@@ -2,6 +2,10 @@
 
 # Fluxo do Time — Como 5 Pessoas Cobrem 10 Personas
 
+![FLUXO Time](https://img.shields.io/badge/FLUXO-Time-7FBA00?style=for-the-badge) ![DURAÇÃO 10 min de leitura](https://img.shields.io/badge/DURAÇÃO-10%20min%20de%20leitura-1A1A1A?style=for-the-badge) ![USE A toda hora](https://img.shields.io/badge/USE-A%20toda%20hora-737373?style=for-the-badge)
+
+> 🗺 **Você está aqui:** [Kit PT-BR](README.md) → **Team Flow**
+
 
 > **Para quem é isto?** Para todo participante do workshop. Fixe na tela durante o dia.
 >

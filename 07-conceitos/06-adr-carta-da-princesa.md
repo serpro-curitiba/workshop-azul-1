@@ -2,6 +2,9 @@
 
 # 💌 ADR como carta da Princesa
 
+
+> 🗺 **Você está aqui:** [Kit PT-BR](../README.md) → [Conceitos](00-README.md) → **ADR como carta**
+
 > **Para quem é isto?** Para quem ouviu "vamos escrever um ADR" e ficou pensando que era um exame médico.
 >
 > **Em uma frase:** ADR é uma **carta curta** que a Princesa Peach deixa em cima da mesa explicando *"escolhemos isto, não aquilo, e por quê"*. Quando o time mudar daqui a 6 meses, alguém abre a carta e entende a decisão sem precisar invocar fantasmas.

@@ -3,6 +3,9 @@
 # Scripts
 
 
+
+> 🗺 **Você está aqui:** [Kit PT-BR](../README.md) → **Scripts**
+
 > **Para quem é isto?** Quem precisa rodar `setup.sh` ou `check.sh` no terminal.
 >
 > **O que você terá ao final desta leitura:**

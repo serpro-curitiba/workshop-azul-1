@@ -2,6 +2,9 @@
 
 # 🍄 EARS como receita do Cogumelo Vermelho
 
+
+> 🗺 **Você está aqui:** [Kit PT-BR](../README.md) → [Conceitos](00-README.md) → **EARS como receita**
+
 > **Para quem é isto?** Para quem ouviu "vamos escrever EARS" no Estágio 2 e ficou sem saber por onde começar.
 >
 > **Em uma frase:** EARS é a **receita exata** do cogumelo que vai virar SIFAP 2.0 — sem ambiguidade, sem "a gosto", sem "uma pitada de…". Cada requisito vira uma frase com formato fixo, **testável**.

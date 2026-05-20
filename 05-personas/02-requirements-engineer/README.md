@@ -2,6 +2,10 @@
 
 # Requirements Engineer — Kit Copilot
 
+![PERSONA Requirements Engineer](https://img.shields.io/badge/PERSONA-Requirements%20Engineer-F25022?style=for-the-badge) ![MARIO 📖 Toad](https://img.shields.io/badge/MARIO-📖%20Toad-1A1A1A?style=for-the-badge) ![PAR Par 1 · Visão](https://img.shields.io/badge/PAR-Par%201%20·%20Visão-737373?style=for-the-badge)
+
+> 🗺 **Você está aqui:** [Kit PT-BR](../../README.md) → [Personas](../OVERVIEW.md) → **Requirements Engineer**
+
 > **Para quem é isto?** Para a pessoa que vai vestir esta persona durante o workshop.
 >
 > **O que você terá ao final desta leitura:**

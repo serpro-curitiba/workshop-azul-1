@@ -2,6 +2,10 @@
 
 # Documentação
 
+![PASTA Docs transversais](https://img.shields.io/badge/PASTA-Docs%20transversais-00A4EF?style=for-the-badge) ![USE Suporte](https://img.shields.io/badge/USE-Suporte-1A1A1A?style=for-the-badge)
+
+> 🗺 **Você está aqui:** [Kit PT-BR](../README.md) → **Docs**
+
 
 > **Para quem é isto?** Quem busca documentação transversal — independente de qual estágio está rodando.
 >

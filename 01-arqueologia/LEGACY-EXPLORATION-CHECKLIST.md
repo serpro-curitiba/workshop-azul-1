@@ -2,6 +2,10 @@
 
 # Checklist de Exploração do Legado
 
+![ESTÁGIO 01 Arqueologia](https://img.shields.io/badge/ESTÁGIO-01%20Arqueologia-F25022?style=for-the-badge) ![TIPO Worksheet](https://img.shields.io/badge/TIPO-Worksheet-1A1A1A?style=for-the-badge) ![PREENCHA Durante S1](https://img.shields.io/badge/PREENCHA-Durante%20S1-737373?style=for-the-badge)
+
+> 🗺 **Você está aqui:** [Kit PT-BR](../README.md) → [Estágio 1](README.md) → **LEGACY-EXPLORATION-CHECKLIST**
+
 > **Para quem é isto?** Para o time inteiro antes de fechar o Estágio 1. **HARD GATE** — sem isto, o time não passa para o Estágio 2.
 >
 > **O que você terá ao final desta leitura:** matriz completa do que cada par precisa entregar.

@@ -2,6 +2,10 @@
 
 # Cartões de Referência
 
+![CARTÕES 1 página](https://img.shields.io/badge/CARTÕES-1%20página-FFB900?style=for-the-badge) ![USE Resposta rápida](https://img.shields.io/badge/USE-Resposta%20rápida-1A1A1A?style=for-the-badge)
+
+> 🗺 **Você está aqui:** [Kit PT-BR](../README.md) → **Cheat-sheets**
+
 
 > **Para quem é isto?** Quem precisa de resposta rápida sem ler um guia completo.
 >

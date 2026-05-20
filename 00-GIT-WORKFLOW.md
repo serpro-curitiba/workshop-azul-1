@@ -2,6 +2,9 @@
 
 # 🌿 Git Workflow do Time — cada persona em sua branch
 
+
+> 🗺 **Você está aqui:** [Kit PT-BR](README.md) → **Git Workflow**
+
 > **Para quem é isto?** Para todo o time, especialmente quem nunca usou **branch por feature** ou nunca abriu um **Pull Request com review**.
 >
 > **O que você terá ao final desta leitura:**

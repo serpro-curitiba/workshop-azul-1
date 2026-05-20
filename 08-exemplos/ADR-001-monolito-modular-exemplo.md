@@ -2,6 +2,10 @@
 
 # ADR-001 — Adotar Monolito Modular em vez de Microsserviços
 
+![EXEMPLO Pronto](https://img.shields.io/badge/EXEMPLO-Pronto-7FBA00?style=for-the-badge) ![USE Como referência](https://img.shields.io/badge/USE-Como%20referência-1A1A1A?style=for-the-badge)
+
+> 🗺 **Você está aqui:** [Kit PT-BR](../README.md) → [Exemplos](README.md) → **ADR-001-monolito-modular-exemplo**
+
 
 > **Para quem é isto?** Para o EA/SA no Estágio 2 — referência de ADR profissional com alternativas rejeitadas.
 >

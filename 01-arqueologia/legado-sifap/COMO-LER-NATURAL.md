@@ -2,6 +2,10 @@
 
 # Como Ler um Programa Natural Sem Saber Natural
 
+![GUIA Natural sem ser dev](https://img.shields.io/badge/GUIA-Natural%20sem%20ser%20dev-F25022?style=for-the-badge) ![DURAÇÃO 10 min](https://img.shields.io/badge/DURAÇÃO-10%20min-1A1A1A?style=for-the-badge) ![USE Antes do S1](https://img.shields.io/badge/USE-Antes%20do%20S1-737373?style=for-the-badge)
+
+> 🗺 **Você está aqui:** [Kit PT-BR](../../README.md) → [Estágio 1](../README.md) → [Legado](README.md) → **Como ler Natural**
+
 > **Para quem é isto?** Para você (PO, Tech Writer, analista de negócio, dev junior, qualquer um) que vai abrir um arquivo `.NSN` no Estágio 1 e precisa **extrair as regras de negócio** sem ficar perdido na sintaxe.
 >
 > **Spoiler:** você só precisa ler 4 construções: `IF/END-IF`, `MOVE`, `COMPUTE` e os comentários `*`. O resto é decoração.

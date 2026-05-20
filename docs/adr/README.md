@@ -2,6 +2,10 @@
 
 # Registros de Decisão de Arquitetura (ADRs)
 
+![DOC ADRs do kit](https://img.shields.io/badge/DOC-ADRs%20do%20kit-00A4EF?style=for-the-badge) ![TIPO Índice](https://img.shields.io/badge/TIPO-Índice-1A1A1A?style=for-the-badge)
+
+> 🗺 **Você está aqui:** [Kit PT-BR](../../README.md) → [Docs](../README.md) → **ADRs**
+
 > **Para quem é isto?** Documentação transversal usada durante o workshop.
 >
 > **O que você terá ao final desta leitura:** contexto adicional sobre o tópico do título.

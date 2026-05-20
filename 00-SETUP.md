@@ -2,6 +2,10 @@
 
 # Guia de Setup — Do Zero ao Código
 
+![SETUP 00](https://img.shields.io/badge/SETUP-00-00A4EF?style=for-the-badge) ![DURAÇÃO 45 min](https://img.shields.io/badge/DURAÇÃO-45%20min-1A1A1A?style=for-the-badge) ![QUANDO Antes do dia 2](https://img.shields.io/badge/QUANDO-Antes%20do%20dia%202-737373?style=for-the-badge)
+
+> 🗺 **Você está aqui:** [Kit PT-BR](README.md) → **Setup**
+
 
 > **Para quem é isto?** Para a pessoa que vai preparar o ambiente do time antes do dia 2 — líder do time ou cada membro no próprio laptop.
 >

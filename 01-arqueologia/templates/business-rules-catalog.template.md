@@ -16,6 +16,10 @@ tags: ["template", "business-rules", "archaeology", "stage-1"]
 
 # Catálogo de Regras de Negócio
 
+![TEMPLATE business-rules-catalog](https://img.shields.io/badge/TEMPLATE-business-rules-catalog-737373?style=for-the-badge) ![COPIE Não edite o original](https://img.shields.io/badge/COPIE-Não%20edite%20o%20original-1A1A1A?style=for-the-badge)
+
+> 🗺 **Você está aqui:** [Kit PT-BR](../../README.md) → [Estágio 1](../README.md) → **Templates** → **business-rules-catalog**
+
 > 📋 **Este arquivo é um TEMPLATE.** Copie para o seu repositório de time e preencha com os dados do seu time. Não edite o original.
 
 

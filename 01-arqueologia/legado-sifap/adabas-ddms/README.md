@@ -2,6 +2,10 @@
 
 # Arquivos DDM Adabas
 
+![LEGADO DDMs Adabas](https://img.shields.io/badge/LEGADO-DDMs%20Adabas-F25022?style=for-the-badge) ![ARQUIVOS 4 DDMs](https://img.shields.io/badge/ARQUIVOS-4%20DDMs-1A1A1A?style=for-the-badge)
+
+> 🗺 **Você está aqui:** [Kit PT-BR](../../../README.md) → [Estágio 1](../../README.md) → [Legado](../README.md) → **Adabas DDMs**
+
 > **Para quem é isto?** Para o time durante o Estágio 1, especialmente o Par 4 (DBA + QA) que lidera o mapeamento de DDMs → PostgreSQL.
 >
 > **O que você terá ao final desta leitura:** lista de DDMs disponíveis e como ler a estrutura FDT.

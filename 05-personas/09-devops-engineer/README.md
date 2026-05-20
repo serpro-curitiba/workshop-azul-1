@@ -2,6 +2,10 @@
 
 # DevOps Engineer — Kit Copilot
 
+![PERSONA Devops Engineer](https://img.shields.io/badge/PERSONA-Devops%20Engineer-1A1A1A?style=for-the-badge) ![MARIO 🍄 Captain Toad](https://img.shields.io/badge/MARIO-🍄%20Captain%20Toad-1A1A1A?style=for-the-badge) ![PAR Par 5 · Operações](https://img.shields.io/badge/PAR-Par%205%20·%20Operações-737373?style=for-the-badge)
+
+> 🗺 **Você está aqui:** [Kit PT-BR](../../README.md) → [Personas](../OVERVIEW.md) → **Devops Engineer**
+
 > **Para quem é isto?** Para a pessoa que vai vestir esta persona durante o workshop.
 >
 > **O que você terá ao final desta leitura:**

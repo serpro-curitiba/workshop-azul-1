@@ -2,6 +2,10 @@
 
 # @archaeologist — Estágio 1: Arqueologia
 
+![MUNDO 1 de 4](https://img.shields.io/badge/MUNDO-1%20de%204-F25022?style=for-the-badge) ![AGENTE @archaeologist](https://img.shields.io/badge/AGENTE-@archaeologist-1A1A1A?style=for-the-badge) ![ESTÁGIO 1](https://img.shields.io/badge/ESTÁGIO-1-737373?style=for-the-badge)
+
+> 🗺 **Você está aqui:** [Kit PT-BR](../../README.md) → [Agentes](../README.md) → **@archaeologist**
+
 
 > **Para quem é isto?** Para o time durante o Estágio 1 — todos os 5 pares em paralelo.
 >

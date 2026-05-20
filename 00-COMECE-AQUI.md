@@ -2,6 +2,10 @@
 
 # Primeiros 15 Minutos — Comece Aqui
 
+![INÍCIO 00](https://img.shields.io/badge/INÍCIO-00-F25022?style=for-the-badge) ![DURAÇÃO 15 min](https://img.shields.io/badge/DURAÇÃO-15%20min-1A1A1A?style=for-the-badge) ![AUDIÊNCIA Todo o time](https://img.shields.io/badge/AUDIÊNCIA-Todo%20o%20time-737373?style=for-the-badge)
+
+> 🗺 **Você está aqui:** [Kit PT-BR](README.md) → **Comece aqui**
+
 > **Para quem é isto?** Para você que acabou de chegar e quer saber: *"o que eu faço agora?"*. Não importa se você é Product Owner, Tech Writer, Dev, analista de negócio ou DBA — os 15 minutos abaixo servem para todo mundo.
 >
 > **O que você terá ao final destes 15 minutos:**

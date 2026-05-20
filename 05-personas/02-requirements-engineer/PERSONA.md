@@ -2,6 +2,8 @@
 
 # Persona — Requirements Engineer
 
+> 🗺 **Você está aqui:** [Kit PT-BR](../../README.md) → [Personas](../OVERVIEW.md) → [Requirements Engineer](README.md) → **PERSONA**
+
 
 > **Para quem é isto?** Para a pessoa que vai vestir a persona **Requirements Engineer** no workshop. Foco: EARS, REQ-IDs, critérios de aceitação.
 >

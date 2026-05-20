@@ -2,6 +2,10 @@
 
 # ❓ FAQ — Perguntas Frequentes
 
+![DOC FAQ](https://img.shields.io/badge/DOC-FAQ-00A4EF?style=for-the-badge) ![USE Dúvida específica](https://img.shields.io/badge/USE-Dúvida%20específica-1A1A1A?style=for-the-badge)
+
+> 🗺 **Você está aqui:** [Kit PT-BR](../README.md) → [Docs](README.md) → **FAQ**
+
 > **Para quem é isto?** Para você que tem uma dúvida específica e quer resposta em uma frase.
 >
 > **Como usar:** `Ctrl+F` na pergunta. Se não achar, abra [troubleshooting.md](troubleshooting.md).

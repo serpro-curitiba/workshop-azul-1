@@ -2,6 +2,10 @@
 
 # Plugins Compartilhados
 
+![CAMADA Plugins](https://img.shields.io/badge/CAMADA-Plugins-1A1A1A?style=for-the-badge) ![OPCIONAL Estágio 4](https://img.shields.io/badge/OPCIONAL-Estágio%204-737373?style=for-the-badge)
+
+> 🗺 **Você está aqui:** [Kit PT-BR](../README.md) → **Plugins**
+
 > **Para quem é isto?** Para times que querem estender o Copilot com integrações externas (GitHub, Azure DevOps).
 >
 > **O que você terá ao final desta leitura:**

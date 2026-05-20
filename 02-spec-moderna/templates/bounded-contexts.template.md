@@ -16,6 +16,10 @@ tags: ["template", "bounded-contexts", "architect", "stage-2"]
 
 # Mapa de Bounded Contexts
 
+![TEMPLATE bounded-contexts](https://img.shields.io/badge/TEMPLATE-bounded-contexts-737373?style=for-the-badge) ![COPIE Não edite o original](https://img.shields.io/badge/COPIE-Não%20edite%20o%20original-1A1A1A?style=for-the-badge)
+
+> 🗺 **Você está aqui:** [Kit PT-BR](../../README.md) → [Estágio 2](../README.md) → **Templates** → **bounded-contexts**
+
 > 📋 **Este arquivo é um TEMPLATE.** Copie para o seu repositório de time e preencha com os dados do seu time. Não edite o original.
 
 

@@ -2,6 +2,10 @@
 
 # Exemplos Preenchidos — Veja Como Fica Pronto
 
+![PASTA 08 Exemplos](https://img.shields.io/badge/PASTA-08%20Exemplos-7FBA00?style=for-the-badge) ![USE Como referência](https://img.shields.io/badge/USE-Como%20referência-1A1A1A?style=for-the-badge)
+
+> 🗺 **Você está aqui:** [Kit PT-BR](../README.md) → **Exemplos**
+
 
 > **Para quem é isto?** Quem está prestes a criar um artefato (spec, ADR, Flyway, etc.) e quer ver como fica bem feito.
 >

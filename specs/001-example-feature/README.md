@@ -3,6 +3,9 @@
 # 001 — Funcionalidade de Exemplo
 
 
+
+> 🗺 **Você está aqui:** [Kit PT-BR](../../README.md) → [Specs](../README.md) → **001-example-feature**
+
 > **Para quem é isto?** Quem quer ver um exemplo concreto da estrutura `specs/NNN-feature/` antes de criar a sua.
 >
 > **O que você terá ao final desta leitura:**

@@ -16,6 +16,10 @@ tags: ["template", "retrospective", "evolution", "stage-4"]
 
 # Relatório de Experiência com Agentes — <!-- placeholder: Nome da Equipe -->
 
+![TEMPLATE agent-experience-report](https://img.shields.io/badge/TEMPLATE-agent-experience-report-737373?style=for-the-badge) ![COPIE Não edite o original](https://img.shields.io/badge/COPIE-Não%20edite%20o%20original-1A1A1A?style=for-the-badge)
+
+> 🗺 **Você está aqui:** [Kit PT-BR](../../README.md) → [Estágio 4](../README.md) → **Templates** → **agent-experience-report**
+
 > 📋 **Este arquivo é um TEMPLATE.** Copie para o seu repositório de time e preencha com os dados do seu time. Não edite o original.
 
 

@@ -3,6 +3,9 @@
 # Estágio 4 — Evolução com Agentes (40 min)
 
 
+
+> 🗺 **Você está aqui:** [Kit PT-BR](../README.md) → [Estágio 4](README.md) → **GUIDE**
+
 > **Para quem é isto?** Para o par 5 (DevOps+TW) que lidera + par 3 que co-lidera (escreve Issues e revisa PRs do Agent).
 >
 > **O que você terá ao final desta leitura:**

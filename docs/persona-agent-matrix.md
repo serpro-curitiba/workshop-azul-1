@@ -2,6 +2,10 @@
 
 # Matriz Persona × Agente
 
+![DOC Persona × Agente](https://img.shields.io/badge/DOC-Persona%20×%20Agente-00A4EF?style=for-the-badge) ![USE Quem faz o quê](https://img.shields.io/badge/USE-Quem%20faz%20o%20quê-1A1A1A?style=for-the-badge)
+
+> 🗺 **Você está aqui:** [Kit PT-BR](../README.md) → [Docs](README.md) → **Persona-Agent Matrix**
+
 > **Para quem é isto?** Documentação transversal usada durante o workshop.
 >
 > **O que você terá ao final desta leitura:** contexto adicional sobre o tópico do título.

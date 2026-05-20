@@ -2,6 +2,8 @@
 
 # Persona — QA Engineer
 
+> 🗺 **Você está aqui:** [Kit PT-BR](../../README.md) → [Personas](../OVERVIEW.md) → [Qa Engineer](README.md) → **PERSONA**
+
 
 > **Para quem é isto?** Para a pessoa que vai vestir a persona **QA Engineer** no workshop. Foco: BDD, cobertura, gates de teste.
 >

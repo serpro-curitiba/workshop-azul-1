@@ -16,6 +16,10 @@ tags: ["template", "mysteries", "archaeology", "stage-1"]
 
 # Catálogo de Mistérios — Estágio 1
 
+![TEMPLATE mysteries-found](https://img.shields.io/badge/TEMPLATE-mysteries-found-737373?style=for-the-badge) ![COPIE Não edite o original](https://img.shields.io/badge/COPIE-Não%20edite%20o%20original-1A1A1A?style=for-the-badge)
+
+> 🗺 **Você está aqui:** [Kit PT-BR](../../README.md) → [Estágio 1](../README.md) → **Templates** → **mysteries-found**
+
 > 📋 **Este arquivo é um TEMPLATE.** Copie para o seu repositório de time e preencha com os dados do seu time. Não edite o original.
 
 

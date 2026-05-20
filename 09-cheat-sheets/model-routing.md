@@ -3,6 +3,9 @@
 # Roteamento de modelos Claude — Cartão de referência
 
 
+
+> 🗺 **Você está aqui:** [Kit PT-BR](../README.md) → [Cheat-sheets](README.md) → **Model routing**
+
 > **Para quem é isto?** Quem precisa decidir entre Haiku, Sonnet ou Opus para a próxima tarefa.
 >
 > **O que você terá ao final desta leitura:**

@@ -2,6 +2,10 @@
 
 # Software Architect — Kit Copilot
 
+![PERSONA Software Architect](https://img.shields.io/badge/PERSONA-Software%20Architect-00A4EF?style=for-the-badge) ![MARIO 🔷 Daisy](https://img.shields.io/badge/MARIO-🔷%20Daisy-1A1A1A?style=for-the-badge) ![PAR Par 2 · Arquitetura](https://img.shields.io/badge/PAR-Par%202%20·%20Arquitetura-737373?style=for-the-badge)
+
+> 🗺 **Você está aqui:** [Kit PT-BR](../../README.md) → [Personas](../OVERVIEW.md) → **Software Architect**
+
 > **Para quem é isto?** Para a pessoa que vai vestir esta persona durante o workshop.
 >
 > **O que você terá ao final desta leitura:**

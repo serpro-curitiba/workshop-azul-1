@@ -2,6 +2,8 @@
 
 # Persona — Technical Lead
 
+> 🗺 **Você está aqui:** [Kit PT-BR](../../README.md) → [Personas](../OVERVIEW.md) → [Technical Lead](README.md) → **PERSONA**
+
 
 > **Para quem é isto?** Para a pessoa que vai vestir a persona **Technical Lead** no workshop. Foco: padrões, revisão, orquestração do agente.
 >

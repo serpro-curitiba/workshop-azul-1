@@ -2,6 +2,9 @@
 
 # Glossário Visual — Jargão Decodificado
 
+
+> 🗺 **Você está aqui:** [Kit PT-BR](../README.md) → [Conceitos](00-README.md) → **Glossário Visual**
+
 > **Para quem é isto?** Para qualquer pessoa do time (especialmente PO, Tech Writer, analistas e quem não programa há um tempo) que vai cruzar com estes termos hoje. Cada verbete tem **três linhas só**: o que é, uma analogia do dia-a-dia, e onde aparece no workshop.
 >
 > **Como usar:** abra esta página em uma aba à parte e volte aqui sempre que tropeçar em uma sigla. Você não precisa decorar nada — só precisa saber onde olhar.

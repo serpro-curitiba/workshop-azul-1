@@ -3,6 +3,9 @@
 # GitHub Copilot em 3 modos — Cartão de referência
 
 
+
+> 🗺 **Você está aqui:** [Kit PT-BR](../README.md) → [Cheat-sheets](README.md) → **Copilot 3 modos**
+
 > **Para quem é isto?** Quem está com dúvida sobre qual modo do Copilot acionar agora.
 >
 > **O que você terá ao final desta leitura:**

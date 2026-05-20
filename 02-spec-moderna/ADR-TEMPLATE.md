@@ -2,6 +2,10 @@
 
 # ADR-XXX: [Título da Decisão]
 
+![ESTÁGIO 02 Spec](https://img.shields.io/badge/ESTÁGIO-02%20Spec-00A4EF?style=for-the-badge) ![TIPO Template](https://img.shields.io/badge/TIPO-Template-1A1A1A?style=for-the-badge) ![COPIE Para ADR-NNN.md](https://img.shields.io/badge/COPIE-Para%20ADR-NNN.md-737373?style=for-the-badge)
+
+> 🗺 **Você está aqui:** [Kit PT-BR](../README.md) → [Estágio 2](README.md) → **ADR Template**
+
 > 📋 **Este arquivo é um TEMPLATE.** Copie para `ADR-NNN-titulo.md` e preencha. **Não edite o original.**
 >
 > 📘 Veja exemplo completo em [`../08-exemplos/ADR-001-monolito-modular-exemplo.md`](../08-exemplos/ADR-001-monolito-modular-exemplo.md).

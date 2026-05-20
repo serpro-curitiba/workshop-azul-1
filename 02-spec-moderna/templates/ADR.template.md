@@ -16,6 +16,10 @@ tags: ["template", "adr", "architect", "stage-2"]
 
 # ADR-<!-- placeholder: NNN -->: <!-- placeholder: Título -->
 
+![TEMPLATE ADR](https://img.shields.io/badge/TEMPLATE-ADR-737373?style=for-the-badge) ![COPIE Não edite o original](https://img.shields.io/badge/COPIE-Não%20edite%20o%20original-1A1A1A?style=for-the-badge)
+
+> 🗺 **Você está aqui:** [Kit PT-BR](../../README.md) → [Estágio 2](../README.md) → **Templates** → **ADR**
+
 > 📋 **Este arquivo é um TEMPLATE.** Copie para o seu repositório de time e preencha com os dados do seu time. Não edite o original.
 
 

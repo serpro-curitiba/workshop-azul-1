@@ -3,6 +3,9 @@
 # Estágio 2 — Spec Moderna (60 min)
 
 
+
+> 🗺 **Você está aqui:** [Kit PT-BR](../README.md) → [Estágio 2](README.md) → **GUIDE**
+
 > **Para quem é isto?** Para o par 2 (EA+SA) que lidera + par 1 (escopo) + par 5 (revisão de clareza).
 >
 > **O que você terá ao final desta leitura:**

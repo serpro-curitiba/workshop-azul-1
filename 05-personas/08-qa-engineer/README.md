@@ -2,6 +2,10 @@
 
 # QA Engineer — Kit Copilot
 
+![PERSONA Qa Engineer](https://img.shields.io/badge/PERSONA-Qa%20Engineer-FFB900?style=for-the-badge) ![MARIO 🐢 Koopa](https://img.shields.io/badge/MARIO-🐢%20Koopa-1A1A1A?style=for-the-badge) ![PAR Par 4 · Qualidade](https://img.shields.io/badge/PAR-Par%204%20·%20Qualidade-737373?style=for-the-badge)
+
+> 🗺 **Você está aqui:** [Kit PT-BR](../../README.md) → [Personas](../OVERVIEW.md) → **Qa Engineer**
+
 > **Para quem é isto?** Para a pessoa que vai vestir esta persona durante o workshop.
 >
 > **O que você terá ao final desta leitura:**

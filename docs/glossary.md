@@ -2,6 +2,10 @@
 
 # Glossário de Domínio
 
+![DOC Glossário canônico](https://img.shields.io/badge/DOC-Glossário%20canônico-00A4EF?style=for-the-badge) ![VARIANTE Versão visual em 07-conceitos](https://img.shields.io/badge/VARIANTE-Versão%20visual%20em%2007-conceitos-1A1A1A?style=for-the-badge)
+
+> 🗺 **Você está aqui:** [Kit PT-BR](../README.md) → [Docs](README.md) → **Glossário**
+
 > **Para quem é isto?** Glossário canônico de termos do projeto (estruturado, sem analogias).
 >
 > **Quer a versão com analogias?** → [`../07-conceitos/03-glossario-visual.md`](../07-conceitos/03-glossario-visual.md)

@@ -3,6 +3,9 @@
 # Spec-Kit — Cartão de Referência
 
 
+
+> 🗺 **Você está aqui:** [Kit PT-BR](../README.md) → [Cheat-sheets](README.md) → **Spec-Kit workflow**
+
 > **Para quem é isto?** Quem está no Estágio 2 e não sabe qual `/speckit.*` usar agora.
 >
 > **O que você terá ao final desta leitura:**

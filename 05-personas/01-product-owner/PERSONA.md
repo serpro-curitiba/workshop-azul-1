@@ -2,6 +2,8 @@
 
 # Persona — Product Owner
 
+> 🗺 **Você está aqui:** [Kit PT-BR](../../README.md) → [Personas](../OVERVIEW.md) → [Product Owner](README.md) → **PERSONA**
+
 
 > **Para quem é isto?** Para a pessoa que vai vestir a persona **Product Owner** no workshop. Foco: produto, escopo, valor de negócio.
 >

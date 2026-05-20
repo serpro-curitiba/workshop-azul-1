@@ -2,6 +2,10 @@
 
 # 🗺 SITEMAP — Mapa Visual do Kit
 
+![NAVEGAÇÃO Sitemap](https://img.shields.io/badge/NAVEGAÇÃO-Sitemap-FFB900?style=for-the-badge) ![USE Quando se perder](https://img.shields.io/badge/USE-Quando%20se%20perder-1A1A1A?style=for-the-badge)
+
+> 🗺 **Você está aqui:** [Kit PT-BR](README.md) → **Sitemap**
+
 > **Para quem é isto?** Para você que se perdeu no meio do dia, ou para alguém perguntando onde está aquele arquivo.
 >
 > **O que você terá ao final desta leitura:**

@@ -2,6 +2,10 @@
 
 # @architect — Estágio 2: Spec Moderna
 
+![MUNDO 2 de 4](https://img.shields.io/badge/MUNDO-2%20de%204-00A4EF?style=for-the-badge) ![AGENTE @architect](https://img.shields.io/badge/AGENTE-@architect-1A1A1A?style=for-the-badge) ![ESTÁGIO 2](https://img.shields.io/badge/ESTÁGIO-2-737373?style=for-the-badge)
+
+> 🗺 **Você está aqui:** [Kit PT-BR](../../README.md) → [Agentes](../README.md) → **@architect**
+
 
 > **Para quem é isto?** Para o Par 2 (EA+SA) durante o Estágio 2.
 >

@@ -2,6 +2,10 @@
 
 # Persona Kits
 
+![CAMADA 05 Personas](https://img.shields.io/badge/CAMADA-05%20Personas-00A4EF?style=for-the-badge) ![TOTAL 10 personas](https://img.shields.io/badge/TOTAL-10%20personas-1A1A1A?style=for-the-badge) ![ESCOLHA 2 por pessoa](https://img.shields.io/badge/ESCOLHA-2%20por%20pessoa-737373?style=for-the-badge)
+
+> 🗺 **Você está aqui:** [Kit PT-BR](../README.md) → **Personas**
+
 
 > **Para quem é isto?** Quem vai instalar os persona-kits Copilot no laptop.
 >
