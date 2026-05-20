@@ -2,6 +2,11 @@
 
 # Registros de Decisão de Arquitetura (ADRs)
 
+> **Para quem é isto?** Documentação transversal usada durante o workshop.
+>
+> **O que você terá ao final desta leitura:** contexto adicional sobre o tópico do título.
+
+
 > Por que ADRs? Decisões tomadas sob pressão de tempo são esquecidas. O você do futuro vai
 > redescobrir as mesmas opções e perder horas. ADRs são 5 minutos de escrita agora
 > que economizam 50 minutos depois.

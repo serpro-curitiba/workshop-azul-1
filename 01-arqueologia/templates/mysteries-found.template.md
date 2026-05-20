@@ -1,3 +1,5 @@
+<!-- markdownlint-disable MD013 MD025 MD026 MD028 MD029 MD034 MD040 MD051 MD060 -->
+
 ---
 title: "Modelo: Mistérios Encontrados"
 description: "Esqueleto de catálogo para perguntas em aberto via /catalog-mysteries"
@@ -13,6 +15,9 @@ tags: ["template", "mysteries", "archaeology", "stage-1"]
 <!-- Como usar: execute /catalog-mysteries para preencher. -->
 
 # Catálogo de Mistérios — Estágio 1
+
+> 📋 **Este arquivo é um TEMPLATE.** Copie para o seu repositório de time e preencha com os dados do seu time. Não edite o original.
+
 
 **Equipe:** <!-- placeholder -->
 

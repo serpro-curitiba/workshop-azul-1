@@ -1,3 +1,5 @@
+<!-- markdownlint-disable MD013 MD025 MD026 MD028 MD029 MD034 MD040 MD051 MD060 -->
+
 ---
 title: "Exemplo: agente Architect em ação"
 description: "Transcrição didática de sessão mostrando como o agente Architect recorta bounded contexts a partir da análise do legado"
@@ -10,6 +12,11 @@ version: "1.0.0"
 <!-- markdownlint-disable MD013 MD032 MD060 -->
 
 # Exemplo: agente Architect em ação
+
+> **Para quem é isto?** Exemplo de sessão real com o agente de estágio. Use como referência de como conduzir a conversa.
+>
+> **Como ler:** veja o prompt do usuário → veja a resposta do agente → use o mesmo padrão na sua sessão.
+
 
 ## Cenário
 

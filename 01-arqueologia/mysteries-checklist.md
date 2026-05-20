@@ -2,6 +2,17 @@
 
 # Checklist de Mistérios do SIFAP
 
+> **Para quem é isto?** Este é um **artefato preenchido pelo time** durante o Estágio 1 (Arqueologia).
+>
+> **O que você terá ao final do estágio:**
+>
+> 1. Este documento totalmente preenchido com os dados reais do legado SIFAP
+> 2. Rastreabilidade para `01-arqueologia/legado-sifap/` (programas `.NSN` e DDMs)
+> 3. Base de evidência usada nas EARS do Estágio 2 (`source_legacy:`)
+>
+> 📘 **Guia passo a passo:** [`GUIDE.md`](GUIDE.md).
+
+
 > Há **10 regras de negócio escondidas** e **3 easter eggs** plantados no código legado. Quanto mais seu time encontrar, melhor a nota na rubrica (dimensão A1).
 
 ## Por que isso existe
@@ -58,3 +69,25 @@ Marque [x] quando encontrar:
 - Compare o que a **documentação diz** com o que o **código faz** — as inconsistências são intencionais
 - Os DDMs também contêm pistas em seus comentários
 - Se travar, levante a mão — o facilitador pode dar uma dica calibrada após 90 minutos
+
+---
+
+### Continuar a leitura
+
+<table width="100%">
+<tr>
+<td width="50%" valign="top" align="left">
+<sub><strong>← ANTERIOR</strong></sub><br/>
+<a href="GUIDE.md"><strong>GUIDE do Estágio 1</strong></a><br/>
+<sub>Passo a passo do estágio.</sub>
+</td>
+<td width="50%" valign="top" align="right">
+<sub><strong>PRÓXIMO →</strong></sub><br/>
+<a href="mysteries-found.md"><strong>mysteries-found.md</strong></a><br/>
+<sub>Onde você registra os mistérios.</sub>
+</td>
+</tr>
+</table>
+
+<sub>↑ <a href="README.md">Voltar ao Kit PT-BR</a></sub>
+

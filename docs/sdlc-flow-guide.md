@@ -2,6 +2,11 @@
 
 # Fluxo SDLC — Personas × Agentes × Etapas
 
+> **Para quem é isto?** Documentação transversal usada durante o workshop.
+>
+> **O que você terá ao final desta leitura:** contexto adicional sobre o tópico do título.
+
+
 > **Este é o mapa que faltava.** O seu cartão de persona diz _o que você possui_. O kit de agente diz _como a IA ajuda_. Este documento diz _quando tudo se conecta_ — o fluxo completo de 8 horas, com cada passagem, cada troca de agente e cada entregável em sequência.
 
 Imprima esta página. Deixe-a fixada ao lado da sua tela. Ela é o seu GPS do dia.
@@ -237,3 +242,26 @@ O agente `@builder` escreve código. O Spec-Kit mantém spec, plan e tasks como 
 | Anterior                     | Início                                     | Próximo                                  |
 | ---------------------------- | ------------------------------------------ | ---------------------------------------- |
 | [Fluxo do Time](../00-TEAM-FLOW.md) | [Página Inicial do Kit do Time](../README.md) | [Kits de agentes](../06-agentes-de-estagio/README.md) |
+
+
+---
+
+### Continuar a leitura
+
+<table width="100%">
+<tr>
+<td width="50%" valign="top" align="left">
+<sub><strong>← ANTERIOR</strong></sub><br/>
+<a href="persona-agent-matrix.md"><strong>Persona-agent matrix</strong></a><br/>
+<sub>Matriz de papéis.</sub>
+</td>
+<td width="50%" valign="top" align="right">
+<sub><strong>PRÓXIMO →</strong></sub><br/>
+<a href="runbook.md"><strong>Runbook</strong></a><br/>
+<sub>Operação do ambiente.</sub>
+</td>
+</tr>
+</table>
+
+<sub>↑ <a href="../README.md">Voltar ao Kit PT-BR</a></sub>
+

@@ -2,6 +2,11 @@
 
 # Os 4 Agentes do SDLC — Explicados
 
+> **Para quem é isto?** Documentação transversal usada durante o workshop.
+>
+> **O que você terá ao final desta leitura:** contexto adicional sobre o tópico do título.
+
+
 Este documento explica a lógica por trás dos quatro agentes de etapa do workshop. Leia quando alguém perguntar: "por que temos agentes de etapa se cada persona já tem seu próprio kit?"
 
 ## A ideia em uma frase
@@ -97,3 +102,26 @@ Você entendeu o modelo quando consegue explicar estas três frases para outra p
 | [Matriz Persona-Agente](persona-agent-matrix.md) | [Kit PT-BR](../README.md) | [Kits de agentes](../06-agentes-de-estagio/README.md) |
 
 — Paula
+
+
+---
+
+### Continuar a leitura
+
+<table width="100%">
+<tr>
+<td width="50%" valign="top" align="left">
+<sub><strong>← ANTERIOR</strong></sub><br/>
+<a href="persona-agent-matrix.md"><strong>Persona-agent matrix</strong></a><br/>
+<sub>Matriz de papéis.</sub>
+</td>
+<td width="50%" valign="top" align="right">
+<sub><strong>PRÓXIMO →</strong></sub><br/>
+<a href="sdlc-flow-guide.md"><strong>SDLC flow</strong></a><br/>
+<sub>Fluxo do SDLC.</sub>
+</td>
+</tr>
+</table>
+
+<sub>↑ <a href="../README.md">Voltar ao Kit PT-BR</a></sub>
+

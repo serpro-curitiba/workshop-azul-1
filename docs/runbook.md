@@ -2,6 +2,15 @@
 
 # Runbook
 
+> **Para quem é isto?** Para o time durante o workshop e quem opera o ambiente local + CI/CD.
+>
+> **O que você terá ao final desta leitura:**
+>
+> 1. Comandos para subir/derrubar ambiente local
+> 2. Como ler status do CI
+> 3. O que fazer quando algo falha
+
+
 > O que fazer quando algo roda (ou não roda). O DevOps Engineer é responsável por este arquivo.
 
 ## Local — primeira vez
@@ -68,3 +77,25 @@ terraform apply -var-file=envs/dev/terraform.tfvars
 - Qualquer coisa irreversível (por exemplo, `terraform destroy` executado por engano).
 
 Use o formato de escalonamento de 3 linhas de [00-TEAM-FLOW.md §4](../00-TEAM-FLOW.md).
+
+---
+
+### Continuar a leitura
+
+<table width="100%">
+<tr>
+<td width="50%" valign="top" align="left">
+<sub><strong>← ANTERIOR</strong></sub><br/>
+<a href="FAQ.md"><strong>FAQ</strong></a><br/>
+<sub>Perguntas frequentes.</sub>
+</td>
+<td width="50%" valign="top" align="right">
+<sub><strong>PRÓXIMO →</strong></sub><br/>
+<a href="troubleshooting.md"><strong>Troubleshooting</strong></a><br/>
+<sub>Erros comuns e soluções.</sub>
+</td>
+</tr>
+</table>
+
+<sub>↑ <a href="README.md">Voltar ao Kit PT-BR</a></sub>
+

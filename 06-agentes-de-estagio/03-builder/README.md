@@ -77,3 +77,26 @@ PostgreSQL/JPA e Next.js, começando pelos testes quando houver regra de negóci
 | [@architect](../02-architect/README.md) | [Kit PT-BR](../../README.md) | [@evolution](../04-evolution/README.md) |
 
 — Paula
+
+
+---
+
+### Continuar a leitura
+
+<table width="100%">
+<tr>
+<td width="50%" valign="top" align="left">
+<sub><strong>← ANTERIOR</strong></sub><br/>
+<a href="../02-architect/"><strong>@architect</strong></a><br/>
+<sub>Mundo anterior.</sub>
+</td>
+<td width="50%" valign="top" align="right">
+<sub><strong>PRÓXIMO →</strong></sub><br/>
+<a href="../04-evolution/"><strong>@evolution</strong></a><br/>
+<sub>Próximo mundo: evolução.</sub>
+</td>
+</tr>
+</table>
+
+<sub>↑ <a href="../../README.md">Voltar ao Kit PT-BR</a></sub>
+

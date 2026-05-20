@@ -2,6 +2,17 @@
 
 # Glossário do SIFAP Legado
 
+> **Para quem é isto?** Este é um **artefato preenchido pelo time** durante o Estágio 1 (Arqueologia).
+>
+> **O que você terá ao final do estágio:**
+>
+> 1. Este documento totalmente preenchido com os dados reais do legado SIFAP
+> 2. Rastreabilidade para `01-arqueologia/legado-sifap/` (programas `.NSN` e DDMs)
+> 3. Base de evidência usada nas EARS do Estágio 2 (`source_legacy:`)
+>
+> 📘 **Guia passo a passo:** [`GUIDE.md`](GUIDE.md).
+
+
 > Preencha esta tabela com todos os termos, abreviações e siglas encontrados no código Natural/Adabas.
 > **Meta: no mínimo 30 termos.**
 
@@ -70,3 +81,25 @@ Prompt útil no Copilot Chat (cole o conteúdo de 2–3 arquivos `.NSN` no chat 
 - Anote aqui qualquer padrão de nomenclatura que o time identificou:
 - Convenções de prefixo/sufixo encontradas:
 - Termos ambíguos que precisam de validação com especialista:
+
+---
+
+### Continuar a leitura
+
+<table width="100%">
+<tr>
+<td width="50%" valign="top" align="left">
+<sub><strong>← ANTERIOR</strong></sub><br/>
+<a href="GUIDE.md"><strong>GUIDE do Estágio 1</strong></a><br/>
+<sub>Passo a passo do estágio.</sub>
+</td>
+<td width="50%" valign="top" align="right">
+<sub><strong>PRÓXIMO →</strong></sub><br/>
+<a href="business-rules-catalog.md"><strong>business-rules-catalog.md</strong></a><br/>
+<sub>Catálogo de regras.</sub>
+</td>
+</tr>
+</table>
+
+<sub>↑ <a href="README.md">Voltar ao Kit PT-BR</a></sub>
+

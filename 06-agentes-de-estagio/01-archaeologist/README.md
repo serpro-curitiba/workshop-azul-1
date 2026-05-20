@@ -75,3 +75,26 @@ Comece me dizendo qual arquivo abrir primeiro e que perguntas fazer.
 | [Visão dos Agent Kits](../README.md) | [Kit PT-BR](../../README.md) | [@architect](../02-architect/README.md) |
 
 — Paula
+
+
+---
+
+### Continuar a leitura
+
+<table width="100%">
+<tr>
+<td width="50%" valign="top" align="left">
+<sub><strong>← ANTERIOR</strong></sub><br/>
+<a href="../README.md"><strong>Visão dos agentes</strong></a><br/>
+<sub>Os 4 mundos.</sub>
+</td>
+<td width="50%" valign="top" align="right">
+<sub><strong>PRÓXIMO →</strong></sub><br/>
+<a href="../02-architect/"><strong>@architect</strong></a><br/>
+<sub>Próximo mundo: spec moderna.</sub>
+</td>
+</tr>
+</table>
+
+<sub>↑ <a href="../../README.md">Voltar ao Kit PT-BR</a></sub>
+

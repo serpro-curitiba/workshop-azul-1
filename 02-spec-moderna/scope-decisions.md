@@ -2,6 +2,17 @@
 
 # Decisões de Escopo — SIFAP 2.0
 
+> **Para quem é isto?** Este é um **artefato preenchido pelo time** durante o Estágio 2 (Spec Moderna).
+>
+> **O que você terá ao final do estágio:**
+>
+> 1. Este documento preenchido para sua feature
+> 2. Rastreabilidade `source_legacy:` para cada REQ-ID
+> 3. Sign-off do Product Owner antes da passagem H2
+>
+> 📘 **Guia passo a passo:** [`GUIDE.md`](GUIDE.md).
+
+
 > Para cada funcionalidade encontrada no Estágio 1, decida: **Migrar**, **Descartar** ou **Evoluir**.
 >
 > - **Migrar**: trazer para o SIFAP 2.0 como está (mesma lógica, nova tecnologia)
@@ -88,3 +99,26 @@ Pergunte de cada funcionalidade:
 > **Aprovação obrigatória na Passagem #2** (~16:00). Sem ela, o Estágio 3 não começa.
 
 — Paula
+
+
+---
+
+### Continuar a leitura
+
+<table width="100%">
+<tr>
+<td width="50%" valign="top" align="left">
+<sub><strong>← ANTERIOR</strong></sub><br/>
+<a href="GUIDE.md"><strong>GUIDE do Estágio 2</strong></a><br/>
+<sub>Passo a passo do estágio.</sub>
+</td>
+<td width="50%" valign="top" align="right">
+<sub><strong>PRÓXIMO →</strong></sub><br/>
+<a href="ADR-TEMPLATE.md"><strong>ADR-TEMPLATE</strong></a><br/>
+<sub>Template de ADR.</sub>
+</td>
+</tr>
+</table>
+
+<sub>↑ <a href="../README.md">Voltar ao Kit PT-BR</a></sub>
+

@@ -1,3 +1,5 @@
+<!-- markdownlint-disable MD013 MD025 MD026 MD028 MD029 MD034 MD040 MD051 MD060 -->
+
 ---
 title: "Modelo: Bounded Contexts"
 description: "Esqueleto para definições de bounded contexts via /carve-bounded-contexts"
@@ -13,6 +15,9 @@ tags: ["template", "bounded-contexts", "architect", "stage-2"]
 <!-- Como usar: execute /carve-bounded-contexts. Clone o bloco de contexto para cada um. -->
 
 # Mapa de Bounded Contexts
+
+> 📋 **Este arquivo é um TEMPLATE.** Copie para o seu repositório de time e preencha com os dados do seu time. Não edite o original.
+
 
 ## Avaliações de Hipóteses
 

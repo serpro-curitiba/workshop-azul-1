@@ -75,3 +75,26 @@ Os agentes sabem **como** modernizar Natural/Adabas. Eles não sabem **o que** e
 | [Persona Kits](../05-personas/) | [Kit PT-BR](../README.md) | [Docs](../docs/) |
 
 — Paula
+
+
+---
+
+### Continuar a leitura
+
+<table width="100%">
+<tr>
+<td width="50%" valign="top" align="left">
+<sub><strong>← ANTERIOR</strong></sub><br/>
+<a href="../05-personas/"><strong>Persona kits</strong></a><br/>
+<sub>Coluna: persona por papel.</sub>
+</td>
+<td width="50%" valign="top" align="right">
+<sub><strong>PRÓXIMO →</strong></sub><br/>
+<a href="01-archaeologist/"><strong>@archaeologist</strong></a><br/>
+<sub>Primeiro mundo: arqueologia.</sub>
+</td>
+</tr>
+</table>
+
+<sub>↑ <a href="../README.md">Voltar ao Kit PT-BR</a></sub>
+

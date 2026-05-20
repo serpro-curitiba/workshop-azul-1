@@ -1,3 +1,5 @@
+<!-- markdownlint-disable MD013 MD025 MD026 MD028 MD029 MD034 MD040 MD051 MD060 -->
+
 ---
 title: "Modelo: Inventário do Estágio 1"
 description: "Esqueleto para o inventário do codebase legado produzido por /archaeology-kickoff"
@@ -13,6 +15,9 @@ tags: ["template", "inventory", "archaeology", "stage-1"]
 <!-- Como usar: execute /archaeology-kickoff para preencher isto. Ou copie para 01-arqueologia/inventory.md. -->
 
 # Inventário Legado — <!-- placeholder: Nome da Equipe -->
+
+> 📋 **Este arquivo é um TEMPLATE.** Copie para o seu repositório de time e preencha com os dados do seu time. Não edite o original.
+
 
 **Data:** <!-- placeholder: YYYY-MM-DD -->
 **Caminho escaneado:** `01-arqueologia/legado-sifap/`

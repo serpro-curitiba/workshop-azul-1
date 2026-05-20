@@ -1,3 +1,5 @@
+<!-- markdownlint-disable MD013 MD025 MD026 MD028 MD029 MD034 MD040 MD051 MD060 -->
+
 ---
 title: "Modelo: Relatório de Descoberta"
 description: "Esqueleto de relatório para o passagem do Estágio 1 via /discovery-report"
@@ -13,6 +15,9 @@ tags: ["template", "discovery-report", "archaeology", "stage-1"]
 <!-- Como usar: execute /discovery-report ao final do Estágio 1. -->
 
 # Relatório de Descoberta — Estágio 1
+
+> 📋 **Este arquivo é um TEMPLATE.** Copie para o seu repositório de time e preencha com os dados do seu time. Não edite o original.
+
 
 **Equipe:** <!-- placeholder -->
 

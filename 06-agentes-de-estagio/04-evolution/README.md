@@ -76,3 +76,26 @@ organizar Terraform e escrever o runbook final do SIFAP 2.0.
 | [@builder](../03-builder/README.md) | [Kit PT-BR](../../README.md) | [04-evolucao](../../04-evolucao/README.md) |
 
 — Paula
+
+
+---
+
+### Continuar a leitura
+
+<table width="100%">
+<tr>
+<td width="50%" valign="top" align="left">
+<sub><strong>← ANTERIOR</strong></sub><br/>
+<a href="../03-builder/"><strong>@builder</strong></a><br/>
+<sub>Mundo anterior.</sub>
+</td>
+<td width="50%" valign="top" align="right">
+<sub><strong>PRÓXIMO →</strong></sub><br/>
+<a href="../README.md"><strong>Visão dos agentes</strong></a><br/>
+<sub>Voltar à visão.</sub>
+</td>
+</tr>
+</table>
+
+<sub>↑ <a href="../../README.md">Voltar ao Kit PT-BR</a></sub>
+

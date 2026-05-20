@@ -1,4 +1,15 @@
+<!-- markdownlint-disable MD013 MD025 MD026 MD028 MD029 MD034 MD040 MD051 MD060 -->
+
 # Plugin do GitHub Issues
+
+> **Para quem é isto?** Para o time que quer usar este plugin específico.
+>
+> **O que você terá ao final desta leitura:**
+>
+> 1. O que o plugin faz
+> 2. Como configurar
+> 3. Exemplos de uso
+
 
 ## O que ele faz
 
@@ -82,3 +93,25 @@ as mudanças ao sistema de destino.
 Toda sincronização deve preservar a rastreabilidade por REQ-ID. Se um sistema de
 destino não puder armazenar o REQ-ID (rastreador legado), o plugin se recusa a
 executar.
+
+---
+
+### Continuar a leitura
+
+<table width="100%">
+<tr>
+<td width="50%" valign="top" align="left">
+<sub><strong>← ANTERIOR</strong></sub><br/>
+<a href="README.md"><strong>Plugins</strong></a><br/>
+<sub>Índice de plugins.</sub>
+</td>
+<td width="50%" valign="top" align="right">
+<sub><strong>PRÓXIMO →</strong></sub><br/>
+<a href="azure-boards.plugin.md"><strong>azure-boards</strong></a><br/>
+<sub>Plugin de Azure Boards.</sub>
+</td>
+</tr>
+</table>
+
+<sub>↑ <a href="README.md">Voltar ao Kit PT-BR</a></sub>
+

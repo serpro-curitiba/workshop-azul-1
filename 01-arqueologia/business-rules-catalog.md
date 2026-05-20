@@ -2,6 +2,17 @@
 
 # Catálogo de Regras de Negócio — SIFAP Legado
 
+> **Para quem é isto?** Este é um **artefato preenchido pelo time** durante o Estágio 1 (Arqueologia).
+>
+> **O que você terá ao final do estágio:**
+>
+> 1. Este documento totalmente preenchido com os dados reais do legado SIFAP
+> 2. Rastreabilidade para `01-arqueologia/legado-sifap/` (programas `.NSN` e DDMs)
+> 3. Base de evidência usada nas EARS do Estágio 2 (`source_legacy:`)
+>
+> 📘 **Guia passo a passo:** [`GUIDE.md`](GUIDE.md).
+
+
 > Registre aqui todas as regras de negócio extraídas do código Natural/Adabas.
 > Cada regra precisa ter rastreabilidade até o código-fonte.
 >
@@ -79,3 +90,25 @@ O que NÃO conta: paginação de relatório, formatação de saída, manipulaç�
 - Regras críticas: \_\_\_
 - Regras com duplicação: \_\_\_
 - Regras sem documentação (escondidas): \_\_\_
+
+---
+
+### Continuar a leitura
+
+<table width="100%">
+<tr>
+<td width="50%" valign="top" align="left">
+<sub><strong>← ANTERIOR</strong></sub><br/>
+<a href="GUIDE.md"><strong>GUIDE do Estágio 1</strong></a><br/>
+<sub>Passo a passo do estágio.</sub>
+</td>
+<td width="50%" valign="top" align="right">
+<sub><strong>PRÓXIMO →</strong></sub><br/>
+<a href="dependency-map.md"><strong>dependency-map.md</strong></a><br/>
+<sub>Mapa de quem chama quem.</sub>
+</td>
+</tr>
+</table>
+
+<sub>↑ <a href="README.md">Voltar ao Kit PT-BR</a></sub>
+

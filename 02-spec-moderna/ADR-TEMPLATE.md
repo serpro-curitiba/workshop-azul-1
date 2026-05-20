@@ -2,6 +2,11 @@
 
 # ADR-XXX: [Título da Decisão]
 
+> 📋 **Este arquivo é um TEMPLATE.** Copie para `ADR-NNN-titulo.md` e preencha. **Não edite o original.**
+>
+> 📘 Veja exemplo completo em [`../08-exemplos/ADR-001-monolito-modular-exemplo.md`](../08-exemplos/ADR-001-monolito-modular-exemplo.md).
+
+
 **Data**: 19/05/2026
 **Status**: Proposta | Aceita | Rejeitada | Substituída por ADR-YYY
 **Decisores**: [Nomes dos membros do time envolvidos]
@@ -75,3 +80,26 @@ Copie este arquivo para cada decisão arquitetural que valha a pena documentar. 
 - [Link ou documento relevante]
 - [Requisito EARS relacionado: REQ-XXX]
 - [Regra de negócio relacionada: BR-XXX]
+
+
+---
+
+### Continuar a leitura
+
+<table width="100%">
+<tr>
+<td width="50%" valign="top" align="left">
+<sub><strong>← ANTERIOR</strong></sub><br/>
+<a href="GUIDE.md"><strong>GUIDE do Estágio 2</strong></a><br/>
+<sub>Passo a passo do estágio.</sub>
+</td>
+<td width="50%" valign="top" align="right">
+<sub><strong>PRÓXIMO →</strong></sub><br/>
+<a href="../08-exemplos/ADR-001-monolito-modular-exemplo.md"><strong>Exemplo ADR</strong></a><br/>
+<sub>ADR completa de referência.</sub>
+</td>
+</tr>
+</table>
+
+<sub>↑ <a href="../README.md">Voltar ao Kit PT-BR</a></sub>
+

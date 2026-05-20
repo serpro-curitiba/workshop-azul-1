@@ -2,6 +2,17 @@
 
 # Relatório de Descoberta — Estágio 1: Arqueologia Digital
 
+> **Para quem é isto?** Este é um **artefato preenchido pelo time** durante o Estágio 1 (Arqueologia).
+>
+> **O que você terá ao final do estágio:**
+>
+> 1. Este documento totalmente preenchido com os dados reais do legado SIFAP
+> 2. Rastreabilidade para `01-arqueologia/legado-sifap/` (programas `.NSN` e DDMs)
+> 3. Base de evidência usada nas EARS do Estágio 2 (`source_legacy:`)
+>
+> 📘 **Guia passo a passo:** [`GUIDE.md`](GUIDE.md).
+
+
 > Este documento consolida todas as descobertas do Estágio 1.
 > Preencha cada seção com as conclusões do time. **Este é o input principal do Estágio 2** — sem ele, a especificação vira chute.
 
@@ -148,3 +159,26 @@
 - [ ] Métricas de §6 conferem com os outros artefatos (glossary.md, business-rules-catalog.md, mysteries-found.md).
 
 — Paula
+
+
+---
+
+### Continuar a leitura
+
+<table width="100%">
+<tr>
+<td width="50%" valign="top" align="left">
+<sub><strong>← ANTERIOR</strong></sub><br/>
+<a href="mysteries-found.md"><strong>mysteries-found.md</strong></a><br/>
+<sub>Lista de mistérios.</sub>
+</td>
+<td width="50%" valign="top" align="right">
+<sub><strong>PRÓXIMO →</strong></sub><br/>
+<a href="../02-spec-moderna/GUIDE.md"><strong>Estágio 2 — Spec</strong></a><br/>
+<sub>Próximo estágio: spec moderna.</sub>
+</td>
+</tr>
+</table>
+
+<sub>↑ <a href="../README.md">Voltar ao Kit PT-BR</a></sub>
+

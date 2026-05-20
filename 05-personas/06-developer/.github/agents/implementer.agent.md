@@ -1,3 +1,5 @@
+<!-- markdownlint-disable MD013 MD025 MD026 MD028 MD029 MD034 MD040 MD051 MD060 -->
+
 ---
 name: implementer
 description: "Implementação, TDD e correção de bugs (entender-reproduzir-corrigir-verificar)"

@@ -1,3 +1,5 @@
+<!-- markdownlint-disable MD013 MD025 MD026 MD028 MD029 MD034 MD040 MD051 MD060 -->
+
 ---
 title: "Manual Técnico do SIFAP - Sistema de Fiscalização e Administração de Pagamentos"
 author: "Fernanda Lucia de Oliveira - SUPDE/DESIF"

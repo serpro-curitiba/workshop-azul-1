@@ -2,6 +2,11 @@
 
 # Relatório de Coerência do Kit de Agentes — v1.0.0
 
+> **Para quem é isto?** Documentação transversal usada durante o workshop.
+>
+> **O que você terá ao final desta leitura:** contexto adicional sobre o tópico do título.
+
+
 **Data:** 2026-04-29
 **Escopo:** Todos os arquivos criados ou modificados nas ondas 1, 2 e 3.
 **Veredito:** PASS — todas as 6 verificações passam. O kit está pronto para uso no hackathon.
@@ -114,3 +119,26 @@ Nenhum. O kit está completo para o hackathon.
 | Anterior                                      | Início                             | Próximo                                          |
 | --------------------------------------------- | ---------------------------------- | ------------------------------------------------ |
 | [4 Agentes Explicados](4-agents-explained.md) | [Início do Team Kit](../README.md) | [Matriz Persona-Agente](persona-agent-matrix.md) |
+
+
+---
+
+### Continuar a leitura
+
+<table width="100%">
+<tr>
+<td width="50%" valign="top" align="left">
+<sub><strong>← ANTERIOR</strong></sub><br/>
+<a href="FAQ.md"><strong>FAQ</strong></a><br/>
+<sub>Perguntas frequentes.</sub>
+</td>
+<td width="50%" valign="top" align="right">
+<sub><strong>PRÓXIMO →</strong></sub><br/>
+<a href="troubleshooting.md"><strong>Troubleshooting</strong></a><br/>
+<sub>Erros comuns.</sub>
+</td>
+</tr>
+</table>
+
+<sub>↑ <a href="../README.md">Voltar ao Kit PT-BR</a></sub>
+

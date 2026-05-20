@@ -1,3 +1,5 @@
+<!-- markdownlint-disable MD013 MD025 MD026 MD028 MD029 MD034 MD040 MD051 MD060 -->
+
 ---
 name: enterprise-architect
 description: "Assistente de arquitetura para CONSTITUTION.md, ADRs e design transversal"

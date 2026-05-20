@@ -2,6 +2,17 @@
 
 # Relatório de Experiência com GitHub Copilot Agent
 
+> **Para quem é isto?** Este é um **artefato preenchido pelo time** durante o Estágio 4 (Evolução).
+>
+> **O que você terá ao final do estágio:**
+>
+> 1. Relatório honesto da experiência com Copilot Agent
+> 2. Issues bem escritas que viraram PRs aprovados
+> 3. Lições aprendidas para o próximo time
+>
+> 📘 **Guia passo a passo:** [`GUIDE.md`](GUIDE.md).
+
+
 > Preencha este relatório ao final do Estágio 4.
 > Seja honesto — queremos aprender o que funciona e o que não funciona. Avaliação positiva forçada não ajuda ninguém.
 
@@ -147,3 +158,26 @@ Escala: 1=Péssimo, 2=Ruim, 3=Aceitável, 4=Bom, 5=Excelente
 > Espaço para qualquer observação adicional sobre a experiência com IA generativa no desenvolvimento:
 
 [Escreva aqui]
+
+
+---
+
+### Continuar a leitura
+
+<table width="100%">
+<tr>
+<td width="50%" valign="top" align="left">
+<sub><strong>← ANTERIOR</strong></sub><br/>
+<a href="GUIDE.md"><strong>GUIDE do Estágio 4</strong></a><br/>
+<sub>Passo a passo do estágio.</sub>
+</td>
+<td width="50%" valign="top" align="right">
+<sub><strong>PRÓXIMO →</strong></sub><br/>
+<a href="templates/"><strong>Templates</strong></a><br/>
+<sub>Template para preencher.</sub>
+</td>
+</tr>
+</table>
+
+<sub>↑ <a href="../README.md">Voltar ao Kit PT-BR</a></sub>
+

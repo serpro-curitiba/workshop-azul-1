@@ -1,3 +1,5 @@
+<!-- markdownlint-disable MD013 MD025 MD026 MD028 MD029 MD034 MD040 MD051 MD060 -->
+
 ---
 name: requirements-engineer
 description: "Engenharia de requisitos para notação EARS, validação de spec e EARS rastreáveis ao legado no cenário SIFAP do workshop"

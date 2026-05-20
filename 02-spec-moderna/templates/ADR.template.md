@@ -1,3 +1,5 @@
+<!-- markdownlint-disable MD013 MD025 MD026 MD028 MD029 MD034 MD040 MD051 MD060 -->
+
 ---
 title: "Modelo: Registro de Decisão Arquitetural"
 description: "Esqueleto de ADR em formato MADR para /generate-adr"
@@ -13,6 +15,9 @@ tags: ["template", "adr", "architect", "stage-2"]
 <!-- Como usar: execute /generate-adr. Mínimo de 2 opções obrigatório. -->
 
 # ADR-<!-- placeholder: NNN -->: <!-- placeholder: Título -->
+
+> 📋 **Este arquivo é um TEMPLATE.** Copie para o seu repositório de time e preencha com os dados do seu time. Não edite o original.
+
 
 ## Status
 

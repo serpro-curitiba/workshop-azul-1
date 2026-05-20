@@ -2,6 +2,11 @@
 
 # Glossário de Domínio
 
+> **Para quem é isto?** Glossário canônico de termos do projeto (estruturado, sem analogias).
+>
+> **Quer a versão com analogias?** → [`../07-conceitos/03-glossario-visual.md`](../07-conceitos/03-glossario-visual.md)
+
+
 > Fonte única da verdade para termos de domínio. Todo novo termo entra aqui ANTES de aparecer em código, specs ou tickets. O Tech Writer é responsável por este arquivo.
 
 ## Como adicionar um termo
@@ -67,3 +72,25 @@
 ## Como facilitadores usam este arquivo
 
 A pessoa facilitadora confere este glossário em toda transição de estágio. Um glossário com menos de 30 termos ao fim do Estágio 1 é um sinal de que a equipe não investigou com profundidade suficiente.
+
+---
+
+### Continuar a leitura
+
+<table width="100%">
+<tr>
+<td width="50%" valign="top" align="left">
+<sub><strong>← ANTERIOR</strong></sub><br/>
+<a href="../07-conceitos/03-glossario-visual.md"><strong>Glossário Visual</strong></a><br/>
+<sub>Versão com analogias.</sub>
+</td>
+<td width="50%" valign="top" align="right">
+<sub><strong>PRÓXIMO →</strong></sub><br/>
+<a href="FAQ.md"><strong>FAQ</strong></a><br/>
+<sub>Perguntas frequentes.</sub>
+</td>
+</tr>
+</table>
+
+<sub>↑ <a href="../README.md">Voltar ao Kit PT-BR</a></sub>
+

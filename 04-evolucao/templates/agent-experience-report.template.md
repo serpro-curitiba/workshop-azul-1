@@ -1,3 +1,5 @@
+<!-- markdownlint-disable MD013 MD025 MD026 MD028 MD029 MD034 MD040 MD051 MD060 -->
+
 ---
 title: "Modelo: Relatório de Experiência com Agentes"
 description: "Esqueleto de retrospectiva com 5 perguntas para /final-experience-report"
@@ -13,6 +15,9 @@ tags: ["template", "retrospective", "evolution", "stage-4"]
 <!-- Como usar: execute /final-experience-report. A EQUIPE responde; o agente formata. -->
 
 # Relatório de Experiência com Agentes — <!-- placeholder: Nome da Equipe -->
+
+> 📋 **Este arquivo é um TEMPLATE.** Copie para o seu repositório de time e preencha com os dados do seu time. Não edite o original.
+
 
 ## Metadados
 

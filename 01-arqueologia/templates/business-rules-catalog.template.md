@@ -1,3 +1,5 @@
+<!-- markdownlint-disable MD013 MD025 MD026 MD028 MD029 MD034 MD040 MD051 MD060 -->
+
 ---
 title: "Modelo: Catálogo de Regras de Negócio"
 description: "Esqueleto de tabela para regras de negócio extraídas via /extract-business-rules"
@@ -13,6 +15,9 @@ tags: ["template", "business-rules", "archaeology", "stage-1"]
 <!-- Como usar: execute /extract-business-rules para cada programa. O agente anexa os resultados aqui. -->
 
 # Catálogo de Regras de Negócio
+
+> 📋 **Este arquivo é um TEMPLATE.** Copie para o seu repositório de time e preencha com os dados do seu time. Não edite o original.
+
 
 **Equipe:** <!-- placeholder -->
 

@@ -2,6 +2,17 @@
 
 # Mapa de Dependências — SIFAP Legado
 
+> **Para quem é isto?** Este é um **artefato preenchido pelo time** durante o Estágio 1 (Arqueologia).
+>
+> **O que você terá ao final do estágio:**
+>
+> 1. Este documento totalmente preenchido com os dados reais do legado SIFAP
+> 2. Rastreabilidade para `01-arqueologia/legado-sifap/` (programas `.NSN` e DDMs)
+> 3. Base de evidência usada nas EARS do Estágio 2 (`source_legacy:`)
+>
+> 📘 **Guia passo a passo:** [`GUIDE.md`](GUIDE.md).
+
+
 > Use diagramas Mermaid para mapear as dependências entre programas Natural e DDMs Adabas.
 > O objetivo é visualizar "quem chama quem" e "quem lê/escreve o quê".
 
@@ -115,3 +126,25 @@ flowchart LR
 > Programas que não são chamados por nenhum outro (possíveis pontos de entrada ou código morto):
 
 - A investigar.
+
+---
+
+### Continuar a leitura
+
+<table width="100%">
+<tr>
+<td width="50%" valign="top" align="left">
+<sub><strong>← ANTERIOR</strong></sub><br/>
+<a href="business-rules-catalog.md"><strong>business-rules-catalog.md</strong></a><br/>
+<sub>Catálogo de regras.</sub>
+</td>
+<td width="50%" valign="top" align="right">
+<sub><strong>PRÓXIMO →</strong></sub><br/>
+<a href="discovery-report.md"><strong>discovery-report.md</strong></a><br/>
+<sub>Síntese final.</sub>
+</td>
+</tr>
+</table>
+
+<sub>↑ <a href="README.md">Voltar ao Kit PT-BR</a></sub>
+

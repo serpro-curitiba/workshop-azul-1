@@ -1,3 +1,5 @@
+<!-- markdownlint-disable MD013 MD025 MD026 MD028 MD029 MD034 MD040 MD051 MD060 -->
+
 ---
 name: tech-lead
 description: "Liderança técnica: curadoria de CODEMAP, auditorias de context engineering e roteamento de modelos"

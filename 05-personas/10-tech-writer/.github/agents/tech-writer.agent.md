@@ -1,3 +1,5 @@
+<!-- markdownlint-disable MD013 MD025 MD026 MD028 MD029 MD034 MD040 MD051 MD060 -->
+
 ---
 name: tech-writer
 description: "Redação técnica: documentação de API, runbooks, tutoriais e conteúdo no estilo Diátaxis"

@@ -1,169 +1,238 @@
 <!-- markdownlint-disable MD013 MD025 MD026 MD028 MD029 MD034 MD040 MD051 MD056 MD060 -->
 
-# Kit do Time — Português (BR)
+# 🏰 Kit do Time — Workshop SIFAP 2.0 (PT-BR)
 
 ![Jornada de modernização do SIFAP: de Natural e Adabas para Java 21 e Next.js 15](assets/hero-sifap-journey.svg)
 
+> 🎮 **A missão em uma frase:** você e 4 colegas têm **8 horas** para modernizar um sistema de pagamentos de **29 anos**. Cinco pares, quatro mundos, uma princesa para resgatar (= SIFAP 2.0 rodando ao vivo na demo).
 
-> **Comece aqui se você é participante do workshop.**
->
-> 0. 🆕 **Primeira vez aqui ou não-técnico?** Comece por [`00-COMECE-AQUI.md`](00-COMECE-AQUI.md) — roteiro de 15 minutos que te leva de "recém-cheguei" até "sei o que faço hoje".
-> 1. Leia [`00-TEAM-FLOW.md`](00-TEAM-FLOW.md) — como 5 pessoas cobrem 10 personas em 5 pares (10 minutos).
-> 2. Abra suas duas pastas em [`05-personas/`](05-personas/) e leia o `PERSONA.md` de cada uma (15 minutos).
-> 3. Abra o guia do Estágio 1 em [`01-arqueologia/GUIDE.md`](01-arqueologia/GUIDE.md).
->
-> 📖 **Recursos didáticos transversais** (consulte quando precisar):
->
-> - 🗺 [`00-SITEMAP.md`](00-SITEMAP.md) — mapa visual do kit inteiro com caminho recomendado por persona.
-> - 👥 [`05-personas/OVERVIEW.md`](05-personas/OVERVIEW.md) — tabela das 10 personas em uma página (par, líder, defaults).
-> - [`07-conceitos/03-glossario-visual.md`](07-conceitos/03-glossario-visual.md) — 30+ termos técnicos com analogia em 3 linhas (EARS, ADR, DDM, JPA, Flyway, MU, PE...).
-> - [`01-arqueologia/legado-sifap/COMO-LER-NATURAL.md`](01-arqueologia/legado-sifap/COMO-LER-NATURAL.md) — como extrair regras de `.NSN` sem saber Natural.
-> - [`08-exemplos/`](08-exemplos/) — artefatos completos (spec, ADR, Flyway, service, Issue) que mostram o nível de profundidade esperado.
+---
 
-## Ferramentas aprovadas — somente estas
+## 🚪 Por onde começar (escolha sua porta)
 
-O workshop roda em **stack fixa**. Misturar ferramentas alternativas fragmenta o time e quebra a rastreabilidade spec → código → teste.
+| Eu sou… | Comece aqui |
+|---|---|
+| 🆕 **Primeira vez ou não-técnico** | [`00-COMECE-AQUI.md`](00-COMECE-AQUI.md) — 15 minutos guiados |
+| 👨‍💻 **Dev, quero o cronograma** | [`00-TEAM-FLOW.md`](00-TEAM-FLOW.md) — 10 minutos |
+| 🧠 **Quero entender os conceitos primeiro** | [`07-conceitos/`](07-conceitos/) — analogias Mario |
+| 🛠 **Quero subir o ambiente** | [`00-SETUP.md`](00-SETUP.md) — laptop + Copilot |
+| 🌿 **Como Git funciona neste workshop?** | [`00-GIT-WORKFLOW.md`](00-GIT-WORKFLOW.md) — branch por persona |
+| 🆘 **Algo deu errado** | [`docs/troubleshooting.md`](docs/troubleshooting.md) |
 
-| Use                                                                    | Não use                                                                           |
-| ---------------------------------------------------------------------- | --------------------------------------------------------------------------------- |
-| **VS Code** (ou Insiders)                                              | Cursor, Windsurf, Antigravity, IntelliJ, Eclipse, Sublime, plugins de Neovim      |
-| **GitHub Copilot** — modos Ask + Plan + Agent (Copilot Workspace OK)   | Codex, Cline, Continue, Aider, Codeium, Tabnine e outros assistentes              |
-| **GitHub Copilot CLI** _(opcional)_                                    | UIs web de chat para gerar código (quebram o histórico do Copilot Chat)           |
-| **Spec-Kit** oficial do GitHub (`Specify CLI` + `/speckit.*`)           | Kiro, frameworks SDD alternativos e pipelines de SDD em YAML custom               |
-| **GitHub** (Issues, PRs, Actions, Projects)                            | —                                                                                 |
-| **Docker / Docker Compose**                                            | instalações locais de Postgres/Node/Java que divergem do devcontainer             |
-| **Terraform** (Azure provider)                                         | —                                                                                 |
+---
+
+## 🍄 A analogia: o workshop é um co-op de Super Mario
+
+```
+                                                                       🏰
+🟦 MUNDO 1 ──🟢cano──> 🟫 MUNDO 2 ──🟢cano──> 🟧 MUNDO 3 ──🟢cano──> CASTELO
+@archaeologist          @architect              @builder              @evolution
+(arqueologia)           (spec moderna)          (implementação)       (evolução)
+                                                                          │
+                                                                          ▼
+                                                                     👸 SIFAP 2.0
+                                                                       rodando!
+```
+
+- **5 jogadores** = 5 pessoas, cada uma com 2 personas (1 par)
+- **4 mundos** = 4 estágios; cada um com um agente Copilot dedicado
+- **Power-ups permanentes** = persona-kits (slash commands, skills)
+- **Cano verde** = passagem entre estágios (5 min de conversa síncrona)
+- **Estrela** = CI verde valida seu PR
+- **Princesa** = demo do SIFAP 2.0 funcionando
+
+📘 Entenda a analogia em detalhe → [`07-conceitos/02-agentes-como-super-mario.md`](07-conceitos/02-agentes-como-super-mario.md)
+
+---
+
+## 📍 Estrutura do kit (ordem de leitura recomendada)
+
+```
+📁 workspace/
+├── 📜 README.md                       ← você está aqui
+├── 📜 00-COMECE-AQUI.md               ← 15 min para qualquer pessoa
+├── 📜 00-SETUP.md                     ← preparar laptop + Copilot
+├── 📜 00-TEAM-FLOW.md                 ← cronograma canônico do dia
+├── 📜 00-SITEMAP.md                   ← mapa visual do kit
+├── 📜 00-GIT-WORKFLOW.md              ← branches, PRs, merges
+│
+├── 📁 01-arqueologia/                 🟦 ESTÁGIO 1 — ler legado SIFAP
+│   ├── GUIDE.md                       (passo a passo do estágio)
+│   ├── LEGACY-EXPLORATION-CHECKLIST.md (gate obrigatório!)
+│   └── legado-sifap/                  📜 (15 .NSN + 4 DDMs + docs históricos)
+├── 📁 02-spec-moderna/                🟫 ESTÁGIO 2 — escrever EARS, ADRs, C4
+├── 📁 03-implementacao/               🟧 ESTÁGIO 3 — Java + Next.js + testes
+├── 📁 04-evolucao/                    🏰 ESTÁGIO 4 — Agent mode + Terraform
+│
+├── 📁 05-personas/                    🧑‍🤝‍🧑 10 personas (escolha 2 = seu par)
+├── 📁 06-agentes-de-estagio/          🌍 4 agentes Copilot (1 por mundo)
+├── 📁 07-conceitos/                   🧠 analogias Mario (Lego/RPG/EARS)
+├── 📁 08-exemplos/                    📘 artefatos completos prontos
+├── 📁 09-cheat-sheets/                🎴 3 cartões de 1 página
+├── 📁 11-scripts/                     🛠 setup.sh, check.sh
+├── 📁 12-plugins/                     🔌 GitHub Issues, Azure Boards
+│
+├── 📁 docs/                           📚 FAQ, troubleshooting, runbook, ADRs
+├── 📁 assets/                         🖼 SVGs e diagramas
+└── 📁 specs/                          📋 exemplo Spec-Kit
+```
+
+---
+
+## 🧑‍🤝‍🧑 Os 5 pares (escolha seu personagem)
+
+Cada pessoa veste **um par** (duas personas) e fica com ele o dia inteiro.
+
+| Par | Personas | 🍄 Personagem Mario | Fase do SDLC |
+|---|---|---|---|
+| **1 · Visão** | PO + Requirements Engineer | 👸 Peach + 📖 Toad | Descoberta + Especificação |
+| **2 · Arquitetura** | Enterprise + Software Architect | 🌟 Rosalina + 🔷 Daisy | Especificação + Design |
+| **3 · Implementação** | Technical Lead + Developer | 🟥 Mario + 🟩 Luigi | Implementação + Evolução |
+| **4 · Qualidade** | DBA + QA Engineer | 🦖 Yoshi + 🐢 Koopa | Implementação (dados + testes) |
+| **5 · Operações** | DevOps + Tech Writer | 🍄 Captain Toad + 🎺 Bardo | Transversal + Evolução |
+
+📘 Detalhe de cada papel → [`05-personas/OVERVIEW.md`](05-personas/OVERVIEW.md)
+
+---
+
+## ⚙️ Ferramentas aprovadas — somente estas
+
+> [!IMPORTANT]
+> O workshop roda em **stack fixa**. Misturar ferramentas alternativas fragmenta o time e quebra a rastreabilidade spec → código → teste.
+
+| ✅ Use | ❌ Não use |
+|---|---|
+| **VS Code** (ou Insiders) | Cursor, Windsurf, Antigravity, IntelliJ, Eclipse |
+| **GitHub Copilot** (Ask + Plan + Agent) | Codex, Cline, Continue, Aider, Codeium, Tabnine |
+| **GitHub Copilot CLI** *(opcional)* | UIs web de chat para gerar código |
+| **Spec-Kit oficial** (`Specify CLI`) | Kiro, frameworks SDD alternativos |
+| **GitHub** (Issues, PRs, Actions) | — |
+| **Docker / Docker Compose** | Instalações locais que divergem do devcontainer |
+| **Terraform** (Azure provider) | `terraform apply` (só `plan`!) |
 
 O racional completo e o que o CI verifica estão em [`.github/copilot-instructions.md`](.github/copilot-instructions.md).
 
-## Duas camadas de agente — ambas obrigatórias
+---
 
-O kit traz **duas camadas de agente** que cobrem eixos diferentes (papel × estágio). Use as duas.
+## 🎮 Duas camadas de agente — ambas obrigatórias
 
-| Camada                                 | O que                                                                                | Quando                                 | Como                                                                                                                |
-| -------------------------------------- | ------------------------------------------------------------------------------------ | -------------------------------------- | ------------------------------------------------------------------------------------------------------------------- |
-| [`05-personas/`](05-personas/)       | Dez kits, um por persona do workshop (agent + prompts + skills + MCP)                | Carregado uma vez no setup, antes do Estágio 1 | Cada pessoa copia seus 2 kits via `cp -r 05-personas/XX-*/.github/* .github/`                                       |
-| [`06-agentes-de-estagio/`](06-agentes-de-estagio/)           | Quatro agentes por estágio: `@archaeologist`, `@architect`, `@builder`, `@evolution` | Selecionado a cada estágio pelo time   | Abra o Copilot Chat → seletor de agentes → escolha o agente do estágio → cole o prompt de abertura do README do kit |
+O kit traz **duas camadas** que cobrem eixos diferentes (papel × estágio). Use as duas.
 
-**Não são duplicados.** `05-personas/` configura **seu Copilot para o seu papel**. `06-agentes-de-estagio/` coordena **o time para o estágio atual**. Um Estágio 1 típico fica assim:
+| Camada | O que é | Quando carrega | Como |
+|---|---|---|---|
+| [`05-personas/`](05-personas/) | Seu **personagem** (Mario, Peach…) com inventário (prompts, skills, MCP) | Uma vez no setup | `cp -r 05-personas/XX-*/.github/* .github/` |
+| [`06-agentes-de-estagio/`](06-agentes-de-estagio/) | O **mundo atual** (@archaeologist → @evolution) | A cada estágio | Seletor de agentes no Copilot Chat |
 
-1. Você já carregou seu persona-kit (ex.: Requirements Engineer) → slash commands como `/ears-convert` funcionam.
-2. O time seleciona `@archaeologist` no chat → a conversa entra em modo arqueologia.
-3. Você pergunta ao `@archaeologist` para resumir `BATCHPGT.NSN` → resposta com enquadramento de arqueologia.
-4. Você roda `/ears-convert` sobre o que descobriu → seu persona-kit de RE assume e devolve YAML com a linha `source_legacy:`.
+**Não são duplicados.** Persona = sua classe individual. Agente = mundo em que o time todo está agora.
 
-Diagrama completo da integração em [`.github/copilot-instructions.md`](.github/copilot-instructions.md).
+📘 Explicação completa → [`07-conceitos/02-agentes-como-super-mario.md`](07-conceitos/02-agentes-como-super-mario.md)
 
-Você e quatro colegas têm um dia para modernizar um sistema de pagamentos de 29 anos. Cinco pares, quatro estágios, dez artefatos, um demo. Este folder é o kit que mantém os cinco caminhando na mesma direção.
+---
 
-## Onde isso encaixa no SDLC
+## 🌿 Git: cada persona em sua branch
 
-Este kit cobre tudo do momento em que você clona o repositório até o momento em que seu time faz a demonstração de um SIFAP 2.0 rodando. A manhã é para configuração, instalação dos kits e orientação; a arqueologia começa na parte da tarde (consulte 00-TEAM-FLOW.md §2 para o horário exato).
+Cada par trabalha em **sua própria branch**, abre **Pull Request** para `develop`, recebe **review do par downstream**, mergeia. Ao fim do dia, líder mergeia `develop → main`.
 
-![Fluxo dos quatro estágios do Dia 2: arqueologia, spec moderna, reconstrução e evolução com Agent](assets/stage-flow.svg)
-
-## Quem trabalha aqui (os 5 pares)
-
-![Distribuição de personas por par: visão, arquitetura, implementação, qualidade e operações](assets/personas-team.svg)
-
-Cada pessoa do time escolhe **um par (duas personas)** e fica nele o dia inteiro. As duas personas em um par são corresponsáveis — sem passagem interna, colaboração contínua. As passagens horizontais (**H1**, **H2**, **H3**) entre pares são onde o dia flui ou quebra — diagrama detalhado em [`assets/handoffs.svg`](assets/handoffs.svg) e narrativa em [`00-TEAM-FLOW.md`](00-TEAM-FLOW.md) §3.
-
-## Por que isso importa
-
-A maioria dos projetos de modernização falha não porque o time não sabe escrever Java, mas porque escreve Java para o problema errado. Modernizam o brief, não o sistema. Perdem 29 anos de regras de negócio enterradas em código que ninguém lê. Demoam algo bonito que não substitui nada de real.
-
-![Quatro dores do SIFAP legado: dívida técnica, perda de conhecimento, baixa cobertura de testes e baixa velocidade](assets/sifap-pain-points.svg)
-
-Este kit existe para impedir que isso aconteça com você. O código legado vai junto com vocês. A rastreabilidade é exigida pelo CI. As passagens estão agendados. Os papéis são explícitos. Você não precisa inventar o processo; precisa executá-lo.
-
-## Como pensar neste kit
-
-Pense nele como uma **caixa de ferramentas mais um mapa**. A caixa são os persona-kits, prompts, devcontainer, scripts e gates de CI — tudo pré-configurado. O mapa é o `00-TEAM-FLOW.md` mais os quatro guias de estágio — o que o time faz junto, hora a hora.
-
-![Transformação arquitetural do SIFAP 1.0 no mainframe para o SIFAP 2.0 nativo de nuvem no Azure](assets/architecture-transformation.svg)
-
-Você não lê este kit de capa a capa. Lê as partes que seu par precisa, quando precisa. Três regras:
-
-1. **Leia o `PERSONA.md` dos seus dois kits primeiro.** Sem isso, você vai pegar a ferramenta errada no estágio errado.
-2. **Confie nas passagens.** O trabalho do Par 1 não é "terminar" a spec — é entregar para o Par 2 uma spec limpa. O Par 3 não faz deploy — quem faz é o Par 5. Cada par tem um receptor downstream.
-3. **O legado é obrigatório.** Todo requisito no Estágio 2 traça de volta para um arquivo `.NSN` ou `.ddm`. O CI verifica. Pular o Estágio 1 = falhar no gate antes do Estágio 2.
-
-## Estrutura de pastas
-
-| Caminho                                  | Propósito                                                                                             |
-| ---------------------------------------- | ----------------------------------------------------------------------------------------------------- |
-| [`00-TEAM-FLOW.md`](00-TEAM-FLOW.md)           | **Leia primeiro.** Linha do tempo do dia, passagens, regras de escalação                               |
-| [`01-arqueologia/`](01-arqueologia/)     | Estágio 1 — guia de arqueologia do código legado, templates e o gate forte                            |
-| [`02-spec-moderna/`](02-spec-moderna/)   | Estágio 2 — especificação EARS (todo REQ precisa de `source_legacy:`), ADRs, escopo                   |
-| [`03-implementacao/`](03-implementacao/) | Estágio 3 — guia de implementação Java + Next.js                                                      |
-| [`04-evolucao/`](04-evolucao/)           | Estágio 4 — Terraform IaC, CI/CD, Copilot Agent Mode                                                  |
-| [`docs/`](docs/)                         | Documentação transversal: fluxo SDLC, matriz persona-agente, glossário, runbook e ADRs                |
-| [`01-arqueologia/legado-sifap/`](01-arqueologia/legado-sifap/)                     | Cópia local do legado SIFAP para exploração em português: Natural, DDMs, demo e documentos históricos |
-| [`assets/`](assets/)                     | Imagens SVG localizadas em PT-BR para README, fluxo dos estágios, personas e transformação arquitetural |
-| [`05-personas/`](05-personas/)         | Os 10 kits consolidados para as 5 pessoas do time: `PERSONA.md`, agentes, prompts, skills e MCP       |
-| [`09-cheat-sheets/`](09-cheat-sheets/)         | Cartões de referência rápida: 3 modos do Copilot, Spec-Kit e model routing                            |
-| [`specs/`](specs/)                       | Exemplo de estrutura Spec-Kit/SDD para orientar specs do time                                         |
-| [`11-scripts/`](11-scripts/)                   | Scripts locais `setup.sh` e `check.sh`, com README em português                                       |
-| [`08-exemplos/`](08-exemplos/) | **🆕 Artefatos completos prontos** (spec EARS, ADR, Flyway, service Java, Issue para Agent) — referência de profundidade ao escrever os seus |
-
-Este folder foi preparado para ser **navegável por conta própria**: a documentação, o legado usado na arqueologia, os templates, os scripts auxiliares, `.github/`, `05-personas/`, `06-agentes-de-estagio/`, `12-plugins/` e `assets/` estão dentro de ``.
-
-## O que tem neste espelho PT-BR
-
-Este folder é a versão **didática** em português. Os arquivos originais em `<caminho-original>` são referências enxutas; os arquivos aqui são as versões expandidas, em tom de parceiro, que um dev pode ler e agir em cima.
-
-Todo conteúdo PT-BR segue o mesmo contrato didático:
-
-1. **Contexto primeiro.** Cada guia explica onde o assunto entra no SDLC e por que importa.
-2. **Passo a passo executável.** Sempre que há uma ação, há comandos, checklist ou sequência numerada.
-3. **Exemplo concreto.** Templates, prompts e guias mostram exemplos SIFAP em vez de instruções abstratas.
-4. **Critério de pronto.** Passagems, stages e templates deixam claro como saber que terminou.
-5. **Solução de problemas.** Onde há risco operacional, há seção de problemas comuns e como resolver.
-
-| Você quer…                                    | Vá para                                             |
-| --------------------------------------------- | --------------------------------------------------- |
-| 🆕 Os 15 primeiros minutos passo a passo       | [`00-COMECE-AQUI.md`](00-COMECE-AQUI.md)        |
-| A resposta de 10 minutos "o que eu faço hoje" | [`00-TEAM-FLOW.md`](00-TEAM-FLOW.md)                      |
-| Instruções passo a passo do estágio atual     | [`0X-estagio/GUIDE.md`](01-arqueologia/GUIDE.md)    |
-| 🆕 Decodificar siglas técnicas                 | [`07-conceitos/03-glossario-visual.md`](07-conceitos/03-glossario-visual.md) |
-| 🆕 Ler programas Natural sem ser dev           | [`01-arqueologia/legado-sifap/COMO-LER-NATURAL.md`](01-arqueologia/legado-sifap/COMO-LER-NATURAL.md) |
-| 🆕 Ver artefatos completos como exemplo        | [`08-exemplos/`](08-exemplos/)    |
-| Um lembrete de 1 página durante o dia         | [`09-cheat-sheets/`](09-cheat-sheets/)                    |
-| O código legado e os DDMs para investigar     | [`01-arqueologia/legado-sifap/`](01-arqueologia/legado-sifap/)                                |
-| Templates e scripts auxiliares                | [`11-scripts/`](11-scripts/)                              |
-
-## Como usar este kit
-
-```bash
-# 1. Copie o kit para o repositório vazio do seu time
-cp -r . ~/team-XX-repo/
-
-# 2. Bootstrap (clona materiais de referência, configura symlinks, verifica ferramentas)
-cd ~/team-XX-repo
-./11-scripts/setup.sh
-
-# 3. Abra no VS Code
-code .
-# Depois: Ctrl+Shift+P > "Dev Containers: Reopen in Container"
+```
+spec/<NNN>-...        ← Estágio 2 (RE+SA)
+impl/<modulo>-...     ← Estágio 3 (Dev+DBA)
+test/<feature>        ← Estágio 3 (QA)
+infra/<componente>    ← Estágio 4 (DevOps)
+docs/<topico>         ← Transversal (TW)
+agent/<issue-NN>      ← Estágio 4 (Copilot Agent)
 ```
 
-Dentro do devcontainer:
+📘 Detalhes + comandos salvadores → [`00-GIT-WORKFLOW.md`](00-GIT-WORKFLOW.md)
+
+---
+
+## 🚀 Como usar este kit (3 passos)
+
+### 1. Setup inicial (uma vez, ~45 min)
 
 ```bash
-# 1. Leia o fluxo do time primeiro (10 minutos)
+# Clone, bootstrap, e abra no VS Code
+cd ~/Code
+git clone <url-do-repo-do-seu-time> hackathon-team-XX
+cd hackathon-team-XX
+./11-scripts/setup.sh
+code .
+# Depois: Cmd+Shift+P > "Dev Containers: Reopen in Container"
+```
+
+📘 Detalhes em [`00-SETUP.md`](00-SETUP.md)
+
+### 2. Pré-aquecimento (~30 min, cada pessoa)
+
+```bash
+# 1. Cronograma do dia
 cat 00-TEAM-FLOW.md
 
-# 2. Leia AS DUAS cartas de persona (15 minutos) — uma por persona do seu par
+# 2. Conceitos com analogia Mario (não-devs: comece aqui)
+cat 07-conceitos/00-README.md
+
+# 3. Suas 2 personas
 cat 05-personas/XX-persona-A/PERSONA.md
 cat 05-personas/YY-persona-B/PERSONA.md
 
-# 3. Copie OS DOIS kits de agente Copilot para o .github/ do seu repo
+# 4. Copie SEUS kits para o .github/ do repo
 cp -r 05-personas/XX-persona-A/.github/* .github/
 cp -r 05-personas/YY-persona-B/.github/* .github/
-
-# 4. Abra o guia do Estágio 1 e comece
-cat 01-arqueologia/GUIDE.md
 ```
+
+### 3. Dia do workshop — siga os 4 estágios
+
+```
+🟦 01-arqueologia/GUIDE.md   ← ler legado, extrair regras
+🟫 02-spec-moderna/GUIDE.md  ← EARS, ADRs, C4
+🟧 03-implementacao/GUIDE.md ← Java + Next.js + testes
+🏰 04-evolucao/GUIDE.md      ← Agent mode + Terraform
+```
+
+---
+
+## 🎯 Por que isso importa
+
+A maioria dos projetos de modernização falha não porque o time não sabe escrever Java, mas porque escreve Java para o **problema errado**. Modernizam o brief, não o sistema. Perdem 29 anos de regras de negócio enterradas em código que ninguém lê.
+
+![Quatro dores do SIFAP legado](assets/sifap-pain-points.svg)
+
+Este kit existe para impedir isso:
+
+- 📜 O código legado vem junto (em [`01-arqueologia/legado-sifap/`](01-arqueologia/legado-sifap/))
+- ⭐ A rastreabilidade (`source_legacy:`) é exigida pelo CI
+- 🟢 Os canos verdes (passagens H1, H2, H3) estão agendados
+- 🧑‍🤝‍🧑 Os papéis são explícitos (10 PERSONA.md)
+- 📘 Você não precisa **inventar** o processo; precisa **executá-lo**.
+
+---
+
+## 📜 Contrato didático deste kit (5 regras)
+
+Todo documento aqui segue 5 regras:
+
+1. 📍 **Contexto primeiro** — onde isso encaixa no SDLC e por que importa
+2. 👣 **Passo a passo executável** — comandos, checklist ou sequência
+3. 🎯 **Exemplo concreto** — sempre exemplos SIFAP, nunca abstrato
+4. ✅ **Critério de pronto** — como saber que terminou
+5. 🆘 **Solução de problemas** — onde há risco operacional, há seção de troubleshooting
+
+---
+
+## 🍄 Glossário mínimo (1 frase cada)
+
+| Termo | 🍄 Em uma frase |
+|---|---|
+| **EARS** | Receita exata de requisito (sem "a gosto") |
+| **ADR** | Carta da Princesa explicando uma decisão |
+| **Spec-Kit** | Mario Maker — desenhe a fase antes de jogar |
+| **Persona-kit** | Seu personagem + inventário do dia |
+| **Agent-kit** | O mundo atual (1-1, 2-1, 3-1, castelo) |
+| **source_legacy** | Moeda numerada provando origem no `.NSN` |
+| **Bounded context** | Departamento da empresa (RH, Pagamento...) |
+| **CI verde** | Estrela de invencibilidade |
+
+📘 Glossário completo com 30+ termos → [`07-conceitos/03-glossario-visual.md`](07-conceitos/03-glossario-visual.md)
 
 ---
 
@@ -174,12 +243,10 @@ cat 01-arqueologia/GUIDE.md
 <td width="50%" valign="top"></td>
 <td width="50%" valign="top" align="right">
 <sub><strong>PRÓXIMO →</strong></sub><br/>
-<a href="00-COMECE-AQUI.md"><strong>Primeiros 15 Minutos</strong></a><br/>
-<sub>Roteiro inicial — 5 passos numerados para qualquer pessoa começar.</sub>
+<a href="00-COMECE-AQUI.md"><strong>00 — Comece aqui</strong></a><br/>
+<sub>15 minutos guiados para qualquer pessoa.</sub>
 </td>
 </tr>
 </table>
-
-<sub>↑ <a href="README.md">Voltar ao Kit PT-BR</a></sub>
 
 — Paula

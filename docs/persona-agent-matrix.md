@@ -2,6 +2,11 @@
 
 # Matriz Persona × Agente
 
+> **Para quem é isto?** Documentação transversal usada durante o workshop.
+>
+> **O que você terá ao final desta leitura:** contexto adicional sobre o tópico do título.
+
+
 Esta matriz mapeia cada persona para cada agente, mostrando quem faz o que em cada estágio do workshop. Use-a para entender seu papel em cada momento do dia.
 
 **Como ler este documento:**
@@ -95,3 +100,26 @@ Esta matriz mapeia cada persona para cada agente, mostrando quem faz o que em ca
 | Anterior                     | Início                             | Próximo                                       |
 | ---------------------------- | ---------------------------------- | --------------------------------------------- |
 | [Início dos Docs](README.md) | [Início do Team Kit](../README.md) | [4 Agentes Explicados](4-agents-explained.md) |
+
+
+---
+
+### Continuar a leitura
+
+<table width="100%">
+<tr>
+<td width="50%" valign="top" align="left">
+<sub><strong>← ANTERIOR</strong></sub><br/>
+<a href="4-agents-explained.md"><strong>4 agents explained</strong></a><br/>
+<sub>Os 4 agentes detalhados.</sub>
+</td>
+<td width="50%" valign="top" align="right">
+<sub><strong>PRÓXIMO →</strong></sub><br/>
+<a href="sdlc-flow-guide.md"><strong>SDLC flow</strong></a><br/>
+<sub>Fluxo do SDLC.</sub>
+</td>
+</tr>
+</table>
+
+<sub>↑ <a href="../README.md">Voltar ao Kit PT-BR</a></sub>
+

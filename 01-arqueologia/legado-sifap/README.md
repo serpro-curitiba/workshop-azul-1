@@ -377,3 +377,26 @@ Nomes de campos são limitados a **20 caracteres** e utilizam abreviações padr
 - [`01-arqueologia/LEGACY-EXPLORATION-CHECKLIST.md`](../LEGACY-EXPLORATION-CHECKLIST.md) — PORTÃO DURO: o que você precisa entregar antes de abrir o Estágio 2
 - [`01-arqueologia/GUIDE.md`](../GUIDE.md) — passo a passo para ler este legado
 - [`02-spec-moderna/GUIDE.md`](../../02-spec-moderna/GUIDE.md) — próximo passo: especificação moderna (EARS) com `source_legacy:` apontando para arquivos desta pasta
+
+
+---
+
+### Continuar a leitura
+
+<table width="100%">
+<tr>
+<td width="50%" valign="top" align="left">
+<sub><strong>← ANTERIOR</strong></sub><br/>
+<a href="../GUIDE.md"><strong>GUIDE do Estágio 1</strong></a><br/>
+<sub>Passo a passo do estágio.</sub>
+</td>
+<td width="50%" valign="top" align="right">
+<sub><strong>PRÓXIMO →</strong></sub><br/>
+<a href="COMO-LER-NATURAL.md"><strong>Como ler Natural</strong></a><br/>
+<sub>Sintaxe explicada para não-devs.</sub>
+</td>
+</tr>
+</table>
+
+<sub>↑ <a href="../../README.md">Voltar ao Kit PT-BR</a></sub>
+

@@ -75,3 +75,26 @@ C4, ADRs e plano técnico para Java 21 + Spring Boot + PostgreSQL + Next.js.
 | [@archaeologist](../01-archaeologist/README.md) | [Kit PT-BR](../../README.md) | [@builder](../03-builder/README.md) |
 
 — Paula
+
+
+---
+
+### Continuar a leitura
+
+<table width="100%">
+<tr>
+<td width="50%" valign="top" align="left">
+<sub><strong>← ANTERIOR</strong></sub><br/>
+<a href="../01-archaeologist/"><strong>@archaeologist</strong></a><br/>
+<sub>Mundo anterior.</sub>
+</td>
+<td width="50%" valign="top" align="right">
+<sub><strong>PRÓXIMO →</strong></sub><br/>
+<a href="../03-builder/"><strong>@builder</strong></a><br/>
+<sub>Próximo mundo: implementação.</sub>
+</td>
+</tr>
+</table>
+
+<sub>↑ <a href="../../README.md">Voltar ao Kit PT-BR</a></sub>
+

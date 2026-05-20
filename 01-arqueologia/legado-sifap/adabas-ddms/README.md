@@ -2,6 +2,11 @@
 
 # Arquivos DDM Adabas
 
+> **Para quem é isto?** Para o time durante o Estágio 1, especialmente o Par 4 (DBA + QA) que lidera o mapeamento de DDMs → PostgreSQL.
+>
+> **O que você terá ao final desta leitura:** lista de DDMs disponíveis e como ler a estrutura FDT.
+
+
 > Data Definition Modules que descrevem a estrutura física e lógica do banco Adabas usado pelo sistema SIFAP legado.
 
 ## Conteúdo
@@ -22,3 +27,26 @@ Estes arquivos são **material de referência somente leitura** para os times do
 | Pai                                  | Início                            |
 | ------------------------------------ | --------------------------------- |
 | [02 - Cenário Legado](../README.md)  | [Raiz do Workspace](../../README.md) |
+
+
+---
+
+### Continuar a leitura
+
+<table width="100%">
+<tr>
+<td width="50%" valign="top" align="left">
+<sub><strong>← ANTERIOR</strong></sub><br/>
+<a href="../README.md"><strong>Legado SIFAP</strong></a><br/>
+<sub>Visão geral do legado.</sub>
+</td>
+<td width="50%" valign="top" align="right">
+<sub><strong>PRÓXIMO →</strong></sub><br/>
+<a href="../natural-programs/"><strong>Natural Programs</strong></a><br/>
+<sub>Programas .NSN.</sub>
+</td>
+</tr>
+</table>
+
+<sub>↑ <a href="../../../README.md">Voltar ao Kit PT-BR</a></sub>
+

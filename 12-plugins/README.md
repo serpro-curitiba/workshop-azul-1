@@ -1,4 +1,15 @@
+<!-- markdownlint-disable MD013 MD025 MD026 MD028 MD029 MD034 MD040 MD051 MD060 -->
+
 # Plugins Compartilhados
+
+> **Para quem é isto?** Para times que querem estender o Copilot com integrações externas (GitHub, Azure DevOps).
+>
+> **O que você terá ao final desta leitura:**
+>
+> 1. Entendimento do que é um plugin e quando usar
+> 2. Lista de plugins disponíveis no kit
+> 3. Como instalar e configurar
+
 
 [← Kits de Persona](../05-personas/) |
 [🏠 Início do Kit](../) |
@@ -65,3 +76,26 @@ Todos os plugins seguem estes pontos inegociáveis:
 [← Kits de Persona](../05-personas/) |
 [🏠 Início do Kit](../) |
 [Próximo: Guias Rápidos →](../09-cheat-sheets/)
+
+
+---
+
+### Continuar a leitura
+
+<table width="100%">
+<tr>
+<td width="50%" valign="top" align="left">
+<sub><strong>← ANTERIOR</strong></sub><br/>
+<a href="../09-cheat-sheets/"><strong>Cheat-sheets</strong></a><br/>
+<sub>Cartões de referência.</sub>
+</td>
+<td width="50%" valign="top" align="right">
+<sub><strong>PRÓXIMO →</strong></sub><br/>
+<a href="github-issues.plugin.md"><strong>Plugin: GitHub Issues</strong></a><br/>
+<sub>Sincronizar issues.</sub>
+</td>
+</tr>
+</table>
+
+<sub>↑ <a href="../README.md">Voltar ao Kit PT-BR</a></sub>
+

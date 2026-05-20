@@ -1,3 +1,5 @@
+<!-- markdownlint-disable MD013 MD025 MD026 MD028 MD029 MD034 MD040 MD051 MD060 -->
+
 ---
 name: product-owner
 description: "Assistente de Product Owner para escrita de especificações, refinamento de backlog e validação de aceite usando notação EARS e fluxo SDD"

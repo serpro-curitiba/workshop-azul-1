@@ -2,6 +2,11 @@
 
 # ADR-NNNN: <Título curto e decisivo>
 
+> **Para quem é isto?** Documentação transversal usada durante o workshop.
+>
+> **O que você terá ao final desta leitura:** contexto adicional sobre o tópico do título.
+
+
 > Substitua `NNNN` pelo próximo número sequencial (por exemplo, `0007`).
 > Substitua este bloco de citação inteiro por um resumo de 1 linha da decisão.
 
@@ -52,3 +57,26 @@ O que fica mais fácil? O que fica mais difícil? Há novos riscos?
 ## Referências
 
 - Cite docs, RFCs ou pesquisas que embasaram a decisão.
+
+
+---
+
+### Continuar a leitura
+
+<table width="100%">
+<tr>
+<td width="50%" valign="top" align="left">
+<sub><strong>← ANTERIOR</strong></sub><br/>
+<a href="README.md"><strong>ADRs</strong></a><br/>
+<sub>Índice de ADRs.</sub>
+</td>
+<td width="50%" valign="top" align="right">
+<sub><strong>PRÓXIMO →</strong></sub><br/>
+<a href="../../02-spec-moderna/GUIDE.md"><strong>Spec moderna</strong></a><br/>
+<sub>Onde ADRs são usadas.</sub>
+</td>
+</tr>
+</table>
+
+<sub>↑ <a href="../../README.md">Voltar ao Kit PT-BR</a></sub>
+
