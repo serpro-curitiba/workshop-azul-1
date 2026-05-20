@@ -154,6 +154,45 @@ Se tudo está marcado, **você está pronto**. Vá para o setup técnico (`00-SE
 
 ---
 
+## ⏱ Bônus — Primeira Hora **minuto a minuto** (para não-devs)
+
+Se você nunca abriu VS Code, Docker ou Copilot, este roteiro literal te coloca pronto em 60 minutos. Faça **em ordem**, sem pular.
+
+> [!TIP]
+> 🤝 **Faça com alguém do seu par ao lado.** Duas cabeças passam por bugs de setup em metade do tempo.
+
+| Min | Ação | Como saber que deu certo |
+|---:|---|---|
+| **00** | Abrir o terminal e rodar `cd ~/Code/hackathon-team-XX` | Aparece o nome do repo no prompt |
+| **02** | `code .` para abrir VS Code | VS Code abriu mostrando a lista de pastas (`00-…`, `01-…`) |
+| **04** | `Cmd+Shift+P` → *"Dev Containers: Reopen in Container"* | Janela recarrega; canto inferior esquerdo mostra ⚙️ "Dev Container" |
+| **08** | Esperar o container subir (1ª vez demora ~5 min) | Terminal aparece com prompt do container |
+| **13** | Abrir terminal integrado (`Ctrl+\``) e rodar `docker compose up -d` | Saída "Started postgres, backend, frontend" |
+| **18** | Abrir http://localhost:8080/actuator/health no navegador | JSON `{"status":"UP"}` |
+| **20** | Voltar ao VS Code → ícone do **Copilot** na barra lateral (chapeuzinho) | Painel do Copilot Chat abre à direita |
+| **22** | No chat, digitar: *"Olá! O que você é capaz de fazer?"* e enviar | Copilot responde em PT-BR sobre os 3 modos |
+| **25** | Selecionar o **agente** do dia (dropdown no topo do chat) | Você vê `@archaeologist`, `@architect`, `@builder`, `@evolution` na lista |
+| **28** | Abrir **2 abas** no navegador: <br>① [`00-TEAM-FLOW.md`](00-TEAM-FLOW.md) <br>② [`07-conceitos/03-glossario-visual.md`](07-conceitos/03-glossario-visual.md) | Duas abas fixas |
+| **32** | Abrir suas **2 pastas de persona** em `05-personas/0X-…/` e ler `PERSONA.md` de cada | Você sabe quais são suas 2 missões do dia |
+| **42** | Copiar seus kits para `.github/`: <br>`cp -r 05-personas/XX-*/.github/* .github/` <br>(uma vez por persona) | Pasta `.github/` agora tem `agents/`, `prompts/`, `skills/` |
+| **45** | Recarregar VS Code: `Cmd+Shift+P` → *Reload Window* | Slash commands como `/ears-convert` aparecem ao digitar `/` no Chat |
+| **50** | Abrir [`01-arqueologia/GUIDE.md`](01-arqueologia/GUIDE.md) e ler seção "Quem lê o quê" | Você sabe quais 3 programas `.NSN` seu par vai ler |
+| **55** | Cumprimentar seu par. Combinar quem cobre qual persona. | Vocês dois sabem quem faz o quê |
+| **60** | ✅ **Você está pronto para começar o Estágio 1** | — |
+
+### 🆘 Se algo travar nesse roteiro
+
+| Travou em… | Vá para |
+|---|---|
+| Min 04 (devcontainer) | [`docs/troubleshooting.md`](docs/troubleshooting.md) — seção *Setup* |
+| Min 13 (docker compose) | [`docs/troubleshooting.md`](docs/troubleshooting.md) — seção *Docker* |
+| Min 20 (Copilot não abre) | [`docs/troubleshooting.md`](docs/troubleshooting.md) — seção *Copilot* |
+| Min 45 (slash command não funciona) | [`docs/troubleshooting.md`](docs/troubleshooting.md) — *"Slash command não aparece"* |
+
+> ⏰ **Travou mais de 20 minutos?** Pare e peça ajuda. Regra do `00-TEAM-FLOW.md` §6.
+
+---
+
 ## Travou em algum desses passos?
 
 <details>

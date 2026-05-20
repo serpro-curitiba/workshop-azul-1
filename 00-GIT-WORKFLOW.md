@@ -162,6 +162,68 @@ Só o líder do time faz este merge. É o save oficial do dia.
 
 ---
 
+## ✍️ Templates de commit message
+
+Copie e cole, adaptando o REQ-ID e a descrição.
+
+### Por tipo de mudança
+
+```bash
+# Nova feature implementando REQ-ID
+git commit -m "feat: Implements REQ-PAY-001 (ciclo mensal de pagamento)"
+
+# Correção de bug
+git commit -m "fix: corrige cálculo de desconto judicial em CALCDSCT (REQ-PAY-DSCT-01)"
+
+# Documentação
+git commit -m "docs: ADR-002 sobre transações Spring"
+
+# Testes
+git commit -m "test: cobertura de aceitação para REQ-BEN-03 (validação CPF)"
+
+# Migração de banco
+git commit -m "db: V2__add_payment_status (REQ-PAY-04)"
+
+# Refactor sem mudança de comportamento
+git commit -m "refactor: extrai PaymentValidator (mantém REQ-PAY-001)"
+
+# Configuração / build / CI
+git commit -m "chore: adiciona spec-quality.yml workflow"
+
+# Agent Mode (Estágio 4)
+git commit -m "agent: PR #42 — implementa notificação por email (REQ-PAY-NOTIF-01)"
+```
+
+### Regras para mensagens
+
+- ✅ Primeira linha **≤ 72 caracteres**
+- ✅ Começa com tipo: `feat:` `fix:` `docs:` `test:` `db:` `refactor:` `chore:` `agent:`
+- ✅ Cita o REQ-ID quando aplica
+- ❌ Não escreva `wip` ou `temp` — só commits "de verdade"
+
+---
+
+## 🏆 Achievements (gamificação opcional)
+
+Marque na descrição do PR quando conquistar:
+
+```markdown
+## Achievements desbloqueadas neste PR
+
+- 🍄 **Primeira regra BR-NNN extraída** com `Programa Fonte` preenchido
+- ⭐ **Primeira EARS** com `source_legacy:` válido
+- 📜 **ADR aprovada** pelo time
+- 🚩 **CI verde no primeiro try**
+- 🦖 **Endpoint REST funcionando** via Swagger
+- 🧪 **Cobertura ≥70%** mantida
+- 🎭 **PR do Agent revisado e mergeado**
+- 🏰 **`terraform plan` sem erro**
+```
+
+> Não vale pontos. Vale **moral** do time. Quando todos riem dos badges, é sinal que está fluindo.
+
+---
+
 ## 🆘 Comandos salvadores (de cabeça baixa)
 
 | Situação | Comando |

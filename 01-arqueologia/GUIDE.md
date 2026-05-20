@@ -36,6 +36,19 @@
 
 **Você está no Estágio 1 (Descoberta do SDLC).** A saída deste estágio alimenta diretamente o Estágio 2 (Especificação). Sem entrega clara aqui, o passagem #1 falha e o time inteiro empaca.
 
+## ⛳ Definition of Ready — antes de começar
+
+> [!IMPORTANT]
+> Não abra este estágio sem antes confirmar:
+>
+> - [ ] Setup técnico concluído (`00-SETUP.md` rodado, Docker no ar)
+> - [ ] Você selecionou **`@archaeologist`** no Copilot Chat
+> - [ ] Você já leu o `PERSONA.md` das suas 2 personas
+> - [ ] Seu par está com você (não comece sozinho)
+> - [ ] Você sabe quais 3 programas Natural seu par vai ler (tabela abaixo)
+> - [ ] Aba aberta no [`07-conceitos/03-glossario-visual.md`](../07-conceitos/03-glossario-visual.md) para consulta
+> - [ ] Garrafa de água perto :)
+
 ## Quem trabalha aqui (todos os 5 pares, em paralelo)
 
 ![Distribuição dos 5 pares: visão, arquitetura, implementação, qualidade e operações](../assets/personas-team.svg)

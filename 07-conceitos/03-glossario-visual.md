@@ -22,6 +22,39 @@
 
 ---
 
+## 🌍 Tabela de equivalência (EN ↔ PT-BR ↔ Super Mario)
+
+Para quem precisa traduzir entre inglês técnico, português do workshop e a analogia Mario:
+
+| 🇬🇧 Inglês | 🇧🇷 PT-BR | 🍄 Mario |
+|---|---|---|
+| handoff | passagem | cano verde 🟢 |
+| stakeholder | parte interessada | NPC importante (Princesa, Toad) |
+| backlog | lista de pendências | quests não aceitas ainda |
+| commit | versão local | save rápido 💾 |
+| push | enviar para nuvem | backup na nuvem ☁️ |
+| pull request (PR) | proposta de mudança | mostrar save pros colegas 👀 |
+| merge | unir branches | save oficial no servidor |
+| rebase | reorganizar histórico | mudar a ordem dos saves |
+| code review | revisão de código | colega olhando seu save |
+| CI green | testes passaram | estrela de invencibilidade ⭐ |
+| CI red | testes falharam | Goomba na cara 🟫 |
+| breaking change | mudança incompatível | troca de mundo (1 → 2) |
+| rollback | reverter | voltar para o checkpoint |
+| feature flag | botão liga/desliga | bloco com `?` |
+| deployment | publicar versão | conquistar o castelo 🏰 |
+| production | ambiente real | jogo de verdade |
+| staging | ambiente de teste | warp zone |
+| sandbox | ambiente isolado | sala de treino |
+| bug | defeito | Goomba no caminho |
+| hotfix | correção urgente | cogumelo 1-up |
+| refactor | reescrever sem mudar comportamento | reorganizar inventário |
+| technical debt | dívida técnica | corações faltando |
+| smoke test | teste de fumaça | "joga 1 nível para ver se ligou" |
+| spike | investigação curta | explorar um cano novo |
+
+---
+
 ## A
 
 ### ADR · Architecture Decision Record

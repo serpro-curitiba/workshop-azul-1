@@ -30,6 +30,18 @@
 > - **PR do Agent veio ruim?** A causa quase sempre é a Issue. Volte ao exemplo acima antes de tentar de novo.
 > - **`terraform apply`?** ❌ NÃO. Só `plan` no workshop — recurso Azure real custa dinheiro.
 
+## ⛳ Definition of Ready — antes de começar
+
+> [!IMPORTANT]
+> Não abra este estágio sem antes confirmar:
+>
+> - [ ] Estágio 3 terminou (Passagem H3 — código + testes verdes)
+> - [ ] Você selecionou **`@evolution`** no Copilot Chat
+> - [ ] CI verde em `develop`
+> - [ ] Cobertura de testes ≥70% (backend) e ≥60% (frontend)
+> - [ ] Aba aberta em [`08-exemplos/issue-para-agent-exemplo.md`](../08-exemplos/issue-para-agent-exemplo.md)
+> - [ ] `az login` funcionando (somente `terraform plan`, nunca `apply`)
+
 ## Quem trabalha aqui
 
 ![Linha do tempo do dia: pré-evento, 4 estágios e demo, com as três passagens H1, H2, H3](../assets/timeline-stages.svg)

@@ -36,6 +36,18 @@
 
 Você está no **Estágio 2**. A saída deste estágio (REQ-IDs, ADRs, C4) alimenta diretamente o Estágio 3. Sem `source_legacy:` em cada REQ-ID, o passagem #2 falha.
 
+## ⛳ Definition of Ready — antes de começar
+
+> [!IMPORTANT]
+> Não abra este estágio sem antes confirmar:
+>
+> - [ ] Estágio 1 terminou (DoD verde no `LEGACY-EXPLORATION-CHECKLIST.md`)
+> - [ ] Você selecionou **`@architect`** no Copilot Chat
+> - [ ] Catálogo `business-rules-catalog.md` tem ≥15 regras com `Programa Fonte`
+> - [ ] Você tem o `discovery-report.md` aberto como input
+> - [ ] Aba aberta em [`07-conceitos/05-ears-receita-de-cogumelo.md`](../07-conceitos/05-ears-receita-de-cogumelo.md)
+> - [ ] Spec-Kit funciona: `specify version` responde
+
 ## Quem trabalha aqui
 
 ![Distribuição dos 5 pares: visão, arquitetura, implementação, qualidade e operações](../assets/personas-team.svg)

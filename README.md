@@ -18,6 +18,10 @@
 | 🛠 **Quero subir o ambiente** | [`00-SETUP.md`](00-SETUP.md) — laptop + Copilot |
 | 🌿 **Como Git funciona neste workshop?** | [`00-GIT-WORKFLOW.md`](00-GIT-WORKFLOW.md) — branch por persona |
 | 🆘 **Algo deu errado** | [`docs/troubleshooting.md`](docs/troubleshooting.md) |
+| 🏆 **Sou o líder do time** | [`docs/CHECKLIST-LIDER.md`](docs/CHECKLIST-LIDER.md) — hora a hora |
+| 🪦 **Quero evitar erros comuns** | [`docs/lessons-learned.md`](docs/lessons-learned.md) |
+| 🎤 **Vou fazer a demo** | [`docs/demo-script.md`](docs/demo-script.md) |
+| 📊 **Quero ver o progresso do dia** | [`docs/STATUS.md`](docs/STATUS.md) |
 
 ---
 

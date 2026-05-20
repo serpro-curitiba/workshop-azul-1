@@ -210,6 +210,29 @@
 
 ---
 
+## 🛟 Plano B — Copilot fora do ar
+
+Se o Copilot Chat parar de responder por mais de 5 minutos:
+
+1. ⚠️ **NÃO espere.** O dia tem 8h, você não pode pagar 30 min ocioso.
+2. 🔄 Tente recarregar o VS Code (`Cmd+Shift+P` → *Reload Window*). Se voltar, continue.
+3. 📋 Se continuar offline, **vá para [`../08-exemplos/`](../08-exemplos/)** e copie a estrutura do artefato similar ao seu.
+4. ✍️ Adapte com sua cabeça (você tem o suficiente — os exemplos são gabarito).
+5. 📝 No PR, escreva: *"Feito manualmente em X min (Copilot offline)"* — isso ajuda no relatório de evolução do Estágio 4.
+6. 🤝 Combine com o par receptor que o PR pode ter menos refinamento que o normal.
+
+**O CI continua validando.** Você não está perdido — só sem assistente.
+
+| Artefato sem Copilot | Use como base |
+|---|---|
+| EARS no Estágio 2 | [`../08-exemplos/SPECIFICATION-exemplo.md`](../08-exemplos/SPECIFICATION-exemplo.md) |
+| ADR no Estágio 2 | [`../08-exemplos/ADR-001-monolito-modular-exemplo.md`](../08-exemplos/ADR-001-monolito-modular-exemplo.md) |
+| Service Java no Estágio 3 | [`../08-exemplos/PaymentService-exemplo.java`](../08-exemplos/PaymentService-exemplo.java) |
+| Migration no Estágio 3 | [`../08-exemplos/V1__init_payment_module-exemplo.sql`](../08-exemplos/V1__init_payment_module-exemplo.sql) |
+| Issue para Agent no Estágio 4 | [`../08-exemplos/issue-para-agent-exemplo.md`](../08-exemplos/issue-para-agent-exemplo.md) |
+
+---
+
 ## 🆘 Quando nada acima funciona
 
 | Travado há | Faça isto |

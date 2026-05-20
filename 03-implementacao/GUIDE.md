@@ -30,6 +30,18 @@
 > - **Quando usar Plan vs Agent?** [`../09-cheat-sheets/copilot-3-modes.md`](../09-cheat-sheets/copilot-3-modes.md). Para features pequenas, Plan; Agent fica para o Estágio 4.
 > - **Travou no setup?** Vá direto à seção `Troubleshooting` mais abaixo.
 
+## ⛳ Definition of Ready — antes de começar
+
+> [!IMPORTANT]
+> Não abra este estágio sem antes confirmar:
+>
+> - [ ] Estágio 2 terminou (Passagem H2 aceita pelo PO)
+> - [ ] Você selecionou **`@builder`** no Copilot Chat
+> - [ ] `SPECIFICATION.md` tem REQ-IDs com `source_legacy:` válido
+> - [ ] ADRs principais aprovadas (≥3 ADRs)
+> - [ ] `docker compose up -d` está verde
+> - [ ] Branch `impl/...` criada a partir de `develop` atualizada
+
 ## Quem trabalha aqui
 
 ![Linha do tempo do dia: pré-evento, 4 estágios e demo, com as três passagens H1, H2, H3](../assets/timeline-stages.svg)
