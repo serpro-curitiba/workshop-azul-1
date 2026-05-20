@@ -16,11 +16,11 @@
 
 ## Onde isso encaixa no SDLC
 
-![Linha do tempo do dia: pré-evento, 4 estágios e demo, com as três passagens H1, H2, H3](assets/timeline-stages.svg)
+![Linha do tempo do dia: pré-evento, 4 estágios e demo, com as três passagens H1, H2, H3](../assets/timeline-stages.svg)
 
 ## Quem trabalha aqui
 
-![Distribuição de personas por par: visão, arquitetura, implementação, qualidade e operações](assets/personas-team.svg)
+![Distribuição de personas por par: visão, arquitetura, implementação, qualidade e operações](../assets/personas-team.svg)
 
 ## Conteúdo
 

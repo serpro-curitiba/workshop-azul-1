@@ -33,7 +33,7 @@ O número (`001`) dá ordem. O nome (`geracao-ciclo-pagamento`) explica o escopo
 
 ## Passo a passo
 
-1. **Escolha uma descoberta do Estágio 1.** Exemplo: regra de pagamento encontrada em `legado-natural/natural-programs/BATCHPGT.NSN`.
+1. **Escolha uma descoberta do Estágio 1.** Exemplo: regra de pagamento encontrada em `01-arqueologia/legado-sifap/natural-programs/BATCHPGT.NSN`.
 2. **Crie ou renomeie a pasta da funcionalidade.** Use o padrão `NNN-nome-curto`.
 3. **Execute `/speckit.specify`.** A spec deve ter user stories, EARS, critérios de aceitação e `source_legacy:`.
 4. **Execute `/speckit.clarify`.** Resolva dúvidas antes de discutir arquitetura.
@@ -78,7 +78,7 @@ mv specs/001-example-feature specs/001-geracao-ciclo-pagamento
 
 ## Referências
 
-- [Cartão de referência do Spec-Kit](../cheat-sheets/spec-kit-workflow.md)
+- [Cartão de referência do Spec-Kit](../09-cheat-sheets/spec-kit-workflow.md)
 - [Spec-Kit oficial](https://github.com/github/spec-kit)
 - [Spec-Driven Development](https://github.com/github/spec-kit/blob/main/spec-driven.md)
 ---
@@ -89,7 +89,7 @@ mv specs/001-example-feature specs/001-geracao-ciclo-pagamento
 <tr>
 <td width="50%" valign="top" align="left">
 <sub><strong>← ANTERIOR</strong></sub><br/>
-<a href="../cheat-sheets/spec-kit-workflow.md"><strong>Spec-Kit em 1 página</strong></a><br/>
+<a href="../09-cheat-sheets/spec-kit-workflow.md"><strong>Spec-Kit em 1 página</strong></a><br/>
 <sub>Sequência specify → clarify → plan → tasks → analyze.</sub>
 </td>
 <td width="50%" valign="top" align="right">

@@ -15,21 +15,21 @@
 
 ![ESTÁGIO 04 de 04](https://img.shields.io/badge/EST%C3%81GIO-04%20de%2004-FFB900?style=for-the-badge) ![Duração 40 min](https://img.shields.io/badge/DURA%C3%87%C3%83O-40%20min-737373?style=for-the-badge) ![Líder Par 5](https://img.shields.io/badge/L%C3%8DDER-Par%205%20(DevOps%2BTW)-1A1A1A?style=for-the-badge)
 
-> ⏰ **Cronograma exato** vive em [`TEAM-FLOW.md`](../TEAM-FLOW.md) §2. Os badges aqui mostram apenas a **duração** do estágio.
+> ⏰ **Cronograma exato** vive em [`00-TEAM-FLOW.md`](../00-TEAM-FLOW.md) §2. Os badges aqui mostram apenas a **duração** do estágio.
 
 > **Categoria:** Evolução · **Quem trabalha agora:** Par 5 lidera · Par 3 co-lidera
 
 > 🧭 **Antes de entrar neste estágio** (1 minuto de leitura):
 >
-> - **Agent, Terraform, IaC, ACR, Key Vault** — termos novos? [`../docs/glossario-visual.md`](../docs/glossario-visual.md).
-> - **Issue completa para o Agent** (modelo): [`../exemplos-preenchidos/issue-para-agent-exemplo.md`](../exemplos-preenchidos/issue-para-agent-exemplo.md). **Esta é a peça mais importante deste estágio.**
-> - **Diferença entre Ask, Plan e Agent:** [`../cheat-sheets/copilot-3-modes.md`](../cheat-sheets/copilot-3-modes.md). No Estágio 4 é Agent.
+> - **Agent, Terraform, IaC, ACR, Key Vault** — termos novos? [`../07-conceitos/03-glossario-visual.md`](../07-conceitos/03-glossario-visual.md).
+> - **Issue completa para o Agent** (modelo): [`../08-exemplos/issue-para-agent-exemplo.md`](../08-exemplos/issue-para-agent-exemplo.md). **Esta é a peça mais importante deste estágio.**
+> - **Diferença entre Ask, Plan e Agent:** [`../09-cheat-sheets/copilot-3-modes.md`](../09-cheat-sheets/copilot-3-modes.md). No Estágio 4 é Agent.
 > - **PR do Agent veio ruim?** A causa quase sempre é a Issue. Volte ao exemplo acima antes de tentar de novo.
 > - **`terraform apply`?** ❌ NÃO. Só `plan` no workshop — recurso Azure real custa dinheiro.
 
 ## Quem trabalha aqui
 
-![Linha do tempo do dia: pré-evento, 4 estágios e demo, com as três passagens H1, H2, H3](assets/timeline-stages.svg)
+![Linha do tempo do dia: pré-evento, 4 estágios e demo, com as três passagens H1, H2, H3](../assets/timeline-stages.svg)
 
 ## Objetivo
 
@@ -349,7 +349,7 @@ Demo (18:30) + Retrospectiva (19:10). Cada time tem ~3 minutos. O Par 1 (PO) con
 </td>
 <td width="50%" valign="top" align="right">
 <sub><strong>PRÓXIMO →</strong></sub><br/>
-<a href="../SITEMAP.md"><strong>SITEMAP</strong></a><br/>
+<a href="../00-SITEMAP.md"><strong>SITEMAP</strong></a><br/>
 <sub>Mapa visual do kit + caminho recomendado por persona.</sub>
 </td>
 </tr>

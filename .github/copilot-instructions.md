@@ -50,21 +50,21 @@ flowchart TB
     P4[Pessoa · Par 4<br/>2 personas]:::person
     P5[Pessoa · Par 5<br/>2 personas]:::person
 
-    PK[persona-kits/NN-*/<br/>agente Copilot + prompts + skills + MCP<br/>por persona, o dia todo]:::tool
-    AK[agent-kits/<br/>@archaeologist · @architect ·<br/>@builder · @evolution<br/>por estágio, com tempo definido]:::tool
+    PK[05-personas/NN-*/<br/>agente Copilot + prompts + skills + MCP<br/>por persona, o dia todo]:::tool
+    AK[06-agentes-de-estagio/<br/>@archaeologist · @architect ·<br/>@builder · @evolution<br/>por estágio, com tempo definido]:::tool
 
     P1 & P2 & P3 & P4 & P5 -- "copiar os 2 kits próprios para .github/" --> PK
     P1 & P2 & P3 & P4 & P5 -- "selecionar no Copilot chat para o estágio atual" --> AK
 ```
 
-### `persona-kits/NN-*/` — instalado uma vez, roda o dia todo
+### `05-personas/NN-*/` — instalado uma vez, roda o dia todo
 
 - Um kit por persona (Product Owner, Requirements Engineer, …, Tech Writer).
 - Cada kit contém: 1 `agent.md` + 2–4 `prompts/*.prompt.md` + 1–2 `skills/*/SKILL.md` + `instructions/*.instructions.md` opcional + `mcp.json`.
-- Cada pessoa da equipe copia **ambos** os seus kits de persona para a pasta `.github/` do repositório da equipe via `cp -r persona-kits/XX-*/.github/* .github/`.
+- Cada pessoa da equipe copia **ambos** os seus kits de persona para a pasta `.github/` do repositório da equipe via `cp -r 05-personas/XX-*/.github/* .github/`.
 - Depois disso, o Copilot fica configurado para o papel dessa pessoa durante todo o dia. Slash commands (`/spec`, `/ears-convert`, …) ficam disponíveis.
 
-### `agent-kits/` — selecionado novamente a cada estágio
+### `06-agentes-de-estagio/` — selecionado novamente a cada estágio
 
 - Um agente por estágio: `@archaeologist` (Estágio 1) · `@architect` (Estágio 2) · `@builder` (Estágio 3) · `@evolution` (Estágio 4).
 - Compartilhado por toda a equipe. Define uma "persona protagonista" + "personas secundárias" + "personas observadoras" para aquele estágio.
@@ -130,14 +130,14 @@ flowchart TB
 
 - Todo requisito usa **notação EARS** (Easy Approach to Requirements Syntax)
 - Todo requisito tem um **REQ-ID** único no formato `REQ-NNN`
-- **Todo requisito carrega uma linha `source_legacy:`** apontando para `legado-natural/natural-programs/*.NSN`, `legado-natural/adabas-ddms/*.ddm` ou `[GREENFIELD] + justificativa`. O job de CI `legacy-traceability` rejeita PRs que violam isso. Consulte [`01-arqueologia/LEGACY-EXPLORATION-CHECKLIST.md`](../01-arqueologia/LEGACY-EXPLORATION-CHECKLIST.md).
+- **Todo requisito carrega uma linha `source_legacy:`** apontando para `01-arqueologia/legado-sifap/natural-programs/*.NSN`, `01-arqueologia/legado-sifap/adabas-ddms/*.ddm` ou `[GREENFIELD] + justificativa`. O job de CI `legacy-traceability` rejeita PRs que violam isso. Consulte [`01-arqueologia/LEGACY-EXPLORATION-CHECKLIST.md`](../01-arqueologia/LEGACY-EXPLORATION-CHECKLIST.md).
 - Testes rastreiam para REQ-IDs por comentários inline
 - Estratégia de branch: uma branch por spec, nomeada `spec/<NNN>-<feature>`
 - Ordem de merge: `spec/*` → `develop` → `stage` → `main`
 
 ## Exploração do Legado — OBRIGATÓRIA
 
-Antes de escrever qualquer EARS no Estágio 2, seu par DEVE ter lido os programas Natural atribuídos em [`legado-natural/natural-programs/`](../legado-natural/natural-programs/) e os DDMs em [`legado-natural/adabas-ddms/`](../legado-natural/adabas-ddms/). Specs escritas sem leitura do legado perdem 29 anos de regras de negócio. A matriz de HARD GATE fica em [`01-arqueologia/LEGACY-EXPLORATION-CHECKLIST.md`](../01-arqueologia/LEGACY-EXPLORATION-CHECKLIST.md).
+Antes de escrever qualquer EARS no Estágio 2, seu par DEVE ter lido os programas Natural atribuídos em [`01-arqueologia/legado-sifap/natural-programs/`](../01-arqueologia/legado-sifap/natural-programs/) e os DDMs em [`01-arqueologia/legado-sifap/adabas-ddms/`](../01-arqueologia/legado-sifap/adabas-ddms/). Specs escritas sem leitura do legado perdem 29 anos de regras de negócio. A matriz de HARD GATE fica em [`01-arqueologia/LEGACY-EXPLORATION-CHECKLIST.md`](../01-arqueologia/LEGACY-EXPLORATION-CHECKLIST.md).
 
 ## Os 5 Pares e 10 Personas
 
@@ -151,7 +151,7 @@ Antes de escrever qualquer EARS no Estágio 2, seu par DEVE ter lido os programa
 | 4 · Qualidade | [ ] 07 DBA — nome? | [ ] 08 QA Engineer — nome? | Implementação (dados + testes) |
 | 5 · Operações | [ ] 09 DevOps Engineer — nome? | [ ] 10 Tech Writer — nome? | Transversal + Evolução |
 
-Veja [`TEAM-FLOW.md`](../TEAM-FLOW.md) para diagramas de passagem e a linha do tempo do dia.
+Veja [`00-TEAM-FLOW.md`](../00-TEAM-FLOW.md) para diagramas de passagem e a linha do tempo do dia.
 
 ## Como Usar o Copilot (3 modos)
 
@@ -161,25 +161,25 @@ Veja [`TEAM-FLOW.md`](../TEAM-FLOW.md) para diagramas de passagem e a linha do t
 | **Plan** | Planejamento de mudanças multi-arquivo antes da execução | "Planeje o bounded context `notification` com domain/application/infrastructure" |
 | **Agent** | Delegar features completas via Issue | "Implemente REQ-PAY-03: geração de ciclo com audit log" |
 
-> Veja [`cheat-sheets/copilot-3-modes.md`](../cheat-sheets/copilot-3-modes.md) para
+> Veja [`09-cheat-sheets/copilot-3-modes.md`](../09-cheat-sheets/copilot-3-modes.md) para
 > orientações detalhadas e exemplos de prompts.
 
 ## Regras Rígidas — Não Faça Isto
 
-- ❌ Não gere código sem antes verificar o protótipo existente em `prototype/` (symlink criado por `scripts/setup.sh`)
+- ❌ Não gere código sem antes verificar o protótipo existente em `prototype/` (symlink criado por `11-scripts/setup.sh`)
 - ❌ Não escreva um EARS sem `source_legacy:` — o CI rejeitará o PR
 - ❌ Não adicione dependências sem justificativa em um ADR
 - ❌ Não escreva testes depois do fato — escreva-os enquanto implementa
 - ❌ Não exponha secrets em mensagens de commit, logs ou descrições de PR
 - ❌ Não faça merge em `main` sem pelo menos uma revisão entre pares
-- ❌ Não pule as conversas guiadas de passagem nas transições de estágio (veja [`TEAM-FLOW.md`](../TEAM-FLOW.md))
+- ❌ Não pule as conversas guiadas de passagem nas transições de estágio (veja [`00-TEAM-FLOW.md`](../00-TEAM-FLOW.md))
 
 ## Referências
 
-- [Team Flow](../TEAM-FLOW.md) — linha do tempo diária, passagens, escalonamento
-- [Persona Kits](../persona-kits/) — seus 2 cartões de papel em `PERSONA.md`, além de agentes, prompts e skills do Copilot (copie seus 2 kits para esta `.github/`)
-- [Cheat Sheets](../cheat-sheets/) — Copilot, Spec-Kit, roteamento de modelo
-- [Legado Incluído](../legado-natural/) — o que você está modernizando (15 programas .NSN + 4 DDMs)
+- [Team Flow](../00-TEAM-FLOW.md) — linha do tempo diária, passagens, escalonamento
+- [Persona Kits](../05-personas/) — seus 2 cartões de papel em `PERSONA.md`, além de agentes, prompts e skills do Copilot (copie seus 2 kits para esta `.github/`)
+- [Cheat Sheets](../09-cheat-sheets/) — Copilot, Spec-Kit, roteamento de modelo
+- [Legado Incluído](../01-arqueologia/legado-sifap/) — o que você está modernizando (15 programas .NSN + 4 DDMs)
 - [`01-arqueologia/LEGACY-EXPLORATION-CHECKLIST.md`](../01-arqueologia/LEGACY-EXPLORATION-CHECKLIST.md) — HARD GATE antes do Estágio 2
 - Protótipo de Referência (`prototype/`) — starter code em execução (symlink, criado por setup.sh)
 - Módulos de infraestrutura (`infra/`) — módulos Terraform Azure (symlink, criado por setup.sh)

@@ -16,12 +16,12 @@ O conjunto de ferramentas SDLC de 4 agentes é coerente em todas as camadas: age
 
 | De                                              | Para                                        | Status                        |
 | ----------------------------------------------- | ------------------------------------------- | ----------------------------- |
-| `agent-kits/README.md` → agents                 | `.github/agents/*.agent.md`                 | ✅ Todos os 4 resolvem        |
-| `agent-kits/*/README.md` → agents               | `.github/agents/*.agent.md`                 | ✅ Todos os 4 resolvem        |
+| `06-agentes-de-estagio/README.md` → agents                 | `.github/agents/*.agent.md`                 | ✅ Todos os 4 resolvem        |
+| `06-agentes-de-estagio/*/README.md` → agents               | `.github/agents/*.agent.md`                 | ✅ Todos os 4 resolvem        |
 | Arquivos de agent → 18 prompts                  | `.github/prompts/*/*.prompt.md`             | ✅ Todos os 18 resolvem       |
 | `generate-adr.prompt.md` → template de ADR      | `02-spec-moderna/templates/ADR.template.md` | ✅ Resolve                    |
-| 10 cartoes de persona → agent-kits              | `agent-kits/0N-*/README.md`                 | ✅ Todos os 40 links resolvem |
-| `docs/persona-agent-matrix.md` → agent-kits     | `agent-kits/README.md`                      | ✅ Resolve                    |
+| 10 cartoes de persona → agent-kits              | `06-agentes-de-estagio/0N-*/README.md`                 | ✅ Todos os 40 links resolvem |
+| `docs/persona-agent-matrix.md` → agent-kits     | `06-agentes-de-estagio/README.md`                      | ✅ Resolve                    |
 | `docs/4-agents-explained.md` → todas as camadas | Agentes, instruções, matriz                 | ✅ Todas resolvem             |
 
 **Resultado:** PASS — zero links quebrados.
@@ -41,9 +41,9 @@ Verificada em 4 locais:
 | Local                                                     | Status                      |
 | --------------------------------------------------------- | --------------------------- |
 | `docs/persona-agent-matrix.md` (canonica)                 | ✅                          |
-| `agent-kits/README.md` (mesma tabela)                     | ✅ Corresponde              |
-| `agent-kits/*/README.md` "Who Uses" (recortes por agente) | ✅ Todos os 4 correspondem  |
-| `persona-kits/*/PERSONA.md` "Agents I Use" (recortes por persona) | ✅ Todos os 10 correspondem |
+| `06-agentes-de-estagio/README.md` (mesma tabela)                     | ✅ Corresponde              |
+| `06-agentes-de-estagio/*/README.md` "Who Uses" (recortes por agente) | ✅ Todos os 4 correspondem  |
+| `05-personas/*/PERSONA.md` "Agents I Use" (recortes por persona) | ✅ Todos os 10 correspondem |
 
 Atribuições de protagonista: Requirements Engineer → @archaeologist, Software Architect → @architect, Developer → @builder, Technical Lead → @evolution.
 

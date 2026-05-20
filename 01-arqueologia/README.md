@@ -18,7 +18,7 @@
 
 ## Onde isso encaixa no SDLC
 
-![Linha do tempo do dia: pré-evento, 4 estágios e demo, com as três passagens H1, H2, H3](assets/timeline-stages.svg)
+![Linha do tempo do dia: pré-evento, 4 estágios e demo, com as três passagens H1, H2, H3](../assets/timeline-stages.svg)
 
 ## Quem trabalha aqui
 
@@ -37,7 +37,7 @@ Todos os 5 pares trabalham em paralelo, cada um responsável por 3 programas Nat
 | [`mysteries-checklist.md`](mysteries-checklist.md)                   | Checklist de lógica escondida para os times                             |
 | [`mysteries-found.md`](mysteries-found.md)                           | Modelo para registrar mistérios descobertos                             |
 
-O código legado em si fica em [`../legado-natural/`](../legado-natural/) (compartilhado pelo kit).
+O código legado em si fica em [`../01-arqueologia/legado-sifap/`](legado-sifap/) (compartilhado pelo kit).
 
 ---
 

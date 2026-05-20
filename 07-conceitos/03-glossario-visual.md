@@ -23,13 +23,13 @@
 
 - **O que é:** um arquivo curto em Markdown que registra **uma decisão de arquitetura** e por quê ela foi tomada.
 - **Analogia:** ata de reunião curta, mas só sobre "por que escolhemos isso".
-- **Onde aparece:** Estágio 2. Template em `02-spec-moderna/ADR-TEMPLATE.md`, exemplos em `exemplos-preenchidos/ADR-001-monolito-modular.md`.
+- **Onde aparece:** Estágio 2. Template em `02-spec-moderna/ADR-TEMPLATE.md`, exemplos em `08-exemplos/ADR-001-monolito-modular.md`.
 
 ### Adabas
 
 - **O que é:** o banco de dados do mainframe onde o SIFAP guarda dados há 29 anos.
 - **Analogia:** o "Excel gigante" do governo, mas com regras especiais (ver MU e PE).
-- **Onde aparece:** Estágio 1, ao olhar os arquivos `.ddm` em `legado-natural/adabas-ddms/`.
+- **Onde aparece:** Estágio 1, ao olhar os arquivos `.ddm` em `01-arqueologia/legado-sifap/adabas-ddms/`.
 
 ### Agent (Copilot Agent / modo Agent)
 
@@ -41,7 +41,7 @@
 
 - **O que é:** primeiro modo do Copilot. Você pergunta, ele responde no chat.
 - **Analogia:** Google interno do seu código.
-- **Onde aparece:** todos os estágios. Cheat-sheet: `cheat-sheets/copilot-3-modes.md`.
+- **Onde aparece:** todos os estágios. Cheat-sheet: `09-cheat-sheets/copilot-3-modes.md`.
 
 ## B
 
@@ -89,7 +89,7 @@
 
 - **O que é:** arquivo `.ddm` do Adabas que descreve a estrutura de uma "tabela" (campos, tipos, tamanhos).
 - **Analogia:** o schema do Excel — quais colunas existem, de que tipo, com que tamanho.
-- **Onde aparece:** Estágio 1, em `legado-natural/adabas-ddms/`. Temos 4: BENEFICIARIO, PROGRAMA-SOCIAL, PAGAMENTO, AUDITORIA.
+- **Onde aparece:** Estágio 1, em `01-arqueologia/legado-sifap/adabas-ddms/`. Temos 4: BENEFICIARIO, PROGRAMA-SOCIAL, PAGAMENTO, AUDITORIA.
 
 ### DoD · Definition of Done
 
@@ -177,13 +177,13 @@
 
 - **O que é:** linguagem de programação dos anos 80 usada com Adabas no mainframe. Nossos arquivos `.NSN` são programas Natural.
 - **Analogia:** parente distante do COBOL — verboso, com `IF`/`END-IF`, sem orientação a objeto.
-- **Onde aparece:** Estágio 1. Guia de leitura para não-programadores: `legado-natural/COMO-LER-NATURAL.md`.
+- **Onde aparece:** Estágio 1. Guia de leitura para não-programadores: `01-arqueologia/legado-sifap/COMO-LER-NATURAL.md`.
 
 ### NSN (arquivo `.NSN`)
 
 - **O que é:** extensão dos programas Natural.
 - **Analogia:** equivalente a `.py` (Python) ou `.java` (Java), mas para Natural.
-- **Onde aparece:** Estágio 1, em `legado-natural/natural-programs/` (temos 15).
+- **Onde aparece:** Estágio 1, em `01-arqueologia/legado-sifap/natural-programs/` (temos 15).
 
 ## P
 
@@ -204,7 +204,7 @@
 
 - **O que é:** segundo modo do Copilot. Você descreve uma mudança, ele propõe um **plano** com os arquivos a tocar — antes de fazer.
 - **Analogia:** orçamento antes da reforma.
-- **Onde aparece:** Estágios 2, 3, 4. Cheat-sheet: `cheat-sheets/copilot-3-modes.md`.
+- **Onde aparece:** Estágios 2, 3, 4. Cheat-sheet: `09-cheat-sheets/copilot-3-modes.md`.
 
 ## R
 
@@ -236,7 +236,7 @@
 
 ### `source_legacy:`
 
-- **O que é:** linha obrigatória em cada REQ-ID que aponta para o arquivo legado de origem (ex.: `legado-natural/natural-programs/CALCDSCT.NSN#L142-L148`).
+- **O que é:** linha obrigatória em cada REQ-ID que aponta para o arquivo legado de origem (ex.: `01-arqueologia/legado-sifap/natural-programs/CALCDSCT.NSN#L142-L148`).
 - **Analogia:** nota de rodapé com fonte da informação.
 - **Onde aparece:** Estágio 2. **Se faltar, o CI rejeita o PR.**
 
@@ -244,7 +244,7 @@
 
 - **O que é:** ferramenta oficial do GitHub para Spec-Driven Development. Instala comandos `/speckit.specify`, `/speckit.clarify`, `/speckit.plan`, etc.
 - **Analogia:** roteiro guiado — do "tenho uma ideia" até "tenho tarefas claras".
-- **Onde aparece:** Estágio 2. Cheat-sheet: `cheat-sheets/spec-kit-workflow.md`.
+- **Onde aparece:** Estágio 2. Cheat-sheet: `09-cheat-sheets/spec-kit-workflow.md`.
 
 ### Swagger UI
 
@@ -293,7 +293,7 @@ Essa cadeia é a **rastreabilidade** que o CI verifica. Sempre que tiver dúvida
 </td>
 <td width="50%" valign="top" align="right">
 <sub><strong>PRÓXIMO →</strong></sub><br/>
-<a href="../legado-natural/COMO-LER-NATURAL.md"><strong>Como Ler Natural</strong></a><br/>
+<a href="../01-arqueologia/legado-sifap/COMO-LER-NATURAL.md"><strong>Como Ler Natural</strong></a><br/>
 <sub>Extrair regras de .NSN sem saber a sintaxe.</sub>
 </td>
 </tr>

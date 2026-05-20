@@ -79,16 +79,16 @@ Esta matriz mapeia cada persona para cada agente, mostrando quem faz o que em ca
 
 ## Sugestão de Ordem de Leitura
 
-1. Leia o `PERSONA.md` do seu papel em [`persona-kits/`](../persona-kits/) — entenda pelo que você é responsável
+1. Leia o `PERSONA.md` do seu papel em [`05-personas/`](../05-personas/) — entenda pelo que você é responsável
 2. Leia sua **linha nesta matriz** — entenda sua intensidade em cada estágio
-3. Quando um novo estágio começar, abra o **README do agent kit** desse estágio em [`agent-kits/`](../agent-kits/)
+3. Quando um novo estágio começar, abra o **README do agent kit** desse estágio em [`06-agentes-de-estagio/`](../06-agentes-de-estagio/)
 4. Ative o **agent** do estágio atual e comece a trabalhar
 
 ## Referências
 
-- Kits de agentes: [`agent-kits/`](../agent-kits/README.md)
+- Kits de agentes: [`06-agentes-de-estagio/`](../06-agentes-de-estagio/README.md)
 - Arquitetura dos agentes: [`docs/4-agents-explained.md`](4-agents-explained.md)
-- Persona kits consolidados: [`persona-kits/`](../persona-kits/)
+- Persona kits consolidados: [`05-personas/`](../05-personas/)
 
 ---
 

@@ -176,7 +176,7 @@ ativa, então /tdd-cycle funciona direto.
 | Sintoma | O que fazer |
 |---|---|
 | "Não sei selecionar agente no Chat" | Painel do Copilot Chat → ícone de seleção no topo do input → escolha do dropdown |
-| "Meu slash command não funciona" | Você copiou seu persona-kit para `.github/`? Veja `00-SETUP.md` Passo 8 |
+| "Meu slash command não funciona" | Você copiou seu persona-kit para `.github/`? Veja `00-00-SETUP.md` Passo 8 |
 | "O Copilot está respondendo fora de contexto" | Provavelmente nenhum agent-kit selecionado. Selecione o do estágio atual |
 | "Por que preciso escolher de novo no Estágio 3?" | Mundo mudou. Som da fase mudou. Selecione `@builder`. |
 

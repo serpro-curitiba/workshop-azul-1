@@ -8,7 +8,7 @@ Imprima esta página. Deixe-a fixada ao lado da sua tela. Ela é o seu GPS do di
 
 ## Visão Completa
 
-![Linha do tempo do dia: pré-evento, 4 estágios e demo, com as três passagens H1, H2, H3](assets/timeline-stages.svg)
+![Linha do tempo do dia: pré-evento, 4 estágios e demo, com as três passagens H1, H2, H3](../assets/timeline-stages.svg)
 
 ## Etapa por Etapa: Quem, Qual Agente, Quais Prompts, Quais Entregáveis
 
@@ -18,7 +18,7 @@ Imprima esta página. Deixe-a fixada ao lado da sua tela. Ela é o seu GPS do di
 
 | Persona                   | Papel          | O Que Você Faz                                                                                                                           | Prompts Que Você Executa                          |
 | ------------------------- | -------------- | ---------------------------------------------------------------------------------------------------------------------------------------- | ------------------------------------------------- |
-| **Requirements Engineer** | 🔑 Protagonista | Abra `legado-natural/` e conduza uma exploração sistemática. Extraia regras de negócio de cada programa. Assuma o catálogo de regras de negócio. | `/archaeology-kickoff`, `/extract-business-rules` |
+| **Requirements Engineer** | 🔑 Protagonista | Abra `01-arqueologia/legado-sifap/` e conduza uma exploração sistemática. Extraia regras de negócio de cada programa. Assuma o catálogo de regras de negócio. | `/archaeology-kickoff`, `/extract-business-rules` |
 | Tech Writer               | Secundária      | Construa o glossário de domínio em tempo real. Cada novo termo recebe uma definição.                                                     | Trabalha junto com RE, sem prompt dedicado        |
 | Enterprise Architect      | Secundária      | Mapeie limites do sistema: quais sistemas externos o legado chama? De onde vêm as entradas batch?                                        | `/map-dependencies` (escopo = interfaces externas) |
 | DBA                       | Secundária      | Foque nos DDMs. Documente tipos de campo, estruturas MU/PE e relações entre arquivos.                                                    | `/map-dependencies` (escopo = DDMs)                |
@@ -108,17 +108,17 @@ Se a resposta à pergunta de confirmação for **não**, o time tem 10 minutos p
 ```text
 Você é Developer.
 
-Passo 1: Leia o seu PERSONA.md         → persona-kits/06-developer/PERSONA.md
+Passo 1: Leia o seu PERSONA.md         → 05-personas/06-developer/PERSONA.md
         (o que você possui, suas passagens, sua rubrica)
 
-Passo 2: Copie o seu PERSONA-KIT       → persona-kits/06-developer/.github/ → .github/
+Passo 2: Copie o seu PERSONA-KIT       → 05-personas/06-developer/.github/ → .github/
         (seu agente Copilot pessoal, prompts, skills)
 
 Passo 3: Verifique AGENTES QUE USO     → tabela "Agentes que uso" no seu cartão de persona
     (seu papel em cada etapa: Protagonista/Secundária/Observadora)
 
 Passo 4: Quando uma nova etapa começar → Abra o README do AGENT-KIT dessa etapa
-                                          agent-kits/03-builder/README.md
+                                          06-agentes-de-estagio/03-builder/README.md
         (como ativar, prompts a executar, Definição de Pronto)
 
 Passo 5: Ative o AGENTE DE ETAPA       → Selecione @builder no Copilot Chat
@@ -152,8 +152,8 @@ O kit tem duas camadas de ferramentas de IA. Elas não são alternativas — ela
 
 | Ferramenta                                                                    | O Que É                                                              | Quando Usar                                             | Cartão de Referência                                                    |
 | ----------------------------------------------------------------------------- | -------------------------------------------------------------------- | ------------------------------------------------------- | ----------------------------------------------------------------------- |
-| **4 agentes de etapa** (`@archaeologist`, `@architect`, `@builder`, `@evolution`) | Agentes VS Code Copilot com prompts específicos por etapa            | Ao longo do dia — um agente por etapa                   | [`agent-kits/`](../agent-kits/README.md)                             |
-| **Spec-Kit** (`specify` + `/speckit.*`) | Conjunto oficial do GitHub para spec, plano, tasks e implementação guiada | Etapas 2 e 3, com apoio no Estágio 4 | [`cheat-sheets/spec-kit-workflow.md`](../cheat-sheets/spec-kit-workflow.md) |
+| **4 agentes de etapa** (`@archaeologist`, `@architect`, `@builder`, `@evolution`) | Agentes VS Code Copilot com prompts específicos por etapa            | Ao longo do dia — um agente por etapa                   | [`06-agentes-de-estagio/`](../06-agentes-de-estagio/README.md)                             |
+| **Spec-Kit** (`specify` + `/speckit.*`) | Conjunto oficial do GitHub para spec, plano, tasks e implementação guiada | Etapas 2 e 3, com apoio no Estágio 4 | [`09-cheat-sheets/spec-kit-workflow.md`](../09-cheat-sheets/spec-kit-workflow.md) |
 
 ### O Fluxo Recomendado
 
@@ -220,20 +220,20 @@ O agente `@builder` escreve código. O Spec-Kit mantém spec, plan e tasks como 
 
 | O que você precisa                        | Onde fica                                                                           |
 | ----------------------------------------- | ----------------------------------------------------------------------------------- |
-| Seu papel e passagens                      | [`persona-kits/<your-role>/PERSONA.md`](../persona-kits/)                           |
-| Seu agente Copilot + prompts + skills     | [`persona-kits/<your-role>/`](../persona-kits/)                                     |
-| O agente de etapa para a etapa atual      | [`agent-kits/<NN>-<stage>/README.md`](../agent-kits/)                               |
+| Seu papel e passagens                      | [`05-personas/<your-role>/PERSONA.md`](../05-personas/)                           |
+| Seu agente Copilot + prompts + skills     | [`05-personas/<your-role>/`](../05-personas/)                                     |
+| O agente de etapa para a etapa atual      | [`06-agentes-de-estagio/<NN>-<stage>/README.md`](../06-agentes-de-estagio/)                               |
 | O arquivo de agente que o Copilot carrega | [`.github/agents/<agent>.agent.md`](../.github/agents/)                             |
 | Os prompts que você invoca                | [`.github/prompts/<agent>/`](../.github/prompts/)                                   |
 | Os templates de entregáveis               | `01-arqueologia/templates/`, `02-spec-moderna/templates/`, `04-evolucao/templates/` |
-| Cartão de referência do Spec-Kit          | [`cheat-sheets/spec-kit-workflow.md`](../cheat-sheets/spec-kit-workflow.md)         |
-| Início rápido do Spec-Kit                 | [`SETUP.md` Passo 9](../SETUP.md)                                                   |
+| Cartão de referência do Spec-Kit          | [`09-cheat-sheets/spec-kit-workflow.md`](../09-cheat-sheets/spec-kit-workflow.md)         |
+| Início rápido do Spec-Kit                 | [`00-SETUP.md` Passo 9](../00-SETUP.md)                                                   |
 | Matriz completa 10×4 de persona-agente    | [`docs/persona-agent-matrix.md`](persona-agent-matrix.md)                           |
 | Explicação da arquitetura dos agentes     | [`docs/4-agents-explained.md`](4-agents-explained.md)                               |
-| Linha do tempo diária e regras de passagem | [`TEAM-FLOW.md`](../TEAM-FLOW.md)                                                   |
+| Linha do tempo diária e regras de passagem | [`00-TEAM-FLOW.md`](../00-TEAM-FLOW.md)                                                   |
 
 ---
 
 | Anterior                     | Início                                     | Próximo                                  |
 | ---------------------------- | ------------------------------------------ | ---------------------------------------- |
-| [Fluxo do Time](../TEAM-FLOW.md) | [Página Inicial do Kit do Time](../README.md) | [Kits de agentes](../agent-kits/README.md) |
+| [Fluxo do Time](../00-TEAM-FLOW.md) | [Página Inicial do Kit do Time](../README.md) | [Kits de agentes](../06-agentes-de-estagio/README.md) |

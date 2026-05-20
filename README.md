@@ -7,18 +7,18 @@
 
 > **Comece aqui se você é participante do workshop.**
 >
-> 0. 🆕 **Primeira vez aqui ou não-técnico?** Comece por [`FIRST-15-MINUTES.md`](FIRST-15-MINUTES.md) — roteiro de 15 minutos que te leva de "recém-cheguei" até "sei o que faço hoje".
-> 1. Leia [`TEAM-FLOW.md`](TEAM-FLOW.md) — como 5 pessoas cobrem 10 personas em 5 pares (10 minutos).
-> 2. Abra suas duas pastas em [`persona-kits/`](persona-kits/) e leia o `PERSONA.md` de cada uma (15 minutos).
+> 0. 🆕 **Primeira vez aqui ou não-técnico?** Comece por [`00-COMECE-AQUI.md`](00-COMECE-AQUI.md) — roteiro de 15 minutos que te leva de "recém-cheguei" até "sei o que faço hoje".
+> 1. Leia [`00-TEAM-FLOW.md`](00-TEAM-FLOW.md) — como 5 pessoas cobrem 10 personas em 5 pares (10 minutos).
+> 2. Abra suas duas pastas em [`05-personas/`](05-personas/) e leia o `PERSONA.md` de cada uma (15 minutos).
 > 3. Abra o guia do Estágio 1 em [`01-arqueologia/GUIDE.md`](01-arqueologia/GUIDE.md).
 >
 > 📖 **Recursos didáticos transversais** (consulte quando precisar):
 >
-> - 🗺 [`SITEMAP.md`](SITEMAP.md) — mapa visual do kit inteiro com caminho recomendado por persona.
-> - 👥 [`persona-kits/OVERVIEW.md`](persona-kits/OVERVIEW.md) — tabela das 10 personas em uma página (par, líder, defaults).
-> - [`docs/glossario-visual.md`](docs/glossario-visual.md) — 30+ termos técnicos com analogia em 3 linhas (EARS, ADR, DDM, JPA, Flyway, MU, PE...).
-> - [`legado-natural/COMO-LER-NATURAL.md`](legado-natural/COMO-LER-NATURAL.md) — como extrair regras de `.NSN` sem saber Natural.
-> - [`exemplos-preenchidos/`](exemplos-preenchidos/) — artefatos completos (spec, ADR, Flyway, service, Issue) que mostram o nível de profundidade esperado.
+> - 🗺 [`00-SITEMAP.md`](00-SITEMAP.md) — mapa visual do kit inteiro com caminho recomendado por persona.
+> - 👥 [`05-personas/OVERVIEW.md`](05-personas/OVERVIEW.md) — tabela das 10 personas em uma página (par, líder, defaults).
+> - [`07-conceitos/03-glossario-visual.md`](07-conceitos/03-glossario-visual.md) — 30+ termos técnicos com analogia em 3 linhas (EARS, ADR, DDM, JPA, Flyway, MU, PE...).
+> - [`01-arqueologia/legado-sifap/COMO-LER-NATURAL.md`](01-arqueologia/legado-sifap/COMO-LER-NATURAL.md) — como extrair regras de `.NSN` sem saber Natural.
+> - [`08-exemplos/`](08-exemplos/) — artefatos completos (spec, ADR, Flyway, service, Issue) que mostram o nível de profundidade esperado.
 
 ## Ferramentas aprovadas — somente estas
 
@@ -42,10 +42,10 @@ O kit traz **duas camadas de agente** que cobrem eixos diferentes (papel × est�
 
 | Camada                                 | O que                                                                                | Quando                                 | Como                                                                                                                |
 | -------------------------------------- | ------------------------------------------------------------------------------------ | -------------------------------------- | ------------------------------------------------------------------------------------------------------------------- |
-| [`persona-kits/`](persona-kits/)       | Dez kits, um por persona do workshop (agent + prompts + skills + MCP)                | Carregado uma vez no setup, antes do Estágio 1 | Cada pessoa copia seus 2 kits via `cp -r persona-kits/XX-*/.github/* .github/`                                       |
-| [`agent-kits/`](agent-kits/)           | Quatro agentes por estágio: `@archaeologist`, `@architect`, `@builder`, `@evolution` | Selecionado a cada estágio pelo time   | Abra o Copilot Chat → seletor de agentes → escolha o agente do estágio → cole o prompt de abertura do README do kit |
+| [`05-personas/`](05-personas/)       | Dez kits, um por persona do workshop (agent + prompts + skills + MCP)                | Carregado uma vez no setup, antes do Estágio 1 | Cada pessoa copia seus 2 kits via `cp -r 05-personas/XX-*/.github/* .github/`                                       |
+| [`06-agentes-de-estagio/`](06-agentes-de-estagio/)           | Quatro agentes por estágio: `@archaeologist`, `@architect`, `@builder`, `@evolution` | Selecionado a cada estágio pelo time   | Abra o Copilot Chat → seletor de agentes → escolha o agente do estágio → cole o prompt de abertura do README do kit |
 
-**Não são duplicados.** `persona-kits/` configura **seu Copilot para o seu papel**. `agent-kits/` coordena **o time para o estágio atual**. Um Estágio 1 típico fica assim:
+**Não são duplicados.** `05-personas/` configura **seu Copilot para o seu papel**. `06-agentes-de-estagio/` coordena **o time para o estágio atual**. Um Estágio 1 típico fica assim:
 
 1. Você já carregou seu persona-kit (ex.: Requirements Engineer) → slash commands como `/ears-convert` funcionam.
 2. O time seleciona `@archaeologist` no chat → a conversa entra em modo arqueologia.
@@ -58,7 +58,7 @@ Você e quatro colegas têm um dia para modernizar um sistema de pagamentos de 2
 
 ## Onde isso encaixa no SDLC
 
-Este kit cobre tudo do momento em que você clona o repositório até o momento em que seu time faz a demonstração de um SIFAP 2.0 rodando. A manhã é para configuração, instalação dos kits e orientação; a arqueologia começa na parte da tarde (consulte TEAM-FLOW.md §2 para o horário exato).
+Este kit cobre tudo do momento em que você clona o repositório até o momento em que seu time faz a demonstração de um SIFAP 2.0 rodando. A manhã é para configuração, instalação dos kits e orientação; a arqueologia começa na parte da tarde (consulte 00-TEAM-FLOW.md §2 para o horário exato).
 
 ![Fluxo dos quatro estágios do Dia 2: arqueologia, spec moderna, reconstrução e evolução com Agent](assets/stage-flow.svg)
 
@@ -66,7 +66,7 @@ Este kit cobre tudo do momento em que você clona o repositório até o momento 
 
 ![Distribuição de personas por par: visão, arquitetura, implementação, qualidade e operações](assets/personas-team.svg)
 
-Cada pessoa do time escolhe **um par (duas personas)** e fica nele o dia inteiro. As duas personas em um par são corresponsáveis — sem passagem interna, colaboração contínua. As passagens horizontais (**H1**, **H2**, **H3**) entre pares são onde o dia flui ou quebra — diagrama detalhado em [`assets/handoffs.svg`](assets/handoffs.svg) e narrativa em [`TEAM-FLOW.md`](TEAM-FLOW.md) §3.
+Cada pessoa do time escolhe **um par (duas personas)** e fica nele o dia inteiro. As duas personas em um par são corresponsáveis — sem passagem interna, colaboração contínua. As passagens horizontais (**H1**, **H2**, **H3**) entre pares são onde o dia flui ou quebra — diagrama detalhado em [`assets/handoffs.svg`](assets/handoffs.svg) e narrativa em [`00-TEAM-FLOW.md`](00-TEAM-FLOW.md) §3.
 
 ## Por que isso importa
 
@@ -78,7 +78,7 @@ Este kit existe para impedir que isso aconteça com você. O código legado vai 
 
 ## Como pensar neste kit
 
-Pense nele como uma **caixa de ferramentas mais um mapa**. A caixa são os persona-kits, prompts, devcontainer, scripts e gates de CI — tudo pré-configurado. O mapa é o `TEAM-FLOW.md` mais os quatro guias de estágio — o que o time faz junto, hora a hora.
+Pense nele como uma **caixa de ferramentas mais um mapa**. A caixa são os persona-kits, prompts, devcontainer, scripts e gates de CI — tudo pré-configurado. O mapa é o `00-TEAM-FLOW.md` mais os quatro guias de estágio — o que o time faz junto, hora a hora.
 
 ![Transformação arquitetural do SIFAP 1.0 no mainframe para o SIFAP 2.0 nativo de nuvem no Azure](assets/architecture-transformation.svg)
 
@@ -92,21 +92,21 @@ Você não lê este kit de capa a capa. Lê as partes que seu par precisa, quand
 
 | Caminho                                  | Propósito                                                                                             |
 | ---------------------------------------- | ----------------------------------------------------------------------------------------------------- |
-| [`TEAM-FLOW.md`](TEAM-FLOW.md)           | **Leia primeiro.** Linha do tempo do dia, passagens, regras de escalação                               |
+| [`00-TEAM-FLOW.md`](00-TEAM-FLOW.md)           | **Leia primeiro.** Linha do tempo do dia, passagens, regras de escalação                               |
 | [`01-arqueologia/`](01-arqueologia/)     | Estágio 1 — guia de arqueologia do código legado, templates e o gate forte                            |
 | [`02-spec-moderna/`](02-spec-moderna/)   | Estágio 2 — especificação EARS (todo REQ precisa de `source_legacy:`), ADRs, escopo                   |
 | [`03-implementacao/`](03-implementacao/) | Estágio 3 — guia de implementação Java + Next.js                                                      |
 | [`04-evolucao/`](04-evolucao/)           | Estágio 4 — Terraform IaC, CI/CD, Copilot Agent Mode                                                  |
 | [`docs/`](docs/)                         | Documentação transversal: fluxo SDLC, matriz persona-agente, glossário, runbook e ADRs                |
-| [`legado-natural/`](legado-natural/)                     | Cópia local do legado SIFAP para exploração em português: Natural, DDMs, demo e documentos históricos |
+| [`01-arqueologia/legado-sifap/`](01-arqueologia/legado-sifap/)                     | Cópia local do legado SIFAP para exploração em português: Natural, DDMs, demo e documentos históricos |
 | [`assets/`](assets/)                     | Imagens SVG localizadas em PT-BR para README, fluxo dos estágios, personas e transformação arquitetural |
-| [`persona-kits/`](persona-kits/)         | Os 10 kits consolidados para as 5 pessoas do time: `PERSONA.md`, agentes, prompts, skills e MCP       |
-| [`cheat-sheets/`](cheat-sheets/)         | Cartões de referência rápida: 3 modos do Copilot, Spec-Kit e model routing                            |
+| [`05-personas/`](05-personas/)         | Os 10 kits consolidados para as 5 pessoas do time: `PERSONA.md`, agentes, prompts, skills e MCP       |
+| [`09-cheat-sheets/`](09-cheat-sheets/)         | Cartões de referência rápida: 3 modos do Copilot, Spec-Kit e model routing                            |
 | [`specs/`](specs/)                       | Exemplo de estrutura Spec-Kit/SDD para orientar specs do time                                         |
-| [`scripts/`](scripts/)                   | Scripts locais `setup.sh` e `check.sh`, com README em português                                       |
-| [`exemplos-preenchidos/`](exemplos-preenchidos/) | **🆕 Artefatos completos prontos** (spec EARS, ADR, Flyway, service Java, Issue para Agent) — referência de profundidade ao escrever os seus |
+| [`11-scripts/`](11-scripts/)                   | Scripts locais `setup.sh` e `check.sh`, com README em português                                       |
+| [`08-exemplos/`](08-exemplos/) | **🆕 Artefatos completos prontos** (spec EARS, ADR, Flyway, service Java, Issue para Agent) — referência de profundidade ao escrever os seus |
 
-Este folder foi preparado para ser **navegável por conta própria**: a documentação, o legado usado na arqueologia, os templates, os scripts auxiliares, `.github/`, `persona-kits/`, `agent-kits/`, `plugins/` e `assets/` estão dentro de ``.
+Este folder foi preparado para ser **navegável por conta própria**: a documentação, o legado usado na arqueologia, os templates, os scripts auxiliares, `.github/`, `05-personas/`, `06-agentes-de-estagio/`, `12-plugins/` e `assets/` estão dentro de ``.
 
 ## O que tem neste espelho PT-BR
 
@@ -122,15 +122,15 @@ Todo conteúdo PT-BR segue o mesmo contrato didático:
 
 | Você quer…                                    | Vá para                                             |
 | --------------------------------------------- | --------------------------------------------------- |
-| 🆕 Os 15 primeiros minutos passo a passo       | [`FIRST-15-MINUTES.md`](FIRST-15-MINUTES.md)        |
-| A resposta de 10 minutos "o que eu faço hoje" | [`TEAM-FLOW.md`](TEAM-FLOW.md)                      |
+| 🆕 Os 15 primeiros minutos passo a passo       | [`00-COMECE-AQUI.md`](00-COMECE-AQUI.md)        |
+| A resposta de 10 minutos "o que eu faço hoje" | [`00-TEAM-FLOW.md`](00-TEAM-FLOW.md)                      |
 | Instruções passo a passo do estágio atual     | [`0X-estagio/GUIDE.md`](01-arqueologia/GUIDE.md)    |
-| 🆕 Decodificar siglas técnicas                 | [`docs/glossario-visual.md`](docs/glossario-visual.md) |
-| 🆕 Ler programas Natural sem ser dev           | [`legado-natural/COMO-LER-NATURAL.md`](legado-natural/COMO-LER-NATURAL.md) |
-| 🆕 Ver artefatos completos como exemplo        | [`exemplos-preenchidos/`](exemplos-preenchidos/)    |
-| Um lembrete de 1 página durante o dia         | [`cheat-sheets/`](cheat-sheets/)                    |
-| O código legado e os DDMs para investigar     | [`legado-natural/`](legado-natural/)                                |
-| Templates e scripts auxiliares                | [`scripts/`](scripts/)                              |
+| 🆕 Decodificar siglas técnicas                 | [`07-conceitos/03-glossario-visual.md`](07-conceitos/03-glossario-visual.md) |
+| 🆕 Ler programas Natural sem ser dev           | [`01-arqueologia/legado-sifap/COMO-LER-NATURAL.md`](01-arqueologia/legado-sifap/COMO-LER-NATURAL.md) |
+| 🆕 Ver artefatos completos como exemplo        | [`08-exemplos/`](08-exemplos/)    |
+| Um lembrete de 1 página durante o dia         | [`09-cheat-sheets/`](09-cheat-sheets/)                    |
+| O código legado e os DDMs para investigar     | [`01-arqueologia/legado-sifap/`](01-arqueologia/legado-sifap/)                                |
+| Templates e scripts auxiliares                | [`11-scripts/`](11-scripts/)                              |
 
 ## Como usar este kit
 
@@ -140,7 +140,7 @@ cp -r . ~/team-XX-repo/
 
 # 2. Bootstrap (clona materiais de referência, configura symlinks, verifica ferramentas)
 cd ~/team-XX-repo
-./scripts/setup.sh
+./11-scripts/setup.sh
 
 # 3. Abra no VS Code
 code .
@@ -151,15 +151,15 @@ Dentro do devcontainer:
 
 ```bash
 # 1. Leia o fluxo do time primeiro (10 minutos)
-cat TEAM-FLOW.md
+cat 00-TEAM-FLOW.md
 
 # 2. Leia AS DUAS cartas de persona (15 minutos) — uma por persona do seu par
-cat persona-kits/XX-persona-A/PERSONA.md
-cat persona-kits/YY-persona-B/PERSONA.md
+cat 05-personas/XX-persona-A/PERSONA.md
+cat 05-personas/YY-persona-B/PERSONA.md
 
 # 3. Copie OS DOIS kits de agente Copilot para o .github/ do seu repo
-cp -r persona-kits/XX-persona-A/.github/* .github/
-cp -r persona-kits/YY-persona-B/.github/* .github/
+cp -r 05-personas/XX-persona-A/.github/* .github/
+cp -r 05-personas/YY-persona-B/.github/* .github/
 
 # 4. Abra o guia do Estágio 1 e comece
 cat 01-arqueologia/GUIDE.md
@@ -174,7 +174,7 @@ cat 01-arqueologia/GUIDE.md
 <td width="50%" valign="top"></td>
 <td width="50%" valign="top" align="right">
 <sub><strong>PRÓXIMO →</strong></sub><br/>
-<a href="FIRST-15-MINUTES.md"><strong>Primeiros 15 Minutos</strong></a><br/>
+<a href="00-COMECE-AQUI.md"><strong>Primeiros 15 Minutos</strong></a><br/>
 <sub>Roteiro inicial — 5 passos numerados para qualquer pessoa começar.</sub>
 </td>
 </tr>

@@ -7,7 +7,7 @@
 ## Local — primeira vez
 
 ```bash
-./scripts/setup.sh # verifica ferramentas, clona referência, configura symlinks
+./11-scripts/setup.sh # verifica ferramentas, clona referência, configura symlinks
 docker compose up -d # sobe Postgres + backend + frontend
 ```
 
@@ -23,8 +23,8 @@ As credenciais padrão estão documentadas em `prototype/README.md`.
 
 ```bash
 docker compose up -d # se estiver parado
-./scripts/check.sh # antes do push
-git status # nunca commite symlinks (legado-natural/, prototype/, infra/)
+./11-scripts/check.sh # antes do push
+git status # nunca commite symlinks (01-arqueologia/legado-sifap/, prototype/, infra/)
 ```
 
 ## CI
@@ -36,7 +36,7 @@ Acionado automaticamente em push para `main`, `develop`, `spec/**`, `impl/**`.
 | `ci.yml`           | Backend `mvn verify`, frontend lint+test+typecheck, Terraform fmt+validate | Todo push e PR                    |
 | `spec-quality.yml` | markdownlint + rastreabilidade de REQ-ID                                   | Quando `**.md` ou `specs/` mudam |
 
-Verifique execuções com falha na aba Actions. Corrija localmente com `./scripts/check.sh`.
+Verifique execuções com falha na aba Actions. Corrija localmente com `./11-scripts/check.sh`.
 
 ## Azure — Estágio 4
 
@@ -67,4 +67,4 @@ terraform apply -var-file=envs/dev/terraform.tfvars
 - A assinatura Azure parece suspensa.
 - Qualquer coisa irreversível (por exemplo, `terraform destroy` executado por engano).
 
-Use o formato de escalonamento de 3 linhas de [TEAM-FLOW.md §4](../TEAM-FLOW.md).
+Use o formato de escalonamento de 3 linhas de [00-TEAM-FLOW.md §4](../00-TEAM-FLOW.md).

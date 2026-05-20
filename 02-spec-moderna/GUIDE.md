@@ -14,20 +14,20 @@
 
 ![ESTÁGIO 02 de 04](https://img.shields.io/badge/EST%C3%81GIO-02%20de%2004-00A4EF?style=for-the-badge) ![Duração 60 min](https://img.shields.io/badge/DURA%C3%87%C3%83O-60%20min-737373?style=for-the-badge) ![Líder Par 2](https://img.shields.io/badge/L%C3%8DDER-Par%202%20(EA%2BSA)-1A1A1A?style=for-the-badge)
 
-> ⏰ **Cronograma exato** vive em [`TEAM-FLOW.md`](../TEAM-FLOW.md) §2. Os badges aqui mostram apenas a **duração** do estágio.
+> ⏰ **Cronograma exato** vive em [`00-TEAM-FLOW.md`](../00-TEAM-FLOW.md) §2. Os badges aqui mostram apenas a **duração** do estágio.
 
 > **Categoria:** Especificação · **Quem trabalha agora:** Par 2 lidera · Par 1 assina escopo
 
 > 🧭 **Antes de entrar neste estágio** (1 minuto de leitura):
 >
-> - **EARS, ADR, REQ-ID, bounded context, source_legacy** — termos novos? [`../docs/glossario-visual.md`](../docs/glossario-visual.md) tem cada um com analogia.
-> - **Quer ver uma spec pronta?** [`../exemplos-preenchidos/SPECIFICATION-exemplo.md`](../exemplos-preenchidos/SPECIFICATION-exemplo.md) (8 REQ-IDs reais com `source_legacy` e `acceptance`).
-> - **ADR completo de referência:** [`../exemplos-preenchidos/ADR-001-monolito-modular-exemplo.md`](../exemplos-preenchidos/ADR-001-monolito-modular-exemplo.md).
-> - **Spec-Kit travado?** [`../cheat-sheets/spec-kit-workflow.md`](../cheat-sheets/spec-kit-workflow.md) cobre `/speckit.specify → clarify → plan → tasks`.
-> - **Confuso entre Ask, Plan e Agent?** [`../cheat-sheets/copilot-3-modes.md`](../cheat-sheets/copilot-3-modes.md).
+> - **EARS, ADR, REQ-ID, bounded context, source_legacy** — termos novos? [`../07-conceitos/03-glossario-visual.md`](../07-conceitos/03-glossario-visual.md) tem cada um com analogia.
+> - **Quer ver uma spec pronta?** [`../08-exemplos/SPECIFICATION-exemplo.md`](../08-exemplos/SPECIFICATION-exemplo.md) (8 REQ-IDs reais com `source_legacy` e `acceptance`).
+> - **ADR completo de referência:** [`../08-exemplos/ADR-001-monolito-modular-exemplo.md`](../08-exemplos/ADR-001-monolito-modular-exemplo.md).
+> - **Spec-Kit travado?** [`../09-cheat-sheets/spec-kit-workflow.md`](../09-cheat-sheets/spec-kit-workflow.md) cobre `/speckit.specify → clarify → plan → tasks`.
+> - **Confuso entre Ask, Plan e Agent?** [`../09-cheat-sheets/copilot-3-modes.md`](../09-cheat-sheets/copilot-3-modes.md).
 
 > [!IMPORTANT]
-> **Regra dura — rastreabilidade obrigatória.** Todo requisito EARS no seu `SPECIFICATION.md` precisa incluir uma linha `source_legacy:` apontando para um arquivo `.NSN` ou `.ddm` dentro de [`../legado-natural/`](../legado-natural/), **ou** ser marcado `source_legacy: "[GREENFIELD] <justificativa de uma linha>"`. O CI rejeita PRs que violem isso. Facilitadores verificam por amostragem no Passagem #2 (~16:00).
+> **Regra dura — rastreabilidade obrigatória.** Todo requisito EARS no seu `SPECIFICATION.md` precisa incluir uma linha `source_legacy:` apontando para um arquivo `.NSN` ou `.ddm` dentro de [`../01-arqueologia/legado-sifap/`](../01-arqueologia/legado-sifap/), **ou** ser marcado `source_legacy: "[GREENFIELD] <justificativa de uma linha>"`. O CI rejeita PRs que violem isso. Facilitadores verificam por amostragem no Passagem #2 (~16:00).
 >
 > Por quê? Na edição anterior alguns times escreveram specs só a partir do brief de modernização, pulando a leitura do legado. Os protótipos perderam regras de negócio reais. Desta vez, rastreabilidade é o portão.
 
@@ -35,7 +35,7 @@ Você está no **Estágio 2**. A saída deste estágio (REQ-IDs, ADRs, C4) alime
 
 ## Quem trabalha aqui
 
-![Distribuição dos 5 pares: visão, arquitetura, implementação, qualidade e operações](assets/personas-team.svg)
+![Distribuição dos 5 pares: visão, arquitetura, implementação, qualidade e operações](../assets/personas-team.svg)
 
 ## Objetivo
 
@@ -193,7 +193,7 @@ REQ-PAY-DSCT-01:
  pattern: unwanted
  text: "O SIFAP não deve permitir que o total de descontos não judiciais exceda
  30% do valor bruto do pagamento."
- source_legacy: legado-natural/natural-programs/CALCDSCT.NSN#L142-L148
+ source_legacy: 01-arqueologia/legado-sifap/natural-programs/CALCDSCT.NSN#L142-L148
  acceptance:
  - "Desconto não judicial de 35% é truncado para 30%"
  - "Desconto judicial de 50% é aceito integralmente"
@@ -203,7 +203,7 @@ REQ-PAY-DSCT-02:
  pattern: event-driven
  text: "Quando um desconto judicial é aplicado, o SIFAP deve adicionar o valor
  ao total de descontos sem aplicar o teto de 30%."
- source_legacy: legado-natural/natural-programs/CALCDSCT.NSN#L142-L148
+ source_legacy: 01-arqueologia/legado-sifap/natural-programs/CALCDSCT.NSN#L142-L148
 ```
 
 ### 3. Código (Estágio 3)

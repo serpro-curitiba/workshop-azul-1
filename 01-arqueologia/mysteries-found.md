@@ -44,7 +44,7 @@
 
 ### MYS-001: [Título do Mistério]
 
-- **Arquivo**: `legado-natural/natural-programs/ARQUIVO.NSN#L<inicio>-L<fim>`
+- **Arquivo**: `01-arqueologia/legado-sifap/natural-programs/ARQUIVO.NSN#L<inicio>-L<fim>`
 - **Trecho de código**:
 
 ```natural

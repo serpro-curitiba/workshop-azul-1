@@ -51,8 +51,8 @@ Esta pasta pertence à persona **Tech Writer**, mas recebe contribuições de to
 
 ## Links rápidos
 
-- [Fluxo da equipe](../TEAM-FLOW.md)
-- [Persona kits consolidados](../persona-kits/) — leia `PERSONA.md` dentro do kit do seu papel
+- [Fluxo da equipe](../00-TEAM-FLOW.md)
+- [Persona kits consolidados](../05-personas/) — leia `PERSONA.md` dentro do kit do seu papel
 - [Guias de estágio](../01-arqueologia/GUIDE.md)
 ---
 
@@ -62,7 +62,7 @@ Esta pasta pertence à persona **Tech Writer**, mas recebe contribuições de to
 <tr>
 <td width="50%" valign="top" align="left">
 <sub><strong>← ANTERIOR</strong></sub><br/>
-<a href="../cheat-sheets/README.md"><strong>Cartões de Referência</strong></a><br/>
+<a href="../09-cheat-sheets/README.md"><strong>Cartões de Referência</strong></a><br/>
 <sub>3 cartões de 1 página: Copilot, Spec-Kit, modelos.</sub>
 </td>
 <td width="50%" valign="top" align="right">

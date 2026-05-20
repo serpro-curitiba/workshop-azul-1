@@ -99,5 +99,5 @@ Este agente trabalha **junto** com o Spec-Kit no Estágio 3. O fluxo recomendado
 4. **`/speckit.analyze`** — verifique drift e expectativas de coverage contra REQ-IDs de `spec.md` e `tasks.md`.
 5. **@builder** — rode self-review de segurança (`/security-self-review`)
 
-Veja [`cheat-sheets/spec-kit-workflow.md`](../../cheat-sheets/spec-kit-workflow.md) para a referência completa de comandos do Spec-Kit.
+Veja [`09-cheat-sheets/spec-kit-workflow.md`](../../09-cheat-sheets/spec-kit-workflow.md) para a referência completa de comandos do Spec-Kit.
 

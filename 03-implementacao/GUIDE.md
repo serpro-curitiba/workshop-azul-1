@@ -15,21 +15,21 @@
 
 ![ESTÁGIO 03 de 04](https://img.shields.io/badge/EST%C3%81GIO-03%20de%2004-7FBA00?style=for-the-badge) ![Duração 70 min](https://img.shields.io/badge/DURA%C3%87%C3%83O-70%20min-737373?style=for-the-badge) ![Líderes Pares 3 e 4](https://img.shields.io/badge/L%C3%8DDERES-Pares%203%20e%204-1A1A1A?style=for-the-badge)
 
-> ⏰ **Cronograma exato** vive em [`TEAM-FLOW.md`](../TEAM-FLOW.md) §2. Os badges aqui mostram apenas a **duração** do estágio.
+> ⏰ **Cronograma exato** vive em [`00-TEAM-FLOW.md`](../00-TEAM-FLOW.md) §2. Os badges aqui mostram apenas a **duração** do estágio.
 
 > **Categoria:** Implementação · **Quem trabalha agora:** Pares 3 + 4 lideram
 
 > 🧭 **Antes de entrar neste estágio** (1 minuto de leitura):
 >
-> - **JPA, Flyway, Testcontainers, Server Component, Bean Validation, Swagger** — siglas novas? [`../docs/glossario-visual.md`](../docs/glossario-visual.md).
-> - **Service Java pronto como referência:** [`../exemplos-preenchidos/PaymentService-exemplo.java`](../exemplos-preenchidos/PaymentService-exemplo.java) (implementa REQ-PAY-001/002 com rastreabilidade).
-> - **Migração Flyway bem feita** (com PE → tabela filha): [`../exemplos-preenchidos/V1__init_payment_module-exemplo.sql`](../exemplos-preenchidos/V1__init_payment_module-exemplo.sql).
-> - **Quando usar Plan vs Agent?** [`../cheat-sheets/copilot-3-modes.md`](../cheat-sheets/copilot-3-modes.md). Para features pequenas, Plan; Agent fica para o Estágio 4.
+> - **JPA, Flyway, Testcontainers, Server Component, Bean Validation, Swagger** — siglas novas? [`../07-conceitos/03-glossario-visual.md`](../07-conceitos/03-glossario-visual.md).
+> - **Service Java pronto como referência:** [`../08-exemplos/PaymentService-exemplo.java`](../08-exemplos/PaymentService-exemplo.java) (implementa REQ-PAY-001/002 com rastreabilidade).
+> - **Migração Flyway bem feita** (com PE → tabela filha): [`../08-exemplos/V1__init_payment_module-exemplo.sql`](../08-exemplos/V1__init_payment_module-exemplo.sql).
+> - **Quando usar Plan vs Agent?** [`../09-cheat-sheets/copilot-3-modes.md`](../09-cheat-sheets/copilot-3-modes.md). Para features pequenas, Plan; Agent fica para o Estágio 4.
 > - **Travou no setup?** Vá direto à seção `Troubleshooting` mais abaixo.
 
 ## Quem trabalha aqui
 
-![Linha do tempo do dia: pré-evento, 4 estágios e demo, com as três passagens H1, H2, H3](assets/timeline-stages.svg)
+![Linha do tempo do dia: pré-evento, 4 estágios e demo, com as três passagens H1, H2, H3](../assets/timeline-stages.svg)
 
 ## Objetivo
 
@@ -293,7 +293,7 @@ Suponha que o Estágio 2 produziu este REQ-ID:
 REQ-PAY-DSCT-01:
   pattern: unwanted
   text: "O SIFAP não deve permitir que descontos não judiciais excedam 30% do valor bruto."
-  source_legacy: legado-natural/natural-programs/CALCDSCT.NSN#L142-L148
+  source_legacy: 01-arqueologia/legado-sifap/natural-programs/CALCDSCT.NSN#L142-L148
 ```
 
 Sua implementação no Estágio 3:

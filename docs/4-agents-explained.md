@@ -38,7 +38,7 @@ Um agente único teria instruções conflitantes: no Estágio 1 ele precisa ser 
 
 ## Passo a passo de uso no dia
 
-1. **Comece pela etapa, não pela vontade individual.** Veja o horário em [TEAM-FLOW.md](../TEAM-FLOW.md).
+1. **Comece pela etapa, não pela vontade individual.** Veja o horário em [00-TEAM-FLOW.md](../00-TEAM-FLOW.md).
 2. **Selecione o agente de etapa no Copilot Chat.** Exemplo: `@architect` no Estágio 2.
 3. **Leia também seu `PERSONA.md`.** Ele diz o que você, pessoa, deve observar naquela etapa.
 4. **Use os prompts do stage.** Eles transformam conversa em artefato.
@@ -61,7 +61,7 @@ O agente ajuda a transformar a descoberta em algo implementável:
 REQ-PAY-001:
   pattern: event-driven
   text: "Quando um ciclo de pagamento for gerado, o SIFAP deverá criar registros de pagamento para todo beneficiário com status ACTIVE."
-  source_legacy: legado-natural/natural-programs/BATCHPGT.NSN#L120-L168
+  source_legacy: 01-arqueologia/legado-sifap/natural-programs/BATCHPGT.NSN#L120-L168
   acceptance: "10 ativos + 2 suspensos produzem 10 registros de pagamento."
 ```
 
@@ -85,15 +85,15 @@ Você entendeu o modelo quando consegue explicar estas três frases para outra p
 
 ## Referências
 
-- [Kits de agentes](../agent-kits/README.md)
+- [Kits de agentes](../06-agentes-de-estagio/README.md)
 - [Matriz persona-agente](persona-agent-matrix.md)
 - [Fluxo SDLC completo](sdlc-flow-guide.md)
-- [Persona Kits](../persona-kits/README.md)
+- [Persona Kits](../05-personas/README.md)
 
 ## Navegação
 
 | Anterior | Início | Próximo |
 | --- | --- | --- |
-| [Matriz Persona-Agente](persona-agent-matrix.md) | [Kit PT-BR](../README.md) | [Kits de agentes](../agent-kits/README.md) |
+| [Matriz Persona-Agente](persona-agent-matrix.md) | [Kit PT-BR](../README.md) | [Kits de agentes](../06-agentes-de-estagio/README.md) |
 
 — Paula

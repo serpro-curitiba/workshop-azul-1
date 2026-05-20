@@ -14,7 +14,7 @@
 R: Sim. PO, Tech Writer e parte do QA não precisam codar. Veja [`07-conceitos/`](../07-conceitos/) primeiro para se familiarizar com os conceitos. Cada `PERSONA.md` tem "defaults de emergência".
 
 **Q: Quanto tempo dura?**
-R: 8 horas (10:00–18:00 num dia). Cronograma exato em [`TEAM-FLOW.md`](../TEAM-FLOW.md) §2.
+R: 8 horas (10:00–18:00 num dia). Cronograma exato em [`00-TEAM-FLOW.md`](../00-TEAM-FLOW.md) §2.
 
 **Q: Quantas pessoas por time?**
 R: 5 pessoas. Cada uma veste 2 personas (1 par). Total: 10 personas cobertas.
@@ -62,10 +62,10 @@ R: Bom. Resolva antes de implementar. Cada apontamento = uma hora a menos de ret
 ## 🌿 Sobre Git e branches
 
 **Q: Posso mexer direto na `main`?**
-R: NÃO. Sempre via PR. Veja [`GIT-WORKFLOW.md`](../GIT-WORKFLOW.md) regra #1.
+R: NÃO. Sempre via PR. Veja [`00-GIT-WORKFLOW.md`](../00-GIT-WORKFLOW.md) regra #1.
 
 **Q: Qual prefixo de branch usar?**
-R: `spec/<NNN>-...` no Estágio 2, `impl/...` no Estágio 3, `infra/...` no Estágio 4. Tabela completa em [`GIT-WORKFLOW.md`](../GIT-WORKFLOW.md).
+R: `spec/<NNN>-...` no Estágio 2, `impl/...` no Estágio 3, `infra/...` no Estágio 4. Tabela completa em [`00-GIT-WORKFLOW.md`](../00-GIT-WORKFLOW.md).
 
 **Q: Como meu PR é aprovado?**
 R: CI verde + 1 review do par downstream. Par 1 → Par 2 → Par 3 → Par 4 → Par 5 → Par 1.
@@ -88,7 +88,7 @@ R: Azure Key Vault. Nunca em `variables.tf` ou `.env` commitado. Veja módulo `1
 ## 🍄 Sobre estágios e passagens
 
 **Q: O que é "passagem H1, H2, H3"?**
-R: Momentos de transferência entre pares ao final de cada estágio. Conversa síncrona de 5 minutos, não slide. Detalhes em [`TEAM-FLOW.md`](../TEAM-FLOW.md) §3.
+R: Momentos de transferência entre pares ao final de cada estágio. Conversa síncrona de 5 minutos, não slide. Detalhes em [`00-TEAM-FLOW.md`](../00-TEAM-FLOW.md) §3.
 
 **Q: Posso adiantar o Estágio 2 enquanto o 1 ainda está rolando?**
 R: NÃO. Sem o Estágio 1 completo, suas EARS não terão `source_legacy:` e o CI rejeita.
@@ -101,13 +101,13 @@ R: Tabela em [`05-personas/OVERVIEW.md`](../05-personas/OVERVIEW.md). Resumo: S1
 ## 🆘 Sobre travas
 
 **Q: Travei. O que faço?**
-R: Regra dos 20 min ([`TEAM-FLOW.md`](../TEAM-FLOW.md) §6): tente sozinho 5 min, par 10 min, time 20 min, facilitador 30 min.
+R: Regra dos 20 min ([`00-TEAM-FLOW.md`](../00-TEAM-FLOW.md) §6): tente sozinho 5 min, par 10 min, time 20 min, facilitador 30 min.
 
 **Q: Não sei se minha persona é técnica ou não-técnica.**
 R: Olhe o `PERSONA.md` da sua persona em [`05-personas/`](../05-personas/). Lê 5 min, descobre.
 
 **Q: Como peço ajuda direito?**
-R: 3 linhas: (1) Objetivo, (2) O que tentei, (3) Bloqueio. Exemplo em [`TEAM-FLOW.md`](../TEAM-FLOW.md) §6.
+R: 3 linhas: (1) Objetivo, (2) O que tentei, (3) Bloqueio. Exemplo em [`00-TEAM-FLOW.md`](../00-TEAM-FLOW.md) §6.
 
 ---
 

@@ -31,7 +31,7 @@
 ### "Faltando Java/Node/Maven"
 
 - **Causa:** você está rodando fora do devcontainer.
-- **Solução:** ou usa o devcontainer (recomendado), ou instala as versões da tabela em [`SETUP.md` Passo 1](../SETUP.md#-passo-1).
+- **Solução:** ou usa o devcontainer (recomendado), ou instala as versões da tabela em [`00-SETUP.md` Passo 1](../00-SETUP.md#-passo-1).
 
 ### "git: command not found" no terminal do VS Code (Mac)
 
@@ -52,16 +52,16 @@
 - **Causa:** você não copiou seu persona-kit para `.github/`.
 - **Solução:**
   ```bash
-  cp -r persona-kits/XX-sua-persona/.github/* .github/
-  cp -r persona-kits/YY-sua-outra-persona/.github/* .github/
+  cp -r 05-personas/XX-sua-persona/.github/* .github/
+  cp -r 05-personas/YY-sua-outra-persona/.github/* .github/
   ```
   Recarregue a janela: `Cmd+Shift+P` → *Developer: Reload Window*.
 
 ### "Não consigo selecionar `@archaeologist` no Chat"
 
-- **Causa 1:** a pasta `agent-kits/` não está no workspace.
+- **Causa 1:** a pasta `06-agentes-de-estagio/` não está no workspace.
 - **Causa 2:** Copilot extensão desatualizada.
-- **Solução:** confirme `ls agent-kits/`. Atualize a extensão GitHub Copilot Chat na aba de extensões.
+- **Solução:** confirme `ls 06-agentes-de-estagio/`. Atualize a extensão GitHub Copilot Chat na aba de extensões.
 
 ### "O Copilot está respondendo fora de contexto"
 
@@ -156,7 +156,7 @@
 ### "Push rejeitado: `protected branch`"
 
 - **Causa:** você tentou push direto em `main` ou `develop`.
-- **Solução:** crie uma branch e abra PR. 📘 Veja [`GIT-WORKFLOW.md`](../GIT-WORKFLOW.md).
+- **Solução:** crie uma branch e abra PR. 📘 Veja [`00-GIT-WORKFLOW.md`](../00-GIT-WORKFLOW.md).
 
 ### "Conflito de merge"
 

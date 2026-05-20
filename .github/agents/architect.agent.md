@@ -94,5 +94,5 @@ Este agente trabalha **junto** com o Spec-Kit no Estágio 2. O fluxo recomendado
 5. **@architect** — projete o Modular Monolith (`/design-modular-monolith`).
 6. **`/speckit.tasks`** e **`/speckit.analyze`** — produza tarefas de implementação e verifique consistência antes de avançar para o Estágio 3.
 
-Veja [`cheat-sheets/spec-kit-workflow.md`](../../cheat-sheets/spec-kit-workflow.md) para a referência completa de comandos do Spec-Kit.
+Veja [`09-cheat-sheets/spec-kit-workflow.md`](../../09-cheat-sheets/spec-kit-workflow.md) para a referência completa de comandos do Spec-Kit.
 

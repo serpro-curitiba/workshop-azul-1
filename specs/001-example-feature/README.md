@@ -61,7 +61,7 @@ Use nomes curtos, sem acento e orientados a comportamento.
 /speckit.specify
 Funcionalidade: geração de ciclo de pagamento mensal.
 Regra legado: criar pagamentos apenas para beneficiários ativos.
-source_legacy: legado-natural/natural-programs/BATCHPGT.NSN#L120-L168
+source_legacy: 01-arqueologia/legado-sifap/natural-programs/BATCHPGT.NSN#L120-L168
 Acceptance: 10 ativos + 2 suspensos geram 10 pagamentos.
 ```
 
@@ -75,7 +75,7 @@ Acceptance: 10 ativos + 2 suspensos geram 10 pagamentos.
 
 ## Referência
 
-- [Cartão de referência do Spec-Kit](../../cheat-sheets/spec-kit-workflow.md)
+- [Cartão de referência do Spec-Kit](../../09-cheat-sheets/spec-kit-workflow.md)
 - [Spec-Kit oficial](https://github.com/github/spec-kit)
 ---
 

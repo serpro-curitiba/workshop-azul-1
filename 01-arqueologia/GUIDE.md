@@ -14,17 +14,17 @@
 
 ![ESTÁGIO 01 de 04](https://img.shields.io/badge/EST%C3%81GIO-01%20de%2004-F25022?style=for-the-badge) ![Duração 90 min](https://img.shields.io/badge/DURA%C3%87%C3%83O-90%20min-737373?style=for-the-badge) ![Líder Todos os pares](https://img.shields.io/badge/L%C3%8DDER-Todos%20os%205%20pares-1A1A1A?style=for-the-badge)
 
-> ⏰ **Cronograma exato** vive em [`TEAM-FLOW.md`](../TEAM-FLOW.md) §2. Os badges aqui mostram apenas a **duração** do estágio.
+> ⏰ **Cronograma exato** vive em [`00-TEAM-FLOW.md`](../00-TEAM-FLOW.md) §2. Os badges aqui mostram apenas a **duração** do estágio.
 
 > **Categoria:** Descoberta · **Quem trabalha agora:** Todos os 5 pares em paralelo
 
 > 🧭 **Antes de entrar neste estágio** (1 minuto de leitura):
 >
-> - **Primeiro contato?** Leia [`../FIRST-15-MINUTES.md`](../FIRST-15-MINUTES.md) primeiro.
-> - **Não programa em Natural?** [`../legado-natural/COMO-LER-NATURAL.md`](../legado-natural/COMO-LER-NATURAL.md) ensina a extrair regras dos `.NSN` sem saber a sintaxe.
-> - **Tropeçou em alguma sigla** (DDM, MU, PE, BR-NNN)? [`../docs/glossario-visual.md`](../docs/glossario-visual.md) explica em 3 linhas.
-> - **Quer ver como fica o entregável**? [`../exemplos-preenchidos/business-rules-catalog-exemplo.md`](../exemplos-preenchidos/business-rules-catalog-exemplo.md) mostra um catálogo bem feito.
-> - **Cheat-sheet do Copilot** (Ask vs Plan vs Agent): [`../cheat-sheets/copilot-3-modes.md`](../cheat-sheets/copilot-3-modes.md).
+> - **Primeiro contato?** Leia [`../00-COMECE-AQUI.md`](../00-COMECE-AQUI.md) primeiro.
+> - **Não programa em Natural?** [`../01-arqueologia/legado-sifap/COMO-LER-NATURAL.md`](legado-sifap/COMO-LER-NATURAL.md) ensina a extrair regras dos `.NSN` sem saber a sintaxe.
+> - **Tropeçou em alguma sigla** (DDM, MU, PE, BR-NNN)? [`../07-conceitos/03-glossario-visual.md`](../07-conceitos/03-glossario-visual.md) explica em 3 linhas.
+> - **Quer ver como fica o entregável**? [`../08-exemplos/business-rules-catalog-exemplo.md`](../08-exemplos/business-rules-catalog-exemplo.md) mostra um catálogo bem feito.
+> - **Cheat-sheet do Copilot** (Ask vs Plan vs Agent): [`../09-cheat-sheets/copilot-3-modes.md`](../09-cheat-sheets/copilot-3-modes.md).
 
 > [!IMPORTANT]
 > **Esta é a única etapa do dia que você não pode pular.** Tudo o que vem depois — a especificação, o código, o deploy — depende do que sua dupla extrair daqui.
@@ -35,7 +35,7 @@
 
 ## Quem trabalha aqui (todos os 5 pares, em paralelo)
 
-![Distribuição dos 5 pares: visão, arquitetura, implementação, qualidade e operações](assets/personas-team.svg)
+![Distribuição dos 5 pares: visão, arquitetura, implementação, qualidade e operações](../assets/personas-team.svg)
 
 Todos os 5 pares trabalham **em paralelo**, cada um com seus 3 programas. Ninguém fica ocioso. Ao final, cada par contribui com sua parte para os 5 artefatos consolidados.
 
@@ -78,15 +78,14 @@ O resultado bom não é "eu li tudo". O resultado bom é "extraí o que importa 
 
 ## Onde está o legado
 
-Está dentro do próprio kit, em [`../legado-natural/`](../legado-natural/):
+Está dentro do próprio kit, em [`../01-arqueologia/legado-sifap/`](legado-sifap/):
 
 | Recurso                          | Caminho                                                                    | Quantidade                  |
 | -------------------------------- | -------------------------------------------------------------------------- | --------------------------- |
-| Programas Natural                | [`../legado-natural/natural-programs/`](../legado-natural/natural-programs/)               | 15 arquivos `.NSN`          |
-| DDMs Adabas                      | [`../legado-natural/adabas-ddms/`](../legado-natural/adabas-ddms/)                         | 4 arquivos `.ddm`           |
-| Documentação parcial (1997-2018) | [`../legado-natural/legacy-docs/`](../legado-natural/legacy-docs/)                         | 3 documentos desatualizados |
-| README do sistema                | [`../legado-natural/README.md`](../legado-natural/README.md)                               | 1 arquivo                   |
-| Demo de terminal                 | [`../legado-natural/demo/sifap-terminal.html`](../legado-natural/demo/sifap-terminal.html) | abra no navegador           |
+| Programas Natural                | [`../01-arqueologia/legado-sifap/natural-programs/`](legado-sifap/natural-programs/)               | 15 arquivos `.NSN`          |
+| DDMs Adabas                      | [`../01-arqueologia/legado-sifap/adabas-ddms/`](legado-sifap/adabas-ddms/)                         | 4 arquivos `.ddm`           |
+| Documentação parcial (1997-2018) | [`../01-arqueologia/legado-sifap/legacy-docs/`](legado-sifap/legacy-docs/)                         | 3 documentos desatualizados |
+| README do sistema                | [`../01-arqueologia/legado-sifap/README.md`](legado-sifap/README.md)                               | 1 arquivo                   |
 
 > Os documentos em `legacy-docs/` estão em português de propósito — são parte da imersão. Eles representam o que o cliente tinha guardado entre 1997 e 2018.
 
@@ -114,13 +113,13 @@ Cada par lidera 3 programas. **Nenhum programa pode ficar sem leitor.**
 
 **O objetivo da primeira hora é apenas entender o terreno.** Você ainda não vai extrair regras, só vai criar o mapa.
 
-1. **Todo o time, primeiros 15 minutos:** abra [`../legado-natural/README.md`](../legado-natural/README.md) e leia o histórico do SIFAP. **Por que esse passo existe:** se você não sabe que o `RELPGT.NSN` é o relatório aceito pelo TCU desde 2003, você pode propor "modernizar o layout" e quebrar uma auditoria externa. Contexto evita decisão burra.
+1. **Todo o time, primeiros 15 minutos:** abra [`../01-arqueologia/legado-sifap/README.md`](legado-sifap/README.md) e leia o histórico do SIFAP. **Por que esse passo existe:** se você não sabe que o `RELPGT.NSN` é o relatório aceito pelo TCU desde 2003, você pode propor "modernizar o layout" e quebrar uma auditoria externa. Contexto evita decisão burra.
 
 2. **Pares 1 e 5 em colaboração:** abra cada um dos 15 programas `.NSN` em modo leitura rápida (só os comentários e as constantes) e comece a popular [`glossary.md`](glossary.md). **Como pensar:** vocês não estão entendendo programas, estão **catalogando vocabulário**. Qualquer abreviação críptica (`DSCT`, `BENF`, `PE`, `MU`, `CTC`) é entrada de glossário. Meta: 30+ termos ao fim do dia.
 
 3. **Par 2:** comece a desenhar o [`dependency-map.md`](dependency-map.md). Use o Copilot Chat com o prompt: _"Liste todas as ocorrências de CALLNAT nestes 15 arquivos e desenhe um diagrama Mermaid."_ Você vai descobrir, por exemplo, que `BATCHPGT` chama `VALELEG`, `CALCBENF`, `CALCCORR` e `CALCDSCT`. Esse grafo é a base dos bounded contexts do Estágio 2.
 
-4. **Par 4 com Par 3 como revisor:** abra os 4 DDMs em [`../legado-natural/adabas-ddms/`](../legado-natural/adabas-ddms/). Para cada DDM, liste todos os campos com tipo e tamanho, marcando `MU` (multi-valor) e `PE` (grupo periódico). **Por que isso importa:** esses dois construtos não existem em PostgreSQL relacional puro. Onde você ver `MU TELEFONES`, sabe que vai virar uma tabela `beneficiary_phone` no Estágio 3.
+4. **Par 4 com Par 3 como revisor:** abra os 4 DDMs em [`../01-arqueologia/legado-sifap/adabas-ddms/`](legado-sifap/adabas-ddms/). Para cada DDM, liste todos os campos com tipo e tamanho, marcando `MU` (multi-valor) e `PE` (grupo periódico). **Por que isso importa:** esses dois construtos não existem em PostgreSQL relacional puro. Onde você ver `MU TELEFONES`, sabe que vai virar uma tabela `beneficiary_phone` no Estágio 3.
 
 > **Ao fim da Hora 1**, faça um stand-up de 2 minutos: cada par diz em uma frase o que descobriu. Se um par está perdido, esse é o momento de pedir ajuda.
 
@@ -149,7 +148,7 @@ Cada par lidera 3 programas. **Nenhum programa pode ficar sem leitor.**
 
 - `BR-NNN` (numeração sequencial)
 - Descrição da regra em uma frase
-- **`Programa Fonte` preenchido** com `legado-natural/natural-programs/ARQUIVO.NSN#L<início>-L<fim>` (formato preferido) ou no mínimo o nome do arquivo
+- **`Programa Fonte` preenchido** com `01-arqueologia/legado-sifap/natural-programs/ARQUIVO.NSN#L<início>-L<fim>` (formato preferido) ou no mínimo o nome do arquivo
 - Campos DDM envolvidos
 - Nível de risco (CRÍTICO / ALTO / MÉDIO / BAIXO)
 
@@ -195,7 +194,7 @@ A regra que está escondida aqui é: **descontos têm teto de 30% do valor bruto
 
 | ID     | Regra                                                                                   | Programa Fonte                                   | Campos DDM                                                               | Nível de Risco | Notas                                                                   |
 | ------ | --------------------------------------------------------------------------------------- | ------------------------------------------------ | ------------------------------------------------------------------------ | -------------- | ----------------------------------------------------------------------- |
-| BR-013 | Desconto total não pode exceder 30% do valor bruto, exceto descontos judiciais (tipo J) | `legado-natural/natural-programs/CALCDSCT.NSN#L142-L148` | `PAGAMENTO.VLR-BRUTO`, `PAGAMENTO.VLR-TOTAL-DSCT`, `PAGAMENTO.TIPO-DSCT` | CRÍTICO        | Regra financeira, viola limite cria prejuízo. Tipo 'J' = exceção legal. |
+| BR-013 | Desconto total não pode exceder 30% do valor bruto, exceto descontos judiciais (tipo J) | `01-arqueologia/legado-sifap/natural-programs/CALCDSCT.NSN#L142-L148` | `PAGAMENTO.VLR-BRUTO`, `PAGAMENTO.VLR-TOTAL-DSCT`, `PAGAMENTO.TIPO-DSCT` | CRÍTICO        | Regra financeira, viola limite cria prejuízo. Tipo 'J' = exceção legal. |
 
 **Uma futura REQ-ID no Estágio 2** (já no formato com `source_legacy`):
 
@@ -204,7 +203,7 @@ REQ-PAY-013:
  pattern: state-driven
  text: "Enquanto o tipo de desconto NÃO for 'J' (judicial), o SIFAP deve limitar
  o desconto total a 30% do valor bruto do pagamento."
- source_legacy: legado-natural/natural-programs/CALCDSCT.NSN#L142-L148
+ source_legacy: 01-arqueologia/legado-sifap/natural-programs/CALCDSCT.NSN#L142-L148
  acceptance:
  - "Dado pagamento bruto R$ 1000 e descontos solicitados R$ 400 tipo I, o desconto aplicado é R$ 300."
  - "Dado pagamento bruto R$ 1000 e descontos R$ 400 tipo J, o desconto aplicado é R$ 400."
@@ -265,12 +264,12 @@ O `business-rules-catalog.md` que vocês produziram agora **é** o input do `SPE
 ## Referência rápida
 
 ```
-Travou? → regra dos 20 minutos (TEAM-FLOW.md §6)
+Travou? → regra dos 20 minutos (00-TEAM-FLOW.md §6)
 Não sei qual programa abrir? → tabela "Quem lê o quê" desta página
 Catálogo válido? → toda linha precisa de Programa Fonte
 EARS sem source_legacy? → CI bloqueia PR + rubrica derruba para Precário
-Cheat-sheet do Copilot Chat? → cheat-sheets/copilot-3-modes.md
-Modelo certo (Haiku/Sonnet)? → cheat-sheets/model-routing.md
+Cheat-sheet do Copilot Chat? → 09-cheat-sheets/copilot-3-modes.md
+Modelo certo (Haiku/Sonnet)? → 09-cheat-sheets/model-routing.md
 ```
 
 ---
@@ -283,7 +282,7 @@ Modelo certo (Haiku/Sonnet)? → cheat-sheets/model-routing.md
 <tr>
 <td width="50%" valign="top" align="left">
 <sub><strong>← ANTERIOR</strong></sub><br/>
-<a href="../persona-kits/OVERVIEW.md"><strong>OVERVIEW das 10 personas</strong></a><br/>
+<a href="../05-personas/OVERVIEW.md"><strong>OVERVIEW das 10 personas</strong></a><br/>
 <sub>Tabela comparativa: par, líder de estágio, defaults de emergência.</sub>
 </td>
 <td width="50%" valign="top" align="right">

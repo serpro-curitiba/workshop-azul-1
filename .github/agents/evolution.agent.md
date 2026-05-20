@@ -93,5 +93,5 @@ Este agente trabalha **junto** com o Spec-Kit no Estágio 4. O fluxo recomendado
 3. **`/speckit.taskstoissues`** e **`/speckit.analyze`** — transforme tarefas em GitHub Issues e verifique consistência entre spec/plan/tasks antes das release notes.
 4. **@evolution** — encerre o dia com retrospectiva da equipe (`/final-experience-report`)
 
-Veja [`cheat-sheets/spec-kit-workflow.md`](../../cheat-sheets/spec-kit-workflow.md) para a referência completa de comandos do Spec-Kit.
+Veja [`09-cheat-sheets/spec-kit-workflow.md`](../../09-cheat-sheets/spec-kit-workflow.md) para a referência completa de comandos do Spec-Kit.
 
