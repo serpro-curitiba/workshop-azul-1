@@ -2,6 +2,8 @@
 
 # Scripts
 
+![PASTA 11 Scripts](https://img.shields.io/badge/PASTA-11%20Scripts-1A1A1A?style=for-the-badge) ![CONTEÚDO setup.sh + check.sh](https://img.shields.io/badge/CONTEÚDO-setup.sh%20+%20check.sh-737373?style=for-the-badge)
+
 
 
 > 🗺 **Você está aqui:** [Kit PT-BR](../README.md) → **Scripts**

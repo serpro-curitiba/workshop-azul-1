@@ -2,6 +2,8 @@
 
 # Estágio 1 — Arqueologia
 
+![ESTÁGIO 01 Arqueologia](https://img.shields.io/badge/ESTÁGIO-01%20Arqueologia-F25022?style=for-the-badge) ![PORTÃO Hard Gate](https://img.shields.io/badge/PORTÃO-Hard%20Gate-1A1A1A?style=for-the-badge) ![PARES Todos em paralelo](https://img.shields.io/badge/PARES-Todos%20em%20paralelo-737373?style=for-the-badge)
+
 
 
 > 🗺 **Você está aqui:** [Kit PT-BR](../README.md) → **Estágio 1**

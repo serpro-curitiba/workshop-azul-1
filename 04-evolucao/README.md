@@ -2,6 +2,8 @@
 
 # Estágio 4 — Evolução
 
+![ESTÁGIO 04 Evolução](https://img.shields.io/badge/ESTÁGIO-04%20Evolução-FFB900?style=for-the-badge) ![LIDERA Par 5 (DevOps+TW)](https://img.shields.io/badge/LIDERA-Par%205%20%28DevOps+TW%29-1A1A1A?style=for-the-badge) ![ENTREGÁVEL Agent + IaC](https://img.shields.io/badge/ENTREGÁVEL-Agent%20+%20IaC-737373?style=for-the-badge)
+
 
 
 > 🗺 **Você está aqui:** [Kit PT-BR](../README.md) → **Estágio 4**

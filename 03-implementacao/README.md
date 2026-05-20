@@ -2,6 +2,8 @@
 
 # Estágio 3 — Implementação
 
+![ESTÁGIO 03 Implementação](https://img.shields.io/badge/ESTÁGIO-03%20Implementação-7FBA00?style=for-the-badge) ![LIDERA Pares 3 e 4](https://img.shields.io/badge/LIDERA-Pares%203%20e%204-1A1A1A?style=for-the-badge) ![ENTREGÁVEL Código + Testes](https://img.shields.io/badge/ENTREGÁVEL-Código%20+%20Testes-737373?style=for-the-badge)
+
 
 
 > 🗺 **Você está aqui:** [Kit PT-BR](../README.md) → **Estágio 3**

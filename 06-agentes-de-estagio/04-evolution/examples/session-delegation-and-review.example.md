@@ -315,3 +315,26 @@ version: "1.0.0"
 6. **Humano no loop não é opcional.** O bug obrigatório teria chegado à produção sem revisão.
 
 7. **A cadeia de três passos é o padrão de Evolução.** `/write-github-issue` → `/delegate-to-copilot-agent` → `/review-agent-pr`. Pular qualquer etapa reduz a qualidade.
+
+
+---
+
+### Continuar a leitura
+
+<table width="100%">
+<tr>
+<td width="50%" valign="top" align="left">
+<sub><strong>← ANTERIOR</strong></sub><br/>
+<a href="../README.md"><strong>@evolution</strong></a><br/>
+<sub>Mundo 4.</sub>
+</td>
+<td width="50%" valign="top" align="right">
+<sub><strong>PRÓXIMO →</strong></sub><br/>
+<a href="../../README.md"><strong>Agentes</strong></a><br/>
+<sub>Voltar à visão.</sub>
+</td>
+</tr>
+</table>
+
+<sub>↑ <a href="../../../README.md">Voltar ao Kit PT-BR</a></sub>
+

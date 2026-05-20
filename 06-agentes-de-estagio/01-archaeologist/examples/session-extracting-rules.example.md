@@ -314,3 +314,26 @@ version: "1.0.0"
 5. **Registre perguntas abertas explicitamente.** Toda incerteza vira uma entrada OQ-NNN que alimenta a fase de clarificação.
 
 6. **Restrição de campo não é automaticamente regra de negócio.** Sistemas legados misturam as duas coisas na mesma condicional. Sempre pergunte: "artefato técnico ou requisito de negócio?"
+
+
+---
+
+### Continuar a leitura
+
+<table width="100%">
+<tr>
+<td width="50%" valign="top" align="left">
+<sub><strong>← ANTERIOR</strong></sub><br/>
+<a href="../README.md"><strong>@archaeologist</strong></a><br/>
+<sub>Mundo 1.</sub>
+</td>
+<td width="50%" valign="top" align="right">
+<sub><strong>PRÓXIMO →</strong></sub><br/>
+<a href="../../02-architect/"><strong>@architect</strong></a><br/>
+<sub>Próximo mundo.</sub>
+</td>
+</tr>
+</table>
+
+<sub>↑ <a href="../../../README.md">Voltar ao Kit PT-BR</a></sub>
+

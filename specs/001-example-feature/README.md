@@ -2,6 +2,8 @@
 
 # 001 — Funcionalidade de Exemplo
 
+![EXEMPLO Feature 001](https://img.shields.io/badge/EXEMPLO-Feature%20001-00A4EF?style=for-the-badge) ![ENGINE Spec-Kit](https://img.shields.io/badge/ENGINE-Spec-Kit-1A1A1A?style=for-the-badge)
+
 
 
 > 🗺 **Você está aqui:** [Kit PT-BR](../../README.md) → [Specs](../README.md) → **001-example-feature**

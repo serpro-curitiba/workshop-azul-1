@@ -79,3 +79,26 @@ tags: ["template", "discovery-report", "archaeology", "stage-1"]
 ---
 
 **Lembrete de Definição de Pronto:** Menos de 3 páginas, resumo com ≤5 frases, 3-5 hipóteses.
+
+
+---
+
+### Continuar a leitura
+
+<table width="100%">
+<tr>
+<td width="50%" valign="top" align="left">
+<sub><strong>← ANTERIOR</strong></sub><br/>
+<a href="../GUIDE.md"><strong>GUIDE do Estágio 1</strong></a><br/>
+<sub>Passo a passo.</sub>
+</td>
+<td width="50%" valign="top" align="right">
+<sub><strong>PRÓXIMO →</strong></sub><br/>
+<a href="../discovery-report.md"><strong>Arquivo do time</strong></a><br/>
+<sub>Onde você preenche.</sub>
+</td>
+</tr>
+</table>
+
+<sub>↑ <a href="../../README.md">Voltar ao Kit PT-BR</a></sub>
+

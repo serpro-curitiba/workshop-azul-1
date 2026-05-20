@@ -304,3 +304,26 @@ version: "1.0.0"
 5. **Ordenação estável é sua amiga.** A ordenação estável do Java preserva a ordem de inserção para chaves iguais, reproduzindo o desempate por índice de ocorrência do grupo PE legado.
 
 6. **`@TransactionalEventListener(AFTER_COMMIT)` evita registros fantasmas.** Use `AFTER_COMMIT` para efeitos colaterais que só devem acontecer se a transação for concluída com sucesso.
+
+
+---
+
+### Continuar a leitura
+
+<table width="100%">
+<tr>
+<td width="50%" valign="top" align="left">
+<sub><strong>← ANTERIOR</strong></sub><br/>
+<a href="../README.md"><strong>@builder</strong></a><br/>
+<sub>Mundo 3.</sub>
+</td>
+<td width="50%" valign="top" align="right">
+<sub><strong>PRÓXIMO →</strong></sub><br/>
+<a href="../../04-evolution/"><strong>@evolution</strong></a><br/>
+<sub>Próximo mundo.</sub>
+</td>
+</tr>
+</table>
+
+<sub>↑ <a href="../../../README.md">Voltar ao Kit PT-BR</a></sub>
+

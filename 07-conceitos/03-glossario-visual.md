@@ -2,6 +2,8 @@
 
 # Glossário Visual — Jargão Decodificado
 
+![CONCEITO Glossário](https://img.shields.io/badge/CONCEITO-Glossário-00A4EF?style=for-the-badge) ![TERMOS 30+](https://img.shields.io/badge/TERMOS-30+-1A1A1A?style=for-the-badge) ![USE Quando ver jargão](https://img.shields.io/badge/USE-Quando%20ver%20jargão-737373?style=for-the-badge)
+
 
 > 🗺 **Você está aqui:** [Kit PT-BR](../README.md) → [Conceitos](00-README.md) → **Glossário Visual**
 

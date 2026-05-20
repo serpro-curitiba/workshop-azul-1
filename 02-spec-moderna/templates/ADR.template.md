@@ -68,3 +68,26 @@ Aceita
 ---
 
 **Lembrete de Definição de Pronto:** Formato MADR, ≥2 opções, prós/contras específicos da equipe, decisão datada.
+
+
+---
+
+### Continuar a leitura
+
+<table width="100%">
+<tr>
+<td width="50%" valign="top" align="left">
+<sub><strong>← ANTERIOR</strong></sub><br/>
+<a href="../GUIDE.md"><strong>GUIDE do Estágio 2</strong></a><br/>
+<sub>Passo a passo.</sub>
+</td>
+<td width="50%" valign="top" align="right">
+<sub><strong>PRÓXIMO →</strong></sub><br/>
+<a href="../../08-exemplos/ADR-001-monolito-modular-exemplo.md"><strong>Exemplo ADR</strong></a><br/>
+<sub>ADR completa pronta.</sub>
+</td>
+</tr>
+</table>
+
+<sub>↑ <a href="../../README.md">Voltar ao Kit PT-BR</a></sub>
+

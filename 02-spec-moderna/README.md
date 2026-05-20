@@ -2,6 +2,8 @@
 
 # Estágio 2 — Spec Moderna
 
+![ESTÁGIO 02 Spec Moderna](https://img.shields.io/badge/ESTÁGIO-02%20Spec%20Moderna-00A4EF?style=for-the-badge) ![LIDERA Par 2 (EA+SA)](https://img.shields.io/badge/LIDERA-Par%202%20%28EA+SA%29-1A1A1A?style=for-the-badge) ![ENTREGÁVEL EARS + ADRs](https://img.shields.io/badge/ENTREGÁVEL-EARS%20+%20ADRs-737373?style=for-the-badge)
+
 
 
 > 🗺 **Você está aqui:** [Kit PT-BR](../README.md) → **Estágio 2**

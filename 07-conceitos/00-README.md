@@ -2,6 +2,8 @@
 
 # 🧠 07 — Conceitos Explicados (com Analogias)
 
+![PASTA 07 Conceitos](https://img.shields.io/badge/PASTA-07%20Conceitos-00A4EF?style=for-the-badge) ![AUDIÊNCIA Não-dev primeiro](https://img.shields.io/badge/AUDIÊNCIA-Não-dev%20primeiro-1A1A1A?style=for-the-badge) ![LEIA Antes do dia 2](https://img.shields.io/badge/LEIA-Antes%20do%20dia%202-737373?style=for-the-badge)
+
 
 > 🗺 **Você está aqui:** [Kit PT-BR](../README.md) → **Conceitos**
 

@@ -2,6 +2,8 @@
 
 # specs/
 
+![PASTA specs](https://img.shields.io/badge/PASTA-specs-00A4EF?style=for-the-badge) ![ENGINE Spec-Kit](https://img.shields.io/badge/ENGINE-Spec-Kit-1A1A1A?style=for-the-badge) ![EXEMPLO 001-example-feature](https://img.shields.io/badge/EXEMPLO-001-example-feature-737373?style=for-the-badge)
+
 
 
 > 🗺 **Você está aqui:** [Kit PT-BR](../README.md) → **Specs**

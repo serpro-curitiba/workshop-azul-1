@@ -55,3 +55,26 @@ tags: ["template", "retrospective", "evolution", "stage-4"]
 ---
 
 **Lembrete de Definição de Pronto:** Todas as 5 perguntas respondidas com as próprias palavras da equipe, metadados completos.
+
+
+---
+
+### Continuar a leitura
+
+<table width="100%">
+<tr>
+<td width="50%" valign="top" align="left">
+<sub><strong>← ANTERIOR</strong></sub><br/>
+<a href="../GUIDE.md"><strong>GUIDE do Estágio 4</strong></a><br/>
+<sub>Passo a passo.</sub>
+</td>
+<td width="50%" valign="top" align="right">
+<sub><strong>PRÓXIMO →</strong></sub><br/>
+<a href="../agent-experience-report.md"><strong>Relatório do time</strong></a><br/>
+<sub>Onde você preenche.</sub>
+</td>
+</tr>
+</table>
+
+<sub>↑ <a href="../../README.md">Voltar ao Kit PT-BR</a></sub>
+

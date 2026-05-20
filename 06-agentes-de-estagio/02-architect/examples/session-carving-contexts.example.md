@@ -317,3 +317,26 @@ version: "1.0.0"
 6. **Hipóteses rejeitadas são valiosas.** Saber por que não criamos "Reporting" é tão importante quanto saber por que criamos "Audit Trail".
 
 7. **Padrões de comunicação entre contextos importam cedo.** Decisões síncronas vs. assíncronas moldam toda a arquitetura de integração.
+
+
+---
+
+### Continuar a leitura
+
+<table width="100%">
+<tr>
+<td width="50%" valign="top" align="left">
+<sub><strong>← ANTERIOR</strong></sub><br/>
+<a href="../README.md"><strong>@architect</strong></a><br/>
+<sub>Mundo 2.</sub>
+</td>
+<td width="50%" valign="top" align="right">
+<sub><strong>PRÓXIMO →</strong></sub><br/>
+<a href="../../03-builder/"><strong>@builder</strong></a><br/>
+<sub>Próximo mundo.</sub>
+</td>
+</tr>
+</table>
+
+<sub>↑ <a href="../../../README.md">Voltar ao Kit PT-BR</a></sub>
+
